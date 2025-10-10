@@ -27,7 +27,14 @@ SportingOddsComp/
 │   │   ├── raw/                   # Saved API responses (with timestamps)
 │   │   └── RAW_DATA_README.md     # Raw data documentation
 │   ├── output/soccer/             # Generated CSV reports
-│   └── API_SETUP.md               # API configuration guide
+│   └── docs/                      # Documentation
+│       ├── API_SETUP.md
+│       ├── QUICKSTART_API.md
+│       ├── CHANGELOG.md
+│       ├── API_REQUIRED.md
+│       ├── PROJECT_SUMMARY.md
+│       ├── RAW_DATA_README.md
+│       └── schema.md
 └── README.md                       # This file
 ```
 
@@ -68,7 +75,7 @@ This will generate two reports in `output/soccer/`:
 - `comparison_soccer_moneyline.csv` - All matched games
 - `comparison_soccer_moneyline_filtered.csv` - Only profitable opportunities
 
-See **[API_SETUP.md](odds_pipeline/API_SETUP.md)** for detailed instructions on:
+See **[API_SETUP.md](odds_pipeline/docs/API_SETUP.md)** for detailed instructions on:
 - Setting up Pinnacle API (RapidAPI)
 - Setting up MoJ API
 - Configuring environment variables
@@ -233,7 +240,7 @@ pin = pin_load("EPL", save_raw=False)
 moj = moj_load("Premier League", save_raw=False)
 ```
 
-See **[data/RAW_DATA_README.md](odds_pipeline/data/RAW_DATA_README.md)** for:
+See **[RAW_DATA_README.md](odds_pipeline/docs/RAW_DATA_README.md)** for:
 - Storage management
 - Cleanup scripts
 - Loading saved data
