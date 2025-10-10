@@ -1,0 +1,157 @@
+# core/fetch_pinnacle.py
+from pathlib import Path
+from typing import Dict, Any, List
+import os, requests, pandas as pd
+
+RAPIDAPI_KEY = "b66793e559mshe150d72f5dd0bb9p1f416fjsn61e73f10d6a6"
+RAPIDAPI_HOST = os.getenv("RAPIDAPI_HOST", "pinnacle-odds.p.rapidapi.com")
+
+# Map league codes to Pinnacle's sport IDs
+LEAGUE_MAP = {
+    "EPL": {"sport_id": 1, "sport": "soccer"},
+    "BASKETBALL": {"sport_id": 4, "sport": "basketball"},
+    "HOCKEY": {"sport_id": 19, "sport": "hockey"},
+    "TENNIS": {"sport_id": 33, "sport": "tennis"},
+    "VOLLEYBALL": {"sport_id": 5, "sport": "volleyball"},
+}
+
+def _headers() -> Dict[str, str]:
+    if not RAPIDAPI_KEY:
+        raise RuntimeError("RAPIDAPI_KEY not set. Set your RapidAPI key in env.")
+    return {
+        "x-rapidapi-key": RAPIDAPI_KEY,
+        "x-rapidapi-host": RAPIDAPI_HOST,
+        "accept": "application/json",
+    }
+
+def _get(session: requests.Session, path: str, params: Dict[str, Any] | None = None) -> Any:
+    # Most RapidAPI endpoints look like: https://{host}/{path}
+    url = f"https://{RAPIDAPI_HOST}{path}"
+    r = session.get(url, headers=_headers(), params=params, timeout=20)
+    r.raise_for_status()
+    return r.json()
+
+def _normalize_to_df(items: List[Dict[str, Any]], league_code: str) -> pd.DataFrame:
+    """
+    Normalize Pinnacle API response to expected schema:
+      league, match_datetime_utc, home, away, home_odds, draw_odds, away_odds, source="pinnacle"
+    
+    Pinnacle API structure:
+    - events[].home, events[].away (team names)
+    - events[].starts (ISO datetime)
+    - events[].periods.num_0.money_line (full match odds)
+    """
+    rows = []
+    for ev in items or []:
+        # Extract team names
+        home = ev.get("home")
+        away = ev.get("away")
+        
+        # Extract datetime
+        start_iso = ev.get("starts")
+        
+        # Extract league name
+        league_name = ev.get("league_name", league_code)
+        
+        # Extract odds from periods.num_0 (full match)
+        periods = ev.get("periods", {})
+        match_period = periods.get("num_0", {})
+        money_line = match_period.get("money_line")
+        
+        # Parse moneyline odds
+        home_odds = None
+        draw_odds = None
+        away_odds = None
+        
+        if money_line and isinstance(money_line, dict):
+            home_odds = money_line.get("home")
+            draw_odds = money_line.get("draw")  # Will be None for 2-way markets
+            away_odds = money_line.get("away")
+
+        # Convert datetime to UTC-naive (remove timezone info)
+        try:
+            dt_temp = pd.to_datetime(start_iso)
+            # If it has timezone, convert to UTC then remove timezone
+            if hasattr(dt_temp, 'tz') and dt_temp.tz is not None:
+                dt = dt_temp.tz_convert("UTC").tz_localize(None)
+            else:
+                # If no timezone, assume it's already UTC
+                dt = dt_temp
+        except Exception:
+            dt = pd.NaT
+
+        # Only add if we have essential data
+        if home and away and home_odds is not None and away_odds is not None:
+            rows.append({
+                "league": league_name,
+                "match_datetime_utc": dt,
+                "home": home,
+                "away": away,
+                "home_odds": float(home_odds),
+                "draw_odds": float(draw_odds) if draw_odds else None,
+                "away_odds": float(away_odds),
+                "source": "pinnacle",
+            })
+
+    return pd.DataFrame(rows)
+
+def _fetch_league(session: requests.Session, league_code: str) -> pd.DataFrame:
+    """
+    Calls the Pinnacle API via RapidAPI to get market/odds data.
+    Endpoint: /kit/v1/markets
+    """
+    # Map league
+    meta = LEAGUE_MAP.get(league_code)
+    if not meta:
+        raise RuntimeError(f"No LEAGUE_MAP entry for code '{league_code}'. Add one in core/fetch_pinnacle.py")
+
+    # Pinnacle API parameters
+    params = {
+        "event_type": "prematch",  # or "live" for live betting
+        "sport_id": meta["sport_id"],  # Get sport_id from league map
+        "is_have_odds": "true",
+    }
+
+    # Actual endpoint path from Pinnacle API
+    path = "/kit/v1/markets"
+    data = _get(session, path, params=params)
+
+    # The API returns a dict with "events" array
+    items = data.get("events", []) if isinstance(data, dict) else []
+    return _normalize_to_df(items, league_code)
+
+def load_soccer_league(league_code: str, save_raw: bool = True) -> pd.DataFrame:
+    """
+    Public entry called by compare_driver. Fetches odds from Pinnacle API.
+    
+    Args:
+        league_code: League identifier (e.g., "EPL")
+        save_raw: If True, saves the raw API response to data/raw/ directory
+    
+    Returns:
+        DataFrame with Pinnacle odds data
+    
+    Raises:
+        RuntimeError: If API key is not set or API call fails
+    """
+    if not RAPIDAPI_KEY:
+        raise RuntimeError("RAPIDAPI_KEY not set")
+
+    root = Path(__file__).resolve().parents[1]
+    raw_dir = root / "data" / "raw"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+
+    with requests.Session() as s:
+        df = _fetch_league(s, league_code)
+
+    if df.empty:
+        raise RuntimeError("RapidAPI returned 0 rows")
+
+    # Save raw API data to CSV (overwrites existing file)
+    if save_raw and not df.empty:
+        raw_csv = raw_dir / f"pinnacle_{league_code.lower()}.csv"
+        df.to_csv(raw_csv, index=False)
+        print(f"[fetch_pinnacle] Saved raw data: {raw_csv.name}")
+
+    print(f"[fetch_pinnacle] RapidAPI ok: {len(df)} rows")
+    return df
