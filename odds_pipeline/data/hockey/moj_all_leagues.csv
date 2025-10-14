@@ -1,0 +1,25 @@
+league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds
+National NHL,,Edmonton,New York-R,1.55,,2.0
+National NHL,,Nashville,Toronto,2.35,,1.4
+National NHL,,Seattle,Montréal,2.2,,1.6
+National NHL,,Tampa Bay,Washington,1.8,,1.7
+National NHL,,Vegas,Calgary,1.45,,2.2
+National NHL,,Minnesota,Dallas,2.35,,1.4
+National NHL,,Caroline,San Jose,1.25,,2.9
+National NHL,,Pittsburgh,Anaheim,2.0,,1.55
+National NHL,,"Edmonton -1,5 but(s)","New York-R +1,5 but(s)",2.5,,1.35
+National NHL,,"Edmonton +1,5 but(s)","New York-R -1,5 but(s)",1.2,,3.25
+National NHL,,"Nashville +1,5 but(s)","Toronto -1,5 but(s)",1.5,,2.1
+National NHL,,"Nashville +2,5 but(s)","Toronto -2,5 but(s)",1.2,,3.25
+National NHL,,"Seattle +1,5 but(s)","Montréal -1,5 but(s)",1.5,,2.4
+National NHL,,"Seattle -1,5 but(s)","Montréal +1,5 but(s)",3.8,,1.22
+National NHL,,"Tampa Bay +1,5 but(s)","Washington -1,5 but(s)",1.27,,2.8
+National NHL,,"Tampa Bay -1,5 but(s)","Washington +1,5 but(s)",2.9,,1.25
+National NHL,,"Vegas -1,5 but(s)","Calgary +1,5 but(s)",2.35,,1.4
+National NHL,,"Minnesota +1,5 but(s)","Dallas -1,5 but(s)",1.5,,2.1
+National NHL,,"Caroline -2,5 but(s)","San Jose +2,5 but(s)",2.5,,1.35
+National NHL,,"Caroline -1,5 but(s)","San Jose +1,5 but(s)",1.8,,1.7
+National NHL,,"Pittsburgh +1,5 but(s)","Anaheim -1,5 but(s)",1.35,,2.5
+National NHL,,"Pittsburgh -1,5 but(s)","Anaheim +1,5 but(s)",3.25,,1.2
+National NHL,,"Minnesota -1,5 but(s)","Dallas +1,5 but(s)",4.0,,1.12
+National NHL,,"Vegas +1,5 but(s)","Calgary -1,5 but(s)",1.17,,3.5
