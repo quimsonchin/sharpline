@@ -1,6 +1,6 @@
 @echo off
 echo ==========================================
-echo  MoJ Betting Dashboard Launcher
+echo  Soccer Betting Dashboard Launcher
 echo ==========================================
 echo.
 echo Checking for Streamlit...
@@ -13,10 +13,10 @@ if errorlevel 1 (
     echo.
 )
 
-echo Starting dashboard...
+echo Starting Soccer dashboard...
 echo.
 cd /d "%~dp0"
-python -m streamlit run dashboard.py
+python -m streamlit run dashboard_soccer.py
 
 echo.
 echo ==========================================
@@ -28,4 +28,5 @@ if errorlevel 1 (
 )
 echo.
 pause
+
 

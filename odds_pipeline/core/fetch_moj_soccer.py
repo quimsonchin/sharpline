@@ -27,9 +27,9 @@ SOCCER_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/soccer"
 # League URL mappings (will be auto-discovered on first run)
 LEAGUE_URLS = {}
 
-# Directory for saving raw data
-RAW_DIR = Path(__file__).parent.parent / "data" / "raw"
-RAW_DIR.mkdir(parents=True, exist_ok=True)
+# Directory for saving soccer data
+SOCCER_DATA_DIR = Path(__file__).parent.parent / "data" / "soccer"
+SOCCER_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def discover_soccer_leagues(headless: bool = True) -> dict:
@@ -52,7 +52,10 @@ def discover_soccer_leagues(headless: bool = True) -> dict:
         
         print(f"\n[INFO] Loading: {SOCCER_BASE_URL}")
         driver.get(SOCCER_BASE_URL)
-        time.sleep(2)  # Wait for page to load
+        # Wait for page to be ready
+        WebDriverWait(driver, 10).until(
+            lambda d: d.execute_script('return document.readyState') == 'complete'
+        )
         
         # Accept cookies if popup appears (Didomi cookie manager)
         try:
@@ -62,7 +65,8 @@ def discover_soccer_leagues(headless: bool = True) -> dict:
             )
             cookie_button.click()
             print("[INFO] Cookies accepted")
-            time.sleep(1)
+            # Brief wait for cookie banner to disappear
+            time.sleep(0.5)
         except TimeoutException:
             print("[INFO] No cookie popup found")
         except Exception as e:
@@ -97,8 +101,14 @@ def discover_soccer_leagues(headless: bool = True) -> dict:
                     pass
             
             if clicked:
-                time.sleep(2)  # Wait for menu to expand
-                print("[INFO] Soccer menu expanded")
+                # Wait for menu to expand by checking for league elements
+                try:
+                    WebDriverWait(driver, 5).until(
+                        EC.presence_of_element_located((By.CSS_SELECTOR, "li[idactivite]"))
+                    )
+                    print("[INFO] Soccer menu expanded")
+                except TimeoutException:
+                    print("[WARNING] Menu may not have expanded properly")
             else:
                 print("[WARNING] Could not find Soccer menu to click")
                 
@@ -260,6 +270,9 @@ def create_driver(headless: bool = True) -> webdriver.Chrome:
     # Suppress logging
     options.add_argument('--log-level=3')
     
+    # Set page load strategy to 'eager' - don't wait for all images/stylesheets
+    options.page_load_strategy = 'eager'
+    
     # Create driver with automatic ChromeDriver management
     service = Service(ChromeDriverManager().install())
     driver = webdriver.Chrome(service=service, options=options)
@@ -275,7 +288,7 @@ def create_driver(headless: bool = True) -> webdriver.Chrome:
     
     # Set timeouts
     driver.set_page_load_timeout(30)
-    driver.implicitly_wait(10)
+    driver.implicitly_wait(3)  # Reduced from 10s - use explicit waits for critical elements
     
     return driver
 
@@ -302,26 +315,20 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
             EC.element_to_be_clickable((By.ID, "didomi-notice-agree-button"))
         )
         cookie_button.click()
-        time.sleep(1)
+        time.sleep(0.5)  # Brief wait for banner to disappear
     except:
         pass  # No cookie popup or already accepted
     
-    # Wait for page to load with dynamic scrolling
-    time.sleep(3)  # Increased initial wait for dynamic content
-    
-    # Dynamic scrolling to trigger lazy loading and ensure all content is visible
+    # Optimized scrolling: single scroll to trigger lazy loading
     try:
-        # Scroll to bottom slowly
+        # Scroll to bottom to trigger lazy loading
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
-        time.sleep(2)
-        
-        # Scroll back to top
-        driver.execute_script("window.scrollTo(0, 0);")
-        time.sleep(2)
-        
-        # One more scroll to middle to ensure everything loaded
-        driver.execute_script("window.scrollTo(0, document.body.scrollHeight / 2);")
-        time.sleep(1)
+        # Wait for content to be present (smart wait instead of fixed sleep)
+        WebDriverWait(driver, 8).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable"))
+        )
+    except TimeoutException:
+        print(f"[WARNING] Timeout waiting for match elements after scroll")
     except Exception as e:
         print(f"[WARNING] Scrolling failed: {e}")
     
@@ -341,8 +348,7 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
             WebDriverWait(driver, 15).until(
                 EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable span.souligne"))
             )
-            # Additional wait for JavaScript to populate content
-            time.sleep(2)
+            # No additional sleep needed - WebDriverWait already ensures elements are present
         except TimeoutException:
             print("[WARNING] Timeout waiting for match elements")
             return matches
@@ -852,7 +858,7 @@ def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
 def load_soccer_league(league_name: str, tz_local: str = "America/Toronto", headless: bool = False) -> pd.DataFrame:
     """
     Main function to load odds for a soccer league using Selenium
-    Public API used by compare_driver.py
+    Public API used by compare_driver_soccer.py
     
     Args:
         league_name: Name of the league (must be in LEAGUE_URLS)
@@ -877,7 +883,7 @@ def load_soccer_league(league_name: str, tz_local: str = "America/Toronto", head
         
         # Try fuzzy match
         print(f"\n[HINT] Try using --all to get all leagues at once:")
-        print(f"  python fetch_moj_selenium.py --all")
+        print(f"  python fetch_moj_soccer.py --all")
         return pd.DataFrame()
     
     driver = None
@@ -984,7 +990,7 @@ def load_all_soccer_leagues(headless: bool = False) -> pd.DataFrame:
             
             # Save ONE CSV file with all leagues (overwrites previous file)
             csv_filename = "moj_all_leagues.csv"
-            csv_path = RAW_DIR / csv_filename
+            csv_path = SOCCER_DATA_DIR / csv_filename
             combined_df.to_csv(csv_path, index=False, encoding='utf-8')
             print(f"\n[SAVED] {csv_filename}")
             print(f"[LOCATION] {csv_path}")
@@ -1032,12 +1038,12 @@ if __name__ == "__main__":
     
     else:
         # Default: Auto-discover and scrape all leagues
-        print("MoJ Selenium Scraper")
+        print("MoJ Soccer Scraper")
         print("="*60)
         print("\nUsage:")
-        print("  python fetch_moj_selenium.py              # Auto-scrape all leagues (default)")
-        print("  python fetch_moj_selenium.py --discover   # Only discover leagues (no scraping)")
-        print("  python fetch_moj_selenium.py --all        # Same as default")
+        print("  python fetch_moj_soccer.py              # Auto-scrape all leagues (default)")
+        print("  python fetch_moj_soccer.py --discover   # Only discover leagues (no scraping)")
+        print("  python fetch_moj_soccer.py --all        # Same as default")
         print()
         
         # Automatically scrape all leagues
