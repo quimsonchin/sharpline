@@ -7,8 +7,11 @@ RAPIDAPI_KEY = "b66793e559mshe150d72f5dd0bb9p1f416fjsn61e73f10d6a6"
 RAPIDAPI_HOST = os.getenv("RAPIDAPI_HOST", "pinnacle-odds.p.rapidapi.com")
 
 # Map league codes to Pinnacle's sport IDs
+# Note: Pinnacle API uses sport_id for ALL leagues in that sport
+# "EPL" returns ALL soccer matches (not just English Premier League)
 LEAGUE_MAP = {
-    "EPL": {"sport_id": 1, "sport": "soccer"},
+    "EPL": {"sport_id": 1, "sport": "soccer"},  # Returns ALL soccer leagues
+    "SOCCER": {"sport_id": 1, "sport": "soccer"},  # Alias for EPL
     "BASKETBALL": {"sport_id": 4, "sport": "basketball"},
     "HOCKEY": {"sport_id": 19, "sport": "hockey"},
     "TENNIS": {"sport_id": 33, "sport": "tennis"},
