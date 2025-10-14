@@ -79,12 +79,11 @@ st.markdown("""
 
 # Load data
 @st.cache_data
-def load_data():
+def load_moneyline_data():
     script_dir = Path(__file__).parent.resolve()
-    # Go up one directory from dashboards/ to odds_pipeline/
     pipeline_dir = script_dir.parent
-    full_path = pipeline_dir / "output" / "Basketball" / "comparison_Basketball_moneyline.csv"
-    filtered_path = pipeline_dir / "output" / "Basketball" / "comparison_Basketball_moneyline_filtered.csv"
+    full_path = pipeline_dir / "sports_data" / "basketball" / "comparison_basketball_moneyline.csv"
+    filtered_path = pipeline_dir / "sports_data" / "basketball" / "comparison_basketball_moneyline_filtered.csv"
     
     try:
         df_all = pd.read_csv(full_path)
@@ -93,20 +92,65 @@ def load_data():
     except FileNotFoundError:
         return None, None
 
-df_all, df_filtered = load_data()
+@st.cache_data
+def load_spreads_data():
+    script_dir = Path(__file__).parent.resolve()
+    pipeline_dir = script_dir.parent
+    full_path = pipeline_dir / "sports_data" / "basketball" / "comparison_basketball_spreads.csv"
+    filtered_path = pipeline_dir / "sports_data" / "basketball" / "comparison_basketball_spreads_filtered.csv"
+    
+    try:
+        df_all = pd.read_csv(full_path)
+        df_filtered = pd.read_csv(filtered_path)
+        return df_all, df_filtered
+    except FileNotFoundError:
+        return None, None
 
 # Header
-col_title, col_refresh = st.columns([4, 1])
+col_title, col_bet_type, col_refresh = st.columns([3, 2, 1])
 with col_title:
     st.title("Basketball Odds | MoJ vs Pinnacle")
     st.markdown("**Identify positive Expected Value (EV) Basketball betting opportunities**")
+with col_bet_type:
+    st.markdown("") # Spacer
+    bet_type = st.radio(
+        "Bet Type",
+        options=["Moneyline", "Point Spreads"],
+        horizontal=True,
+        key="bet_type_selector"
+    )
 with col_refresh:
     st.markdown("") # Spacer
+    st.markdown("") # Extra spacer for alignment
     if st.button("Refresh Data", use_container_width=True):
         st.cache_data.clear()
         st.rerun()
 
 st.markdown("---")
+
+# Load appropriate data based on bet type selection
+if bet_type == "Moneyline":
+    df_all, df_filtered = load_moneyline_data()
+    bet_description = "2-way moneyline (includes OT, no draw)"
+else:
+    df_all, df_filtered = load_spreads_data()
+    bet_description = "Point spreads (handicap betting)"
+    
+    # Rename spread columns to match moneyline column names for compatibility
+    if df_all is not None and not df_all.empty:
+        df_all = df_all.rename(columns={
+            'pin_home_spread_odds': 'pin_home_odds',
+            'pin_away_spread_odds': 'pin_away_odds',
+            'moj_home_spread_odds': 'moj_home_odds',
+            'moj_away_spread_odds': 'moj_away_odds'
+        })
+    if df_filtered is not None and not df_filtered.empty:
+        df_filtered = df_filtered.rename(columns={
+            'pin_home_spread_odds': 'pin_home_odds',
+            'pin_away_spread_odds': 'pin_away_odds',
+            'moj_home_spread_odds': 'moj_home_odds',
+            'moj_away_spread_odds': 'moj_away_odds'
+        })
 
 # Color Legend at top
 with st.expander("Color Legend & Guide", expanded=False):
@@ -130,12 +174,12 @@ with st.expander("Color Legend & Guide", expanded=False):
         - **Pale Green**: Delta > 0.3 (Good advantage)
         """)
         st.markdown("**Note:** Delta = MoJ Odds - Pinnacle Odds")
-        st.markdown("**Basketball Note:** 2-way moneyline (includes OT/SO, no draw)")
+        st.markdown(f"**Basketball Note:** {bet_description}")
 
 st.markdown("---")
 
 if df_all is None:
-    st.error("ERROR: No comparison data found. Run `python compare_driver_Basketball.py` first!")
+    st.error(f"ERROR: No {bet_type.lower()} comparison data found. Run `python compare_driver_basketball.py` first!")
     st.stop()
 
 # Define helper functions
@@ -309,10 +353,15 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
                 else:
                     formatted_datetime = "TBD"
                 
+                # Add handicap info for spreads
+                match_display = f"{row['home']} vs {row['away']}"
+                if 'handicap' in row and pd.notna(row['handicap']):
+                    match_display += f" (±{abs(row['handicap']):.1f})"
+                
                 best_bets.append({
                     'Date & Time': formatted_datetime,
                     'League': row['league'],
-                    'Match': f"{row['home']} vs {row['away']}",
+                    'Match': match_display,
                     'Best Bet': f"{bet_type}: {team}",
                     'MoJ Home': f"{row['moj_home_odds']:.2f}" if pd.notna(row['moj_home_odds']) else "N/A",
                     'MoJ Away': f"{row['moj_away_odds']:.2f}" if pd.notna(row['moj_away_odds']) else "N/A",
@@ -385,11 +434,17 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
             row['moj_home_odds'] <= max_moj_odds_global and row['pin_home_odds'] <= max_pin_odds_global and 
             row['moj_home_odds'] - row['pin_home_odds'] >= moj_delta_threshold):
             home_delta = row['moj_home_odds'] - row['pin_home_odds']
+            
+            # Add handicap info for spreads
+            match_display = f"{row['home']} vs {row['away']}"
+            if 'handicap' in row and pd.notna(row['handicap']):
+                match_display += f" (±{abs(row['handicap']):.1f})"
+            
             moj_favored_bets.append({
                 'Date & Time': formatted_datetime,
                 'Pin League': row['league'],
                 'MoJ League': row.get('moj_league', 'N/A'),
-                'Match': f"{row['home']} vs {row['away']}",
+                'Match': match_display,
                 'Bet Type': row['home'],
                 'MoJ Odds': f"{row['moj_home_odds']:.2f}",
                 'Pin Odds': f"{row['pin_home_odds']:.2f}",
@@ -401,11 +456,17 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
             row['moj_away_odds'] <= max_moj_odds_global and row['pin_away_odds'] <= max_pin_odds_global and 
             row['moj_away_odds'] - row['pin_away_odds'] >= moj_delta_threshold):
             away_delta = row['moj_away_odds'] - row['pin_away_odds']
+            
+            # Add handicap info for spreads
+            match_display = f"{row['home']} vs {row['away']}"
+            if 'handicap' in row and pd.notna(row['handicap']):
+                match_display += f" (±{abs(row['handicap']):.1f})"
+            
             moj_favored_bets.append({
                 'Date & Time': formatted_datetime,
                 'Pin League': row['league'],
                 'MoJ League': row.get('moj_league', 'N/A'),
-                'Match': f"{row['home']} vs {row['away']}",
+                'Match': match_display,
                 'Bet Type': row['away'],
                 'MoJ Odds': f"{row['moj_away_odds']:.2f}",
                 'Pin Odds': f"{row['pin_away_odds']:.2f}",
@@ -541,7 +602,7 @@ if view_mode in ["Complete Comparison", "All Views"]:
             return ''
 
     # Apply styling (2-way markets - no draw columns)
-    styled_df = df_display.style.applymap(
+    styled_df = df_display.style.map(
         color_ev,
         subset=['EV Home %', 'EV Away %']
     ).format({

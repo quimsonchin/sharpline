@@ -28,7 +28,7 @@ HOCKEY_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/hockey"
 LEAGUE_URLS = {}
 
 # Directory for saving hockey data
-HOCKEY_DATA_DIR = Path(__file__).parent.parent / "data" / "hockey"
+HOCKEY_DATA_DIR = Path(__file__).parent.parent.parent / "sports_data" / "hockey"
 HOCKEY_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 

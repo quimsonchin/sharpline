@@ -25,7 +25,7 @@ from webdriver_manager.chrome import ChromeDriverManager
 TENNIS_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/tennis"
 
 # Directory for saving tennis data
-TENNIS_DATA_DIR = Path(__file__).parent.parent / "data" / "tennis"
+TENNIS_DATA_DIR = Path(__file__).parent.parent.parent / "sports_data" / "tennis"
 TENNIS_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 

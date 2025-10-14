@@ -1,0 +1,6 @@
+league,moj_league,home,away,handicap,pin_home_spread_odds,pin_away_spread_odds,pin_home_prob_nv,pin_away_prob_nv,moj_home_spread_odds,moj_away_spread_odds,ev_home,ev_away,ev_home_per_100,ev_away_per_100,match_quality,notes,delta_home,delta_away
+Europe - Euroleague,EuroLeague,ASVEL Lyon-Villeurbanne,Panathinaikos,-15.5,1.869,1.99,0.516,0.484,1.75,1.75,-0.098,-0.152,-9.756,-15.244,100,Point spread comparison,-0.119,-0.24
+Europe - Euroleague,EuroLeague,Partizan Belgrade,Real Madrid,-8.0,1.892,1.961,0.509,0.491,1.8,1.7,-0.084,-0.165,-8.388,-16.522,100,Point spread comparison,-0.092,-0.261
+Europe - Euroleague,EuroLeague,Saski Baskonia,Paris Basketball,-5.5,1.961,1.892,0.491,0.509,1.8,1.7,-0.116,-0.135,-11.612,-13.478,100,Point spread comparison,-0.161,-0.192
+Europe - Euroleague,EuroLeague,Hapoel Tel Aviv,Valencia,1.0,2.01,1.847,0.479,0.521,1.75,1.75,-0.162,-0.088,-16.198,-8.802,100,Point spread comparison,-0.26,-0.097
+Europe - Euroleague,EuroLeague,Monaco,Virtus Bologna,4.5,1.943,1.909,0.496,0.504,1.8,1.7,-0.108,-0.142,-10.794,-14.25,100,Point spread comparison,-0.143,-0.209

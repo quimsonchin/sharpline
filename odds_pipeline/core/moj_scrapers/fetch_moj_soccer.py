@@ -21,20 +21,20 @@ from selenium.common.exceptions import TimeoutException, NoSuchElementException
 from webdriver_manager.chrome import ChromeDriverManager
 
 
-# Base URL for Basketball betting
-Basketball_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/Basketball"
+# Base URL for soccer betting
+SOCCER_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/soccer"
 
 # League URL mappings (will be auto-discovered on first run)
 LEAGUE_URLS = {}
 
-# Directory for saving Basketball data
-BASKETBALL_DATA_DIR = Path(__file__).parent.parent / "data" / "basketball"
-BASKETBALL_DATA_DIR.mkdir(parents=True, exist_ok=True)
+# Directory for saving soccer data
+SOCCER_DATA_DIR = Path(__file__).parent.parent.parent / "sports_data" / "soccer"
+SOCCER_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def discover_Basketball_leagues(headless: bool = True) -> dict:
+def discover_soccer_leagues(headless: bool = True) -> dict:
     """
-    Scan MoJ website to discover all available Basketball leagues
+    Scan MoJ website to discover all available soccer leagues
     
     Args:
         headless: Run browser in background
@@ -45,13 +45,13 @@ def discover_Basketball_leagues(headless: bool = True) -> dict:
     driver = None
     try:
         print(f"\n{'='*60}")
-        print("DISCOVERING Basketball LEAGUES")
+        print("DISCOVERING SOCCER LEAGUES")
         print(f"{'='*60}")
         
         driver = create_driver(headless=headless)
         
-        print(f"\n[INFO] Loading: {Basketball_BASE_URL}")
-        driver.get(Basketball_BASE_URL)
+        print(f"\n[INFO] Loading: {SOCCER_BASE_URL}")
+        driver.get(SOCCER_BASE_URL)
         # Wait for page to be ready
         WebDriverWait(driver, 10).until(
             lambda d: d.execute_script('return document.readyState') == 'complete'
@@ -72,27 +72,27 @@ def discover_Basketball_leagues(headless: bool = True) -> dict:
         except Exception as e:
             print(f"[INFO] Cookie handling skipped")
         
-        # Click the Basketball menu to expand it
+        # Click the Soccer menu to expand it
         try:
-            print("[INFO] Clicking Basketball menu to expand leagues...")
+            print("[INFO] Clicking Soccer menu to expand leagues...")
             
-            # Try multiple methods to find and click the Basketball menu
+            # Try multiple methods to find and click the Soccer menu
             clicked = False
             
             # Method 1: By onclick attribute
             try:
-                Basketball_link = driver.find_element(By.CSS_SELECTOR, "a[onclick*='ouvrirActivite(28)']")
-                Basketball_link.click()
+                soccer_link = driver.find_element(By.CSS_SELECTOR, "a[onclick*='ouvrirActivite(49)']")
+                soccer_link.click()
                 clicked = True
             except:
                 pass
             
-            # Method 2: By span text containing "Basketball"
+            # Method 2: By span text containing "Soccer"
             if not clicked:
                 try:
                     spans = driver.find_elements(By.TAG_NAME, "span")
                     for span in spans:
-                        if span.get_attribute("id") and "nomActivite-28" in span.get_attribute("id"):
+                        if span.get_attribute("id") and "nomActivite-49" in span.get_attribute("id"):
                             parent_link = span.find_element(By.XPATH, "..")
                             parent_link.click()
                             clicked = True
@@ -106,14 +106,14 @@ def discover_Basketball_leagues(headless: bool = True) -> dict:
                     WebDriverWait(driver, 5).until(
                         EC.presence_of_element_located((By.CSS_SELECTOR, "li[idactivite]"))
                     )
-                    print("[INFO] Basketball menu expanded")
+                    print("[INFO] Soccer menu expanded")
                 except TimeoutException:
                     print("[WARNING] Menu may not have expanded properly")
             else:
-                print("[WARNING] Could not find Basketball menu to click")
+                print("[WARNING] Could not find Soccer menu to click")
                 
         except Exception as e:
-            print(f"[WARNING] Error clicking Basketball menu: {e}")
+            print(f"[WARNING] Error clicking Soccer menu: {e}")
         
         discovered_leagues = {}
         
@@ -193,11 +193,11 @@ def discover_Basketball_leagues(headless: bool = True) -> dict:
                     # Skip items that don't match the expected structure
                     continue
             
-            # Method 2: Fallback - look for any links with /Basketball/ and /matches
+            # Method 2: Fallback - look for any links with /soccer/ and /matches
             if not discovered_leagues:
                 print("[INFO] Trying fallback method...")
                 
-                all_links = driver.find_elements(By.CSS_SELECTOR, "a[href*='/Basketball/'][href*='/matches']")
+                all_links = driver.find_elements(By.CSS_SELECTOR, "a[href*='/soccer/'][href*='/matches']")
                 for link in all_links:
                     try:
                         href = link.get_attribute("href")
@@ -319,52 +319,18 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
     except:
         pass  # No cookie popup or already accepted
     
-    # Basketball: Need to expand "Match winner - 2 way" section to see moneyline
+    # Optimized scrolling: single scroll to trigger lazy loading
     try:
-        # Try to click "Match winner - 2 way" expand button
-        time.sleep(1)
-        try:
-            expand_buttons = driver.find_elements(By.CSS_SELECTOR, "img[name='Match winner - 2 way']")
-            if expand_buttons:
-                for btn in expand_buttons:
-                    try:
-                        btn.click()
-                        print("[INFO] Expanded 'Match winner - 2 way' section")
-                        time.sleep(1)  # Wait longer after clicking
-                    except:
-                        pass
-            else:
-                # Try alternative: click by h3 text
-                try:
-                    h3_elements = driver.find_elements(By.TAG_NAME, "h3")
-                    for h3 in h3_elements:
-                        if "Match winner - 2 way" in h3.text or "Match winner" in h3.text:
-                            h3.click()
-                            print("[INFO] Clicked Match winner section")
-                            time.sleep(1)
-                            break
-                except:
-                    pass
-        except:
-            print("[INFO] Could not find expand button")
-        
         # Scroll to bottom to trigger lazy loading
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
-        time.sleep(2)  # Wait longer for content to load
-        
-        # Wait for content to be present (basketball uses gabarit1colonne for 2-way)
-        try:
-            WebDriverWait(driver, 10).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable"))
-            )
-            print(f"[INFO] Found match elements")
-        except TimeoutException:
-            print(f"[WARNING] Timeout waiting for match elements")
-            # Debug: check what's on the page
-            all_tds = driver.find_elements(By.TAG_NAME, "td")
-            print(f"[DEBUG] Found {len(all_tds)} total td elements on page")
+        # Wait for content to be present (smart wait instead of fixed sleep)
+        WebDriverWait(driver, 8).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable"))
+        )
+    except TimeoutException:
+        print(f"[WARNING] Timeout waiting for match elements after scroll")
     except Exception as e:
-        print(f"[WARNING] Scrolling/expanding failed: {e}")
+        print(f"[WARNING] Scrolling failed: {e}")
     
     # Save page source for debugging (optional - uncomment if needed)
     # timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -377,51 +343,47 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
     
     # Find table rows with match data
     try:
-        # Wait for odds elements to be present AND have text content (2-way markets)
+        # Wait for odds elements to be present AND have text content
         try:
             WebDriverWait(driver, 15).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable span.souligne"))
+                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable span.souligne"))
             )
             # No additional sleep needed - WebDriverWait already ensures elements are present
         except TimeoutException:
-            print("[WARNING] Timeout waiting for match elements with odds")
+            print("[WARNING] Timeout waiting for match elements")
             return matches
         
-        # Look for TEAM 1 cells (gabarit1colonne1) ONLY in the "Match winner - 2 way" section
-        # This specifically targets 2-way moneyline only (excludes point spreads)
-        # The moneyline section is in div[expandableid="1001"]
-        try:
-            moneyline_section = driver.find_element(By.CSS_SELECTOR, "div[expandableid='1001']")
-            home_cells = moneyline_section.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
-            print(f"[INFO] Found {len(home_cells)} potential 2-way moneyline bets in expandableid=1001")
-        except:
-            # Fallback: get all cells but filter out point spreads later
-            home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
-            print(f"[INFO] Found {len(home_cells)} potential 2-way bets (will filter point spreads)")
+        # Look for HOME team cells (gabarit4colonne1) which are the first cell of each Match Winner bet
+        # This specifically targets 1X2 (Home/Draw/Away) betting markets only
+        home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit4colonne1.selectable")
+        print(f"[INFO] Found {len(home_cells)} potential Match Winner bets")
         
         if not home_cells:
             print("[WARNING] No match data found on page")
             return matches
         
-        # For each team 1 cell, find its team 2 sibling (2-way market)
+        # For each home cell, find its draw and away siblings
         for idx, home_cell in enumerate(home_cells, 1):
             try:
                 # Get the parent row
                 parent = home_cell.find_element(By.XPATH, "..")
                 
-                # Find team 2 (gabarit1colonne2) cell in same row
-                away_cell = parent.find_element(By.CSS_SELECTOR, "td.gabarit1colonne2.selectable")
+                # Find draw (gabarit4colonne2) and away (gabarit4colonne3) cells in same row
+                draw_cell = parent.find_element(By.CSS_SELECTOR, "td.gabarit4colonne2.selectable")
+                away_cell = parent.find_element(By.CSS_SELECTOR, "td.gabarit4colonne3.selectable")
                 
-                # Validate this is a 2-way moneyline bet (should have both: team 1, team 2)
-                if not (home_cell and away_cell):
+                # Validate this is a Match Winner bet (should have all three: home, draw, away)
+                if not (home_cell and draw_cell and away_cell):
+                    print(f"[DEBUG] Skipping row {idx}: Missing Match Winner structure")
                     continue
                 
-                # Basketball: cells might not have .text immediately visible
-                # Use descactivite attribute instead (more reliable)
-                home_desc = home_cell.get_attribute("descactivite")
-                away_desc = away_cell.get_attribute("descactivite")
+                # Additional validation: check if cells contain team names and odds
+                home_text = home_cell.text.strip()
+                draw_text = draw_cell.text.strip()
+                away_text = away_cell.text.strip()
                 
-                if not (home_desc and away_desc):
+                if not (home_text and draw_text and away_text):
+                    print(f"[DEBUG] Skipping row {idx}: Empty Match Winner cells")
                     continue
                 
                 # Extract match time from the row
@@ -454,8 +416,8 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
                 except:
                     pass
                 
-                # Extract match data (2-way markets - no draw)
-                match_data = extract_from_cells_2way(home_cell, away_cell, league_name, idx)
+                # Extract match data
+                match_data = extract_from_cells(home_cell, draw_cell, away_cell, league_name, idx)
                 if match_data:
                     # Add datetime information
                     if match_date and match_time:
@@ -469,14 +431,8 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
                     matches.append(match_data)
                     if len(matches) % 10 == 0:
                         print(f"[PROGRESS] Extracted {len(matches)} matches...")
-                elif idx <= 3:
-                    # Debug why extraction failed for first few rows
-                    home_desc = home_cell.get_attribute("descactivite")
-                    print(f"[DEBUG] Row {idx} extract failed: home_desc={home_desc}")
             except Exception as e:
                 # Skip this match if we can't find all three cells
-                if idx <= 3:
-                    print(f"[DEBUG] Row {idx} exception: {e}")
                 continue
         
         print(f"[SUCCESS] Extracted {len(matches)} matches from {league_name}")
@@ -487,89 +443,9 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
         return matches
 
 
-def extract_from_cells_2way(home_cell, away_cell, league_name: str, idx: int) -> Optional[Dict]:
-    """
-    Extract match data from MoJ 2-way moneyline selectable cells (Basketball)
-    
-    Based on HTML:
-    <td class="gabarit1colonne1 colonneCentre selectable" descactivite="Edmonton">
-      <span class="souligne">Edmonton<br>1.55</span>
-    </td>
-    """
-    try:
-        match_data = {
-            "league": league_name,
-        }
-        
-        # Extract team 1 and odds
-        try:
-            home_team = home_cell.get_attribute("descactivite")
-            
-            # Skip if this is a point spread bet (contains "+/-" and "pt(s)")
-            if home_team and ('+' in home_team or '-' in home_team) and 'pt' in home_team.lower():
-                return None
-            
-            if home_team:
-                match_data["home"] = home_team
-            
-            # Get odds from souligne span - use innerText/textContent for reliability
-            souligne = home_cell.find_element(By.CLASS_NAME, "souligne")
-            inner_text = souligne.get_attribute("innerText") or souligne.get_attribute("textContent") or souligne.text
-            lines = inner_text.strip().split('\n')
-            if len(lines) >= 2:
-                if not home_team:
-                    match_data["home"] = lines[0].strip()
-                match_data["home_odds"] = parse_odds(lines[1].strip())
-        except Exception as e:
-            if idx <= 3:
-                print(f"[DEBUG] Row {idx} home odds fail: {e}")
-            pass
-        
-        # Extract team 2 and odds
-        try:
-            away_team = away_cell.get_attribute("descactivite")
-            
-            # Skip if this is a point spread bet
-            if away_team and ('+' in away_team or '-' in away_team) and 'pt' in away_team.lower():
-                return None
-            
-            if away_team:
-                match_data["away"] = away_team
-            
-            souligne = away_cell.find_element(By.CLASS_NAME, "souligne")
-            inner_text = souligne.get_attribute("innerText") or souligne.get_attribute("textContent") or souligne.text
-            lines = inner_text.strip().split('\n')
-            if len(lines) >= 2:
-                if not away_team:
-                    match_data["away"] = lines[0].strip()
-                match_data["away_odds"] = parse_odds(lines[1].strip())
-        except Exception as e:
-            if idx <= 3:
-                print(f"[DEBUG] Row {idx} away odds fail: {e}")
-            pass
-        
-        # 2-way market - no draw
-        match_data["draw_odds"] = None
-        
-        # Return if we have at least odds
-        if "home_odds" in match_data and "away_odds" in match_data:
-            return match_data
-        else:
-            # Debug why we're not returning data
-            if idx <= 3:
-                print(f"[DEBUG] Row {idx} missing odds: has_home_odds={'home_odds' in match_data}, has_away_odds={'away_odds' in match_data}")
-                print(f"[DEBUG] Row {idx} data: {match_data}")
-            return None
-        
-    except Exception as e:
-        if idx <= 3:
-            print(f"[DEBUG] Row {idx} extract exception: {e}")
-        return None
-
-
 def extract_from_cells(home_cell, draw_cell, away_cell, league_name: str, idx: int) -> Optional[Dict]:
     """
-    Extract match data from MoJ 3-way selectable cells (Soccer)
+    Extract match data from MoJ selectable cells
     
     Based on HTML:
     <td class="gabarit4colonne1 colonneCentre selectable" descactivite="Morocco U20">
@@ -979,10 +855,10 @@ def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def load_Basketball_league(league_name: str, tz_local: str = "America/Toronto", headless: bool = False) -> pd.DataFrame:
+def load_soccer_league(league_name: str, tz_local: str = "America/Toronto", headless: bool = False) -> pd.DataFrame:
     """
-    Main function to load odds for a Basketball league using Selenium
-    Public API used by compare_driver_Basketball.py
+    Main function to load odds for a soccer league using Selenium
+    Public API used by compare_driver_soccer.py
     
     Args:
         league_name: Name of the league (must be in LEAGUE_URLS)
@@ -997,7 +873,7 @@ def load_Basketball_league(league_name: str, tz_local: str = "America/Toronto", 
     # Auto-discover leagues if LEAGUE_URLS is empty
     if not LEAGUE_URLS:
         print("[INFO] No leagues configured, auto-discovering...")
-        LEAGUE_URLS = discover_Basketball_leagues(headless=headless)
+        LEAGUE_URLS = discover_soccer_leagues(headless=headless)
     
     if league_name not in LEAGUE_URLS:
         print(f"[ERROR] League '{league_name}' not found in LEAGUE_URLS")
@@ -1007,7 +883,7 @@ def load_Basketball_league(league_name: str, tz_local: str = "America/Toronto", 
         
         # Try fuzzy match
         print(f"\n[HINT] Try using --all to get all leagues at once:")
-        print(f"  python fetch_moj_Basketball.py --all")
+        print(f"  python fetch_moj_soccer.py --all")
         return pd.DataFrame()
     
     driver = None
@@ -1047,9 +923,9 @@ def load_Basketball_league(league_name: str, tz_local: str = "America/Toronto", 
             driver.quit()
 
 
-def load_all_basketball_leagues(headless: bool = False) -> pd.DataFrame:
+def load_all_soccer_leagues(headless: bool = False) -> pd.DataFrame:
     """
-    Load odds from ALL available Basketball leagues and save to ONE CSV file
+    Load odds from ALL available soccer leagues and save to ONE CSV file
     Uses ONE browser instance for all leagues (much faster)
     
     Args:
@@ -1063,7 +939,7 @@ def load_all_basketball_leagues(headless: bool = False) -> pd.DataFrame:
     # Discover leagues if not already done
     if not LEAGUE_URLS:
         print("[INFO] Discovering available leagues...")
-        LEAGUE_URLS = discover_Basketball_leagues(headless=headless)
+        LEAGUE_URLS = discover_soccer_leagues(headless=headless)
     
     if not LEAGUE_URLS:
         print("[ERROR] No leagues found")
@@ -1114,7 +990,7 @@ def load_all_basketball_leagues(headless: bool = False) -> pd.DataFrame:
             
             # Save ONE CSV file with all leagues (overwrites previous file)
             csv_filename = "moj_all_leagues.csv"
-            csv_path = BASKETBALL_DATA_DIR / csv_filename
+            csv_path = SOCCER_DATA_DIR / csv_filename
             combined_df.to_csv(csv_path, index=False, encoding='utf-8')
             print(f"\n[SAVED] {csv_filename}")
             print(f"[LOCATION] {csv_path}")
@@ -1140,7 +1016,7 @@ if __name__ == "__main__":
     
     if len(sys.argv) > 1 and sys.argv[1] == "--discover":
         # Discover available leagues
-        leagues = discover_Basketball_leagues(headless=False)
+        leagues = discover_soccer_leagues(headless=False)
         print("\n" + "="*60)
         print("DISCOVERED LEAGUES")
         print("="*60)
@@ -1151,7 +1027,7 @@ if __name__ == "__main__":
     
     elif len(sys.argv) > 1 and sys.argv[1] == "--all":
         # Scrape all available leagues
-        df = load_all_basketball_leagues(headless=False)
+        df = load_all_soccer_leagues(headless=False)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all leagues")
@@ -1162,16 +1038,16 @@ if __name__ == "__main__":
     
     else:
         # Default: Auto-discover and scrape all leagues
-        print("MoJ Basketball Scraper")
+        print("MoJ Soccer Scraper")
         print("="*60)
         print("\nUsage:")
-        print("  python fetch_moj_Basketball.py              # Auto-scrape all leagues (default)")
-        print("  python fetch_moj_Basketball.py --discover   # Only discover leagues (no scraping)")
-        print("  python fetch_moj_Basketball.py --all        # Same as default")
+        print("  python fetch_moj_soccer.py              # Auto-scrape all leagues (default)")
+        print("  python fetch_moj_soccer.py --discover   # Only discover leagues (no scraping)")
+        print("  python fetch_moj_soccer.py --all        # Same as default")
         print()
         
         # Automatically scrape all leagues
-        df = load_all_basketball_leagues(headless=False)
+        df = load_all_soccer_leagues(headless=False)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all leagues")
@@ -1179,5 +1055,4 @@ if __name__ == "__main__":
             print(df.head(10).to_string())
         else:
             print("\n[ERROR] No data fetched from any league")
-
 

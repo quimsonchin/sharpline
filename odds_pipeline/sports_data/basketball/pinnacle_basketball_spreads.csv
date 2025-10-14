@@ -1,0 +1,1792 @@
+league,match_datetime_utc,home,away,handicap,home_spread_odds,away_spread_odds,source
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-7.5,1.884,1.961,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-5.0,1.574,2.42,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-5.5,1.621,2.32,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-6.0,1.671,2.23,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-6.5,1.729,2.15,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-7.0,1.8,2.06,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-8.0,1.97,1.877,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-8.5,2.05,1.8,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-9.0,2.13,1.729,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-9.5,2.22,1.68,pinnacle
+NBA,2025-10-21 23:40:00,Oklahoma City Thunder,Houston Rockets,-10.0,2.31,1.628,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,1.5,1.892,1.952,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,4.0,1.588,2.39,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,3.5,1.636,2.29,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,3.0,1.689,2.2,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,2.5,1.751,2.12,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,2.0,1.819,2.04,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,1.0,1.943,1.9,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,-1.0,2.05,1.8,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,-1.5,2.09,1.757,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,-2.0,2.17,1.709,pinnacle
+NBA,2025-10-22 02:10:00,Los Angeles Lakers,Golden State Warriors,-2.5,2.25,1.662,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,5.5,1.84,1.98,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,3.0,2.22,1.649,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,3.5,2.14,1.699,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,4.0,2.07,1.751,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,4.5,1.99,1.819,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,5.0,1.917,1.892,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,6.0,1.763,2.07,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,6.5,1.699,2.15,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,7.0,1.641,2.24,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,7.5,1.591,2.33,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:30:00,CA Platense,IA Central Cordoba,8.0,1.552,2.42,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,15.5,1.833,1.909,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,13.0,2.21,1.595,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,13.5,2.14,1.636,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,14.0,2.06,1.689,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,14.5,1.99,1.751,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,15.0,1.909,1.826,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,16.0,1.751,1.99,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,16.5,1.684,2.07,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,17.0,1.628,2.15,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,17.5,1.581,2.24,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Welcome,Club Nacional,18.0,1.537,2.32,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,5.5,1.917,1.826,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,3.0,2.28,1.505,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,3.5,2.2,1.546,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,4.0,2.12,1.595,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,4.5,2.04,1.649,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,5.0,1.961,1.714,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,6.0,1.793,1.869,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,6.5,1.719,1.943,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,7.0,1.657,2.02,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,7.5,1.609,2.09,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Ganaderas de Hatillo,Pollitas de Isabela,8.0,1.564,2.17,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,6.0,1.884,1.854,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,3.5,2.24,1.526,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,4.0,2.16,1.568,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,4.5,2.08,1.617,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,5.0,2.0,1.675,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,5.5,1.925,1.74,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,6.5,1.763,1.9,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,7.0,1.694,1.97,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,7.5,1.636,2.05,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,8.0,1.588,2.13,pinnacle
+Puerto Rico - Superior Nacional Women,2025-10-15 00:00:00,Leonas De Ponce,Explosivas de Moca,8.5,1.543,2.21,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-5.5,1.925,1.892,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-8.0,2.34,1.588,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-7.5,2.25,1.632,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-7.0,2.17,1.684,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-6.5,2.09,1.746,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-6.0,2.01,1.813,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-5.0,1.84,1.98,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-4.5,1.769,2.06,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-4.0,1.704,2.13,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-3.5,1.653,2.22,pinnacle
+Argentina - Liga Nacional,2025-10-14 23:00:00,Ferro Carril Oeste,San Martin Corrientes,-3.0,1.609,2.3,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-5.0,1.833,1.833,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-7.5,2.23,1.531,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-7.0,2.15,1.574,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-6.5,2.07,1.625,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-6.0,1.99,1.68,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-5.5,1.917,1.751,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-4.5,1.757,1.909,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-4.0,1.689,1.99,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-3.5,1.628,2.06,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-3.0,1.581,2.14,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Veltex Shizuoka,Bambitious Nara,-2.5,1.537,2.22,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-1.0,1.826,1.84,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-3.5,2.17,1.561,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-3.0,2.09,1.609,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-2.5,2.01,1.662,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-2.0,1.943,1.719,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,-1.5,1.877,1.781,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,1.0,1.724,1.943,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,1.5,1.68,2.0,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,2.0,1.625,2.07,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,2.5,1.581,2.14,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Fukui Blowwinds,Shinshu Brave Warriors,3.0,1.537,2.21,pinnacle
+Slovenia - Cup Women,2025-10-15 19:00:00,ZKD Ilirija,Triglav,7.0,1.813,1.787,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-7.5,1.787,1.877,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-10.0,2.16,1.568,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-9.5,2.09,1.613,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-9.0,2.01,1.662,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-8.5,1.943,1.724,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-8.0,1.862,1.793,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-7.0,1.714,1.961,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-6.5,1.649,2.04,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-6.0,1.591,2.12,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-5.5,1.543,2.2,pinnacle
+Lithuania - Cup,2025-10-15 15:30:00,BC Juventus Utena,BC Jonava,-5.0,1.502,2.29,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-16.5,1.833,1.833,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-19.0,2.22,1.534,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-18.5,2.14,1.578,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-18.0,2.06,1.628,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-17.5,1.99,1.684,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-17.0,1.909,1.757,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-16.0,1.751,1.917,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-15.5,1.684,1.99,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-15.0,1.625,2.07,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-14.5,1.578,2.15,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Valmiera Glass VIA,Fyllingen BK,-14.0,1.534,2.22,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,5.0,1.84,1.826,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,2.5,2.23,1.529,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,3.0,2.16,1.571,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,3.5,2.08,1.617,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,4.0,2.0,1.675,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,4.5,1.917,1.746,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,5.5,1.763,1.9,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,6.0,1.694,1.98,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,6.5,1.632,2.06,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,7.0,1.584,2.13,pinnacle
+Adriatic League Women,2025-10-15 16:00:00,ZKK Orlovi,KK Partizan Belgrade,7.5,1.54,2.21,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,6.0,1.781,1.884,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,3.5,2.15,1.574,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,4.0,2.08,1.617,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,4.5,2.0,1.671,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,5.0,1.925,1.729,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,5.5,1.854,1.806,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,6.5,1.704,1.97,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,7.0,1.641,2.05,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,7.5,1.584,2.13,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,8.0,1.537,2.22,pinnacle
+Russia - Super League,2025-10-15 16:00:00,Tambov,Dynamo Vladivostok,8.5,1.497,2.3,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,1.0,1.833,1.833,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,-3.0,2.26,1.571,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,-2.5,2.17,1.617,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,-2.0,2.1,1.662,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,-1.5,2.03,1.714,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,-1.0,1.98,1.763,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,1.5,1.813,1.917,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,2.0,1.751,1.99,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,2.5,1.694,2.06,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,3.0,1.636,2.14,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,BK Opava,Brussels Basketball,3.5,1.591,2.22,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-13.0,1.806,1.862,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-15.5,2.18,1.555,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-15.0,2.11,1.598,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-14.5,2.03,1.649,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-14.0,1.952,1.709,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-13.5,1.884,1.781,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-12.5,1.724,1.943,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-12.0,1.662,2.02,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-11.5,1.602,2.1,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-11.0,1.555,2.18,pinnacle
+Lithuania - LMKL Women,2025-10-15 16:30:00,LCC,Kauno Aistes-LSMU,-10.5,1.512,2.26,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-3.5,1.84,1.826,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-6.0,2.23,1.529,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-5.5,2.16,1.571,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-5.0,2.08,1.621,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-4.5,2.0,1.68,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-4.0,1.917,1.746,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-3.0,1.763,1.9,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-2.5,1.694,1.98,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-2.0,1.636,2.05,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-1.5,1.595,2.12,pinnacle
+Europe - ENBL,2025-10-15 18:00:00,Manchester Giants,BK Inter Bratislava,-1.0,1.564,2.17,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,4.0,1.909,1.763,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,1.5,2.31,1.492,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,2.0,2.23,1.529,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,2.5,2.16,1.571,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,3.0,2.08,1.625,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,3.5,1.99,1.689,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,4.5,1.819,1.84,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,5.0,1.746,1.909,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,5.5,1.684,1.98,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,6.0,1.632,2.05,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Virtus Lumezzane,Pallacanestro Crema,6.5,1.588,2.13,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-9.0,1.877,1.787,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-11.5,2.29,1.502,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-11.0,2.21,1.543,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-10.5,2.12,1.591,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-10.0,2.04,1.649,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-9.5,1.961,1.714,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-8.5,1.793,1.862,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-8.0,1.724,1.943,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-7.5,1.662,2.01,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-7.0,1.613,2.09,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Basket Jesi Academy,Power Basket Nocera,-6.5,1.568,2.16,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-4.5,1.833,1.833,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-7.0,2.27,1.564,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-6.5,2.19,1.609,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-6.0,2.11,1.657,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-5.5,2.03,1.719,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-5.0,1.952,1.787,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-4.0,1.787,1.952,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-3.5,1.719,2.03,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-3.0,1.657,2.1,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-2.5,1.609,2.19,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Civitus Allianz Vicenza,Rucker San Vendemiano,-2.0,1.571,2.26,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,2.5,1.854,1.813,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,-1.5,2.21,1.54,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,-1.0,2.16,1.568,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,1.0,2.05,1.636,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,1.5,2.0,1.68,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,2.0,1.925,1.74,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,3.0,1.775,1.884,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,3.5,1.704,1.961,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,4.0,1.645,2.04,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,4.5,1.595,2.11,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Casale Monferrato,Pallacanestro Fiorenzuola,5.0,1.552,2.19,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,1.5,1.884,1.781,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,-2.5,2.25,1.518,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,-2.0,2.18,1.555,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,-1.5,2.11,1.598,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,-1.0,2.05,1.641,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,1.0,1.943,1.729,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,2.0,1.813,1.847,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,2.5,1.746,1.909,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,3.0,1.684,1.98,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,3.5,1.628,2.06,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Bakery Basket Piacenza,Gema Montecatini,4.0,1.584,2.13,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-11.5,1.833,1.833,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-14.0,2.27,1.564,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-13.5,2.19,1.609,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-13.0,2.11,1.657,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-12.5,2.03,1.719,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-12.0,1.952,1.787,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-11.0,1.787,1.952,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-10.5,1.719,2.03,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-10.0,1.657,2.1,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-9.5,1.609,2.19,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Raggisolaris Faenza,Loreto Pesaro,-9.0,1.568,2.27,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,1.0,1.847,1.819,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,-3.0,2.22,1.534,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,-2.5,2.14,1.578,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,-2.0,2.07,1.621,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,-1.5,2.0,1.675,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,-1.0,1.952,1.719,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,1.5,1.787,1.869,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,2.0,1.724,1.943,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,2.5,1.666,2.01,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,3.0,1.613,2.09,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Legnano Knights,Herons Basket Montecatini,3.5,1.568,2.16,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,1.0,1.757,1.917,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,-3.0,2.15,1.632,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,-2.5,2.07,1.68,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,-2.0,2.0,1.729,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,-1.5,1.943,1.787,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,-1.0,1.892,1.84,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,1.5,1.74,2.01,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,2.0,1.68,2.08,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,2.5,1.625,2.16,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,3.0,1.574,2.25,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,ASD Latina Basket,Pelle Livorno,3.5,1.531,2.34,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-10.5,1.84,1.826,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-13.0,2.23,1.529,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-12.5,2.15,1.571,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-12.0,2.07,1.621,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-11.5,2.0,1.68,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-11.0,1.917,1.746,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-10.0,1.757,1.9,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-9.5,1.689,1.98,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-9.0,1.632,2.06,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-8.5,1.581,2.14,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Juvecaserta 2021,Virtus Imola,-8.0,1.54,2.21,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-3.0,1.909,1.763,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-5.5,2.33,1.483,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-5.0,2.25,1.523,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-4.5,2.16,1.568,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-4.0,2.08,1.625,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-3.5,1.99,1.689,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-2.5,1.826,1.833,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-2.0,1.757,1.9,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-1.5,1.699,1.961,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,-1.0,1.662,2.01,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Andrea Costa Imola,Consorzio Leonardo Servizi,1.0,1.598,2.11,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,3.0,1.8,1.862,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,-1.0,2.16,1.568,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,1.0,2.06,1.628,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,1.5,2.01,1.666,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,2.0,1.943,1.719,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,2.5,1.877,1.781,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,3.5,1.724,1.943,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,4.0,1.657,2.03,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,4.5,1.602,2.11,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,5.0,1.552,2.19,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,San Giobbe Chiusi,Ferrara Basket 2018,5.5,1.512,2.27,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-8.5,1.869,1.8,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-11.0,2.27,1.51,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-10.5,2.19,1.552,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-10.0,2.11,1.598,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-9.5,2.03,1.657,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-9.0,1.952,1.724,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-8.0,1.787,1.877,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-7.5,1.714,1.952,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-7.0,1.653,2.02,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-6.5,1.602,2.1,pinnacle
+Italy - Serie B,2025-10-15 18:30:00,Luiss Roma,Psa Sant Antimo,-6.0,1.558,2.18,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,2.0,1.84,1.826,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,-2.0,2.19,1.552,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,-1.5,2.12,1.595,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,-1.0,2.06,1.628,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,1.0,1.961,1.709,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,1.5,1.909,1.757,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,2.5,1.769,1.9,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,3.0,1.694,1.97,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,3.5,1.636,2.05,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,4.0,1.588,2.13,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Triple Threat,Jolly Jumpers Tubbergen,4.5,1.543,2.21,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,24.5,1.862,1.806,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,22.0,2.26,1.512,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,22.5,2.18,1.555,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,23.0,2.1,1.602,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,23.5,2.02,1.662,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,24.0,1.943,1.724,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,25.0,1.781,1.884,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,25.5,1.709,1.952,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,26.0,1.649,2.03,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,26.5,1.598,2.11,pinnacle
+Netherlands - Eredivisie Women,2025-10-15 18:30:00,Leiden,Landslake Lions,27.0,1.555,2.18,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-10.5,1.892,1.775,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-13.0,2.31,1.492,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-12.5,2.23,1.531,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-12.0,2.14,1.578,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-11.5,2.06,1.636,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-11.0,1.98,1.699,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-10.0,1.813,1.847,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-9.5,1.74,1.925,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-9.0,1.675,1.99,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-8.5,1.625,2.07,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Treviglio Brianza,Aurora Desio,-8.0,1.578,2.14,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-4.5,1.833,1.833,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-7.0,2.27,1.564,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-6.5,2.19,1.609,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-6.0,2.11,1.657,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-5.5,2.03,1.719,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-5.0,1.952,1.787,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-4.0,1.787,1.952,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-3.5,1.719,2.03,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-3.0,1.657,2.11,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-2.5,1.609,2.19,pinnacle
+Italy - Serie B,2025-10-15 18:45:00,Orlandina Basket,Grottacalda Piazza Armerina,-2.0,1.571,2.26,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-3.0,1.819,1.847,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-5.5,2.2,1.543,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-5.0,2.13,1.588,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-4.5,2.05,1.636,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-4.0,1.97,1.699,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-3.5,1.9,1.769,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-2.5,1.74,1.925,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-2.0,1.68,2.0,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-1.5,1.625,2.07,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,-1.0,1.591,2.12,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Elachem Vigevano 1955,UCC Assigeco Piacenza,1.0,1.534,2.22,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-2.5,1.826,1.84,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-5.0,2.21,1.54,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-4.5,2.13,1.584,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-4.0,2.05,1.632,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-3.5,1.98,1.694,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-3.0,1.9,1.763,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-2.0,1.751,1.917,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-1.5,1.689,1.98,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,-1.0,1.649,2.03,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,1.0,1.581,2.14,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Ristopro Fabriano,Basket Golfo Piombino,1.5,1.549,2.19,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,1.0,1.833,1.833,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,-3.0,2.21,1.543,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,-2.5,2.13,1.588,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,-2.0,2.06,1.632,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,-1.5,1.99,1.684,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,-1.0,1.943,1.729,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,1.5,1.775,1.884,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,2.0,1.714,1.952,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,2.5,1.657,2.02,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,3.0,1.602,2.1,pinnacle
+Italy - Serie B,2025-10-15 19:00:00,Pallacanestro Fulgor Fidenza,Fulgor Omegna Basket,3.5,1.558,2.18,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-7.5,1.8,1.869,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-10.0,2.17,1.561,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-9.5,2.1,1.606,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-9.0,2.02,1.657,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-8.5,1.943,1.719,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-8.0,1.869,1.787,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-7.0,1.719,1.952,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-6.5,1.653,2.03,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-6.0,1.595,2.11,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-5.5,1.549,2.19,pinnacle
+Iceland - Premier League Women,2025-10-15 19:15:00,UMF Njardvik,UMF Tindastoll,-5.0,1.507,2.28,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,1.0,1.892,1.892,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,-3.0,2.27,1.598,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,-2.5,2.19,1.641,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,-2.0,2.12,1.689,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,-1.5,2.05,1.74,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,-1.0,2.0,1.787,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,1.5,1.833,1.952,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,2.0,1.763,2.02,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,2.5,1.709,2.09,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,3.0,1.653,2.17,pinnacle
+Japan - B League,2025-10-15 10:05:00,Utsunomiya Brex,Chiba Jets Funabashi,3.5,1.606,2.26,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-7.5,1.869,1.909,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-10.0,2.27,1.598,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-9.5,2.19,1.645,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-9.0,2.11,1.694,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-8.5,2.03,1.757,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-8.0,1.952,1.826,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-7.0,1.793,2.0,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-6.5,1.724,2.08,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-6.0,1.662,2.16,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-5.5,1.613,2.24,pinnacle
+Japan - B League,2025-10-15 10:05:00,San En Neo Phoenix,Altiri Chiba,-5.0,1.571,2.33,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,9.0,1.9,1.884,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,6.5,2.31,1.581,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,7.0,2.22,1.625,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,7.5,2.14,1.675,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,8.0,2.06,1.735,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,8.5,1.98,1.806,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,9.5,1.819,1.97,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,10.0,1.746,2.05,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,10.5,1.684,2.12,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,11.0,1.632,2.21,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shiga Lake Stars,Ryukyu Golden Kings,11.5,1.591,2.29,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-7.5,1.8,1.869,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-10.0,2.18,1.558,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-9.5,2.1,1.602,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-9.0,2.03,1.653,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-8.5,1.952,1.714,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-8.0,1.877,1.781,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-7.0,1.724,1.943,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-6.5,1.657,2.03,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-6.0,1.598,2.11,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-5.5,1.552,2.19,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Omega-Tauras,BC Silute,-5.0,1.51,2.27,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,6.0,1.787,1.884,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,3.5,2.16,1.571,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,4.0,2.08,1.617,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,4.5,2.01,1.666,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,5.0,1.934,1.729,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,5.5,1.862,1.8,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,6.5,1.709,1.97,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,7.0,1.645,2.05,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,7.5,1.588,2.13,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,8.0,1.54,2.21,pinnacle
+Italy - Serie B,2025-10-16 18:30:00,Allianz Pazienza San Severo,Virtus Roma,8.5,1.5,2.29,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-8.0,1.833,1.833,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-10.5,2.27,1.564,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-10.0,2.19,1.609,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-9.5,2.11,1.657,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-9.0,2.03,1.719,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-8.5,1.952,1.787,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-7.5,1.787,1.952,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-7.0,1.719,2.03,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-6.5,1.657,2.11,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-6.0,1.609,2.19,pinnacle
+Russia - Super League,2025-10-16 15:00:00,Zenit Petersburg 2,Bars Rostov,-5.5,1.564,2.27,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,2.5,1.84,1.9,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,-1.5,2.19,1.609,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,-1.0,2.13,1.641,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,1.0,2.03,1.714,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,1.5,1.98,1.757,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,2.0,1.909,1.819,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,3.0,1.763,1.98,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,3.5,1.694,2.06,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,4.0,1.636,2.14,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,4.5,1.588,2.22,pinnacle
+British - SLB,2025-10-17 18:30:00,Caledonia Gladiators,Bristol Flyers,5.0,1.546,2.31,pinnacle
+Colombia - Baloncesto Profesional Colombiano,2025-10-14 23:30:00,Sabios de Manizales,Toros del Valle,4.0,1.9,1.769,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-4.0,1.952,1.84,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-6.5,2.38,1.546,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-6.0,2.29,1.588,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-5.5,2.2,1.636,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-5.0,2.12,1.694,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-4.5,2.03,1.763,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-3.5,1.862,1.917,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-3.0,1.787,1.99,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-2.5,1.724,2.07,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-2.0,1.675,2.14,pinnacle
+Japan - B League,2025-10-15 10:05:00,Nagasaki Velca,Seahorses Mikawa,-1.5,1.636,2.21,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-6.5,1.877,1.909,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-9.0,2.27,1.598,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-8.5,2.19,1.645,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-8.0,2.11,1.694,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-7.5,2.03,1.757,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-7.0,1.952,1.826,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-6.0,1.793,1.99,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-5.5,1.724,2.08,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-5.0,1.662,2.16,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-4.5,1.613,2.24,pinnacle
+Japan - B League,2025-10-15 10:05:00,Yokohama B-Corsairs,Koshigaya Alphas,-4.0,1.571,2.32,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,4.0,1.917,1.869,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,1.5,2.31,1.578,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,2.0,2.24,1.617,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,2.5,2.16,1.662,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,3.0,2.08,1.719,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,3.5,2.0,1.787,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,4.5,1.833,1.952,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,5.0,1.757,2.03,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,5.5,1.699,2.1,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,6.0,1.645,2.18,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kyoto Hannaryz,Hiroshima Dragonflies,6.5,1.602,2.26,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-7.0,1.847,1.934,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-9.5,2.23,1.617,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-9.0,2.16,1.662,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-8.5,2.08,1.714,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-8.0,2.0,1.781,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-7.5,1.925,1.854,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-6.5,1.769,2.02,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-6.0,1.704,2.11,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-5.5,1.645,2.19,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-5.0,1.595,2.28,pinnacle
+Japan - B League,2025-10-15 10:05:00,Gunma Crane Thunders,Levanga Hokkaido,-4.5,1.552,2.36,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,1.0,1.826,1.961,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,-3.0,2.19,1.645,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,-2.5,2.11,1.694,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,-2.0,2.04,1.74,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,-1.5,1.98,1.8,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,-1.0,1.934,1.847,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,1.5,1.775,2.02,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,2.0,1.709,2.09,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,2.5,1.657,2.17,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,3.0,1.606,2.26,pinnacle
+Japan - B League,2025-10-15 10:05:00,Fighting Eagles Nagoya,Osaka Evessa,3.5,1.561,2.35,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-6.5,1.869,1.917,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-9.0,2.27,1.598,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-8.5,2.19,1.645,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-8.0,2.11,1.694,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-7.5,2.03,1.757,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-7.0,1.952,1.826,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-6.0,1.793,2.0,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-5.5,1.724,2.08,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-5.0,1.662,2.16,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-4.5,1.613,2.24,pinnacle
+Japan - B League,2025-10-15 10:05:00,Shimane Susanoo Magic,Saga Ballooners,-4.0,1.571,2.33,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-12.5,1.869,1.869,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-15.0,2.26,1.568,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-14.5,2.18,1.613,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-14.0,2.1,1.662,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-13.5,2.02,1.719,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-13.0,1.943,1.793,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-12.0,1.787,1.952,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-11.5,1.714,2.03,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-11.0,1.653,2.11,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-10.5,1.606,2.19,pinnacle
+Europe - Eurocup Women,2025-10-14 20:30:00,Elitzur Ramla,Uniao Sportiva,-10.0,1.561,2.27,pinnacle
+NBA Preseason,2025-10-14 23:05:00,Cleveland Cavaliers,Detroit Pistons,-5.0,1.97,1.884,pinnacle
+NBA Preseason,2025-10-14 23:05:00,Cleveland Cavaliers,Detroit Pistons,-4.0,1.813,2.02,pinnacle
+NBA Preseason,2025-10-14 23:05:00,Cleveland Cavaliers,Detroit Pistons,-4.5,1.877,1.943,pinnacle
+NBA Preseason,2025-10-14 23:05:00,Cleveland Cavaliers,Detroit Pistons,-5.5,2.02,1.806,pinnacle
+NBA Preseason,2025-10-14 23:05:00,Cleveland Cavaliers,Detroit Pistons,-6.0,2.11,1.74,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-3.5,1.877,1.862,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-6.0,2.28,1.558,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-5.5,2.2,1.602,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-5.0,2.12,1.653,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-4.5,2.04,1.714,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-4.0,1.961,1.781,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-3.0,1.793,1.943,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-2.5,1.724,2.02,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-2.0,1.671,2.09,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-1.5,1.625,2.16,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Penarol,Club Malvin,-1.0,1.595,2.21,pinnacle
+NBA Preseason,2025-10-15 00:05:00,Milwaukee Bucks,Oklahoma City Thunder,5.5,1.934,1.917,pinnacle
+NBA Preseason,2025-10-15 00:05:00,Milwaukee Bucks,Oklahoma City Thunder,6.5,1.781,2.05,pinnacle
+NBA Preseason,2025-10-15 00:05:00,Milwaukee Bucks,Oklahoma City Thunder,6.0,1.847,1.97,pinnacle
+NBA Preseason,2025-10-15 00:05:00,Milwaukee Bucks,Oklahoma City Thunder,5.0,1.99,1.833,pinnacle
+NBA Preseason,2025-10-15 00:05:00,Milwaukee Bucks,Oklahoma City Thunder,4.5,2.07,1.769,pinnacle
+NBA Preseason,2025-10-15 00:05:00,New Orleans Pelicans,Houston Rockets,5.0,1.925,1.925,pinnacle
+NBA Preseason,2025-10-15 00:05:00,New Orleans Pelicans,Houston Rockets,6.0,1.775,2.07,pinnacle
+NBA Preseason,2025-10-15 00:05:00,New Orleans Pelicans,Houston Rockets,5.5,1.84,1.98,pinnacle
+NBA Preseason,2025-10-15 00:05:00,New Orleans Pelicans,Houston Rockets,4.5,1.98,1.847,pinnacle
+NBA Preseason,2025-10-15 00:05:00,New Orleans Pelicans,Houston Rockets,4.0,2.06,1.781,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-11.5,1.847,1.97,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-14.0,2.23,1.645,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-13.5,2.15,1.694,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-13.0,2.08,1.746,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-12.5,2.0,1.813,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-12.0,1.925,1.884,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-11.0,1.769,2.06,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-10.5,1.704,2.15,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-10.0,1.645,2.23,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-9.5,1.598,2.32,pinnacle
+Argentina - Liga Nacional,2025-10-15 00:30:00,Asociacion Atletica Quimsa,Asociacion Deportiva Atenas,-9.0,1.555,2.41,pinnacle
+NBA Preseason,2025-10-15 01:05:00,Denver Nuggets,Chicago Bulls,-4.5,1.943,1.909,pinnacle
+NBA Preseason,2025-10-15 01:05:00,Denver Nuggets,Chicago Bulls,-3.5,1.793,2.04,pinnacle
+NBA Preseason,2025-10-15 01:05:00,Denver Nuggets,Chicago Bulls,-4.0,1.862,1.961,pinnacle
+NBA Preseason,2025-10-15 01:05:00,Denver Nuggets,Chicago Bulls,-5.0,2.0,1.826,pinnacle
+NBA Preseason,2025-10-15 01:05:00,Denver Nuggets,Chicago Bulls,-5.5,2.08,1.763,pinnacle
+Colombia - Baloncesto Profesional Colombiano,2025-10-15 01:30:00,Caribbean Storm Islands,Cimarrones del Choco,-5.5,1.769,1.833,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Portland Trail Blazers,Golden State Warriors,2.0,1.97,1.884,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Portland Trail Blazers,Golden State Warriors,3.0,1.813,2.01,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Portland Trail Blazers,Golden State Warriors,2.5,1.884,1.934,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Portland Trail Blazers,Golden State Warriors,1.5,2.03,1.8,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Portland Trail Blazers,Golden State Warriors,1.0,2.09,1.757,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Phoenix Suns,Los Angeles Lakers,8.0,1.9,1.952,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Phoenix Suns,Los Angeles Lakers,9.0,1.757,2.09,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Phoenix Suns,Los Angeles Lakers,8.5,1.819,2.01,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Phoenix Suns,Los Angeles Lakers,7.5,1.952,1.862,pinnacle
+NBA Preseason,2025-10-15 02:05:00,Phoenix Suns,Los Angeles Lakers,7.0,2.03,1.8,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-7.5,1.793,1.869,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-10.0,2.21,1.595,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-9.5,2.13,1.641,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-9.0,2.06,1.694,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-8.5,1.98,1.757,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-8.0,1.909,1.826,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-7.0,1.751,2.0,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-6.5,1.684,2.08,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-6.0,1.625,2.16,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-5.5,1.578,2.24,pinnacle
+Italy - Serie A2 Women,2025-10-15 13:00:00,San Salvatore Selargius,Salerno Ponteggi,-5.0,1.534,2.33,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,2.5,1.917,1.869,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,-1.5,2.27,1.606,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,-1.0,2.21,1.636,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,1.0,2.11,1.699,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,1.5,2.06,1.74,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,2.0,1.99,1.8,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,3.0,1.84,1.943,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,3.5,1.769,2.02,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,4.0,1.714,2.09,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,4.5,1.666,2.16,pinnacle
+Australia - NBL,2025-10-15 08:35:00,Tasmania Jackjumpers,Sydney Kings,5.0,1.621,2.24,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-6.5,1.819,1.819,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-9.0,2.21,1.523,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-8.5,2.13,1.564,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-8.0,2.05,1.613,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-7.5,1.98,1.671,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-7.0,1.9,1.74,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-6.0,1.74,1.9,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-5.5,1.671,1.97,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-5.0,1.613,2.05,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-4.5,1.564,2.13,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 09:15:00,Meralco Bolts,Blackwater Bossing,-4.0,1.523,2.2,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-4.5,1.884,1.934,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-7.0,2.26,1.636,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-6.5,2.18,1.68,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-6.0,2.1,1.729,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-5.5,2.03,1.787,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-5.0,1.952,1.854,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-4.0,1.806,2.02,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-3.5,1.74,2.1,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-3.0,1.68,2.18,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-2.5,1.636,2.26,pinnacle
+Korean - Basketball League,2025-10-15 10:00:00,Changwon LG Sakers,Anyang Jungkwanjang Red Boosters,-2.0,1.598,2.33,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,7.5,1.877,1.793,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,5.0,2.28,1.505,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,5.5,2.2,1.546,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,6.0,2.12,1.595,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,6.5,2.04,1.653,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,7.0,1.952,1.719,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,8.0,1.793,1.869,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,8.5,1.719,1.943,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,9.0,1.657,2.02,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,9.5,1.609,2.09,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Kagoshima Rebnise,Kobe Storks,10.0,1.564,2.17,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,5.5,1.819,1.847,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,3.0,2.2,1.543,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,3.5,2.13,1.588,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,4.0,2.05,1.636,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,4.5,1.97,1.694,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,5.0,1.9,1.763,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,6.0,1.74,1.925,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,6.5,1.675,2.0,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,7.0,1.617,2.08,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,7.5,1.568,2.16,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Aomori Wats,Fukushima Fire Bonds,8.0,1.526,2.24,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,1.0,1.917,1.751,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,-3.0,2.33,1.483,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,-2.5,2.24,1.526,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,-2.0,2.16,1.564,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,-1.5,2.09,1.617,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,-1.0,2.04,1.657,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,1.5,1.862,1.8,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,2.0,1.793,1.862,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,2.5,1.729,1.925,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,3.0,1.671,2.0,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yamagata Wyverns,Kumamoto Volters,3.5,1.625,2.07,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-2.5,1.884,1.9,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-5.0,2.29,1.591,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-4.5,2.2,1.636,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-4.0,2.12,1.684,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-3.5,2.04,1.746,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-3.0,1.961,1.819,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-2.0,1.813,1.97,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-1.5,1.746,2.04,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,-1.0,1.704,2.1,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,1.0,1.632,2.21,pinnacle
+Japan - B League,2025-10-15 10:05:00,Alvark Tokyo,Akita Northern Happinets,1.5,1.602,2.26,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,2.0,1.847,1.943,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,-2.0,2.19,1.645,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,-1.5,2.12,1.689,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,-1.0,2.07,1.724,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,1.0,1.961,1.813,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,1.5,1.917,1.862,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,2.5,1.775,2.02,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,3.0,1.709,2.1,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,3.5,1.649,2.18,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,4.0,1.598,2.27,pinnacle
+Japan - B League,2025-10-15 10:05:00,Kawasaki Brave Thunders,Sendai 89ers,4.5,1.558,2.36,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,8.5,1.892,1.892,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,6.0,2.3,1.581,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,6.5,2.22,1.625,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,7.0,2.14,1.675,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,7.5,2.06,1.735,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,8.0,1.98,1.806,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,9.0,1.813,1.97,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,9.5,1.74,2.05,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,10.0,1.68,2.13,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,10.5,1.632,2.21,pinnacle
+Japan - B League,2025-10-15 10:05:00,Toyama Grouses,Nagoya Diamond Dolphins,11.0,1.588,2.29,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,7.5,1.9,1.884,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,5.0,2.3,1.581,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,5.5,2.22,1.625,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,6.0,2.14,1.675,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,6.5,2.06,1.735,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,7.0,1.98,1.806,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,8.0,1.813,1.97,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,8.5,1.746,2.05,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,9.0,1.68,2.13,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,9.5,1.632,2.21,pinnacle
+Japan - B League,2025-10-15 10:05:00,Ibaraki Robots,Sunrockers Shibuya,10.0,1.588,2.29,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-7.5,1.787,1.877,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-10.0,2.16,1.568,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-9.5,2.09,1.613,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-9.0,2.01,1.662,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-8.5,1.943,1.724,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-8.0,1.862,1.793,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-7.0,1.714,1.961,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-6.5,1.649,2.04,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-6.0,1.591,2.12,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-5.5,1.543,2.2,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Yokohama Excellence,Iwate Big Bulls,-5.0,1.502,2.29,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,5.5,1.787,1.884,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,3.0,2.16,1.571,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,3.5,2.08,1.613,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,4.0,2.01,1.666,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,4.5,1.934,1.729,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,5.0,1.862,1.8,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,6.0,1.709,1.961,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,6.5,1.645,2.05,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,7.0,1.588,2.13,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,7.5,1.54,2.21,pinnacle
+Japan - B2 League,2025-10-15 10:05:00,Rizing Fukuoka,Ehime Orange Vikings,8.0,1.5,2.29,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-8.5,1.892,1.892,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-11.0,2.27,1.606,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-10.5,2.2,1.645,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-10.0,2.12,1.694,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-9.5,2.04,1.751,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-9.0,1.97,1.813,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-8.0,1.813,1.97,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-7.5,1.746,2.05,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-7.0,1.689,2.12,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-6.5,1.645,2.2,pinnacle
+Australia - NBL,2025-10-15 10:35:00,Perth Wildcats,Brisbane Bullets,-6.0,1.602,2.28,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-1.5,1.781,1.854,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-4.0,2.19,1.531,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-3.5,2.11,1.574,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-3.0,2.04,1.621,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-2.5,1.97,1.68,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-2.0,1.877,1.757,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,-1.0,1.724,1.917,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,1.0,1.621,2.05,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,1.5,1.578,2.11,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,2.0,1.523,2.2,pinnacle
+Philippines - PBA Philippines Cup,2025-10-15 11:30:00,Tropang Giga,Barangay Ginebra,2.5,1.476,2.3,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-6.0,1.909,1.763,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-8.5,2.37,1.515,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-8.0,2.29,1.555,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-7.5,2.2,1.602,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-7.0,2.12,1.657,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-6.5,2.03,1.724,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-5.5,1.854,1.877,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-5.0,1.781,1.943,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-4.5,1.719,2.02,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-4.0,1.666,2.09,pinnacle
+Russia - Super League,2025-10-16 12:00:00,Barnaul,Universitet Yugra Surgut,-3.5,1.621,2.17,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-4.5,1.862,1.806,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-7.0,2.26,1.512,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-6.5,2.18,1.555,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-6.0,2.1,1.602,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-5.5,2.02,1.662,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-5.0,1.943,1.724,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-4.0,1.781,1.877,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-3.5,1.709,1.952,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-3.0,1.649,2.03,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-2.5,1.598,2.11,pinnacle
+Turkey - TBL First League,2025-10-15 13:00:00,CO Basketbol,Fenerbahce II,-2.0,1.561,2.17,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-13.5,1.869,1.952,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-16.0,2.26,1.628,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-15.5,2.18,1.675,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-15.0,2.1,1.729,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-14.5,2.02,1.793,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-14.0,1.943,1.862,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-13.0,1.787,2.04,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-12.5,1.719,2.12,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-12.0,1.662,2.2,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-11.5,1.613,2.29,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,Petkim Spor Aliaga,Csm Corona Brasov,-11.0,1.568,2.38,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-1.5,1.909,1.909,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-4.0,2.3,1.609,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-3.5,2.22,1.653,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-3.0,2.13,1.704,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-2.5,2.05,1.769,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-2.0,1.98,1.833,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,-1.0,1.854,1.961,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,1.0,1.757,2.07,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,1.5,1.714,2.12,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,2.0,1.666,2.2,pinnacle
+FIBA - Europe Cup,2025-10-15 15:00:00,BC Kutaisi,Basket Brno,2.5,1.625,2.27,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,9.5,1.9,1.9,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,7.0,2.28,1.609,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,7.5,2.21,1.653,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,8.0,2.13,1.699,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,8.5,2.05,1.757,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,9.0,1.98,1.826,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,10.0,1.819,1.98,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,10.5,1.751,2.06,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,11.0,1.694,2.13,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,11.5,1.649,2.21,pinnacle
+Europe - Champions League,2025-10-15 16:00:00,BK Sabah Baku,Alba Berlin,12.0,1.609,2.29,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-2.5,1.847,1.892,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-5.0,2.24,1.581,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-4.5,2.16,1.625,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-4.0,2.08,1.675,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-3.5,2.0,1.74,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-3.0,1.925,1.806,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-2.0,1.775,1.961,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-1.5,1.714,2.04,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,-1.0,1.671,2.09,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,1.0,1.602,2.2,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,Liepajas Lauvas,Taltech Basketball,1.5,1.571,2.25,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-6.0,1.84,1.9,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-8.5,2.23,1.584,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-8.0,2.15,1.628,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-7.5,2.07,1.68,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-7.0,2.0,1.74,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-6.5,1.917,1.813,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-5.5,1.763,1.98,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-5.0,1.694,2.06,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-4.5,1.636,2.14,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-4.0,1.588,2.23,pinnacle
+Estonian - Latvian Basketball League,2025-10-15 16:00:00,KK Viimsi,Latvijas Universitate,-3.5,1.546,2.31,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-7.5,1.819,1.847,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-10.0,2.2,1.546,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-9.5,2.12,1.588,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-9.0,2.05,1.641,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-8.5,1.97,1.699,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-8.0,1.892,1.769,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-7.0,1.74,1.925,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-6.5,1.671,2.01,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-6.0,1.613,2.09,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-5.5,1.564,2.17,pinnacle
+Lithuania - Cup,2025-10-15 16:00:00,BC Siauliai,Gargzdai SC,-5.0,1.523,2.25,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,1.5,1.819,1.847,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,-2.5,2.16,1.568,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,-2.0,2.09,1.609,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,-1.5,2.02,1.657,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,-1.0,1.97,1.699,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,1.0,1.869,1.793,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,2.0,1.746,1.917,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,2.5,1.684,1.99,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,3.0,1.625,2.07,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,3.5,1.574,2.15,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Semt77 Yalovaspor,Bordo Sportif RS,4.0,1.531,2.23,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-16.0,1.925,1.892,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-18.5,2.34,1.588,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-18.0,2.26,1.632,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-17.5,2.17,1.68,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-17.0,2.09,1.74,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-16.5,2.01,1.813,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-15.5,1.84,1.97,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-15.0,1.769,2.05,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-14.5,1.704,2.13,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-14.0,1.653,2.21,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CSM CSU Oradea,AEK Larnaca,-13.5,1.609,2.29,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,5.0,1.884,1.934,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,2.5,2.28,1.617,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,3.0,2.2,1.662,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,3.5,2.12,1.714,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,4.0,2.04,1.775,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,4.5,1.961,1.847,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,5.5,1.8,2.02,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,6.0,1.729,2.1,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,6.5,1.671,2.18,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,7.0,1.625,2.27,pinnacle
+FIBA - Europe Cup,2025-10-15 16:00:00,CS Valcea 1924,Rasta Vechta,7.5,1.581,2.36,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,1.5,1.9,1.9,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,-2.5,2.24,1.632,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,-2.0,2.17,1.671,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,-1.5,2.1,1.714,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,-1.0,2.06,1.757,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,1.0,1.952,1.847,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,2.0,1.833,1.97,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,2.5,1.769,2.03,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,3.0,1.709,2.11,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,3.5,1.662,2.19,pinnacle
+Europe - Eurocup,2025-10-15 16:00:00,BC Lietkabelis Panevezys,Ratiopharm Ulm,4.0,1.621,2.27,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,16.5,1.884,1.854,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,14.0,2.29,1.555,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,14.5,2.21,1.598,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,15.0,2.13,1.645,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,15.5,2.05,1.704,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,16.0,1.97,1.775,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,17.0,1.8,1.934,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,17.5,1.729,2.01,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,18.0,1.671,2.09,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,18.5,1.621,2.17,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Piestanske Cajky,CB Estudiantes Madrid,19.0,1.578,2.25,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-5.5,1.877,1.862,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-8.0,2.28,1.561,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-7.5,2.2,1.606,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-7.0,2.11,1.653,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-6.5,2.04,1.714,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-6.0,1.952,1.781,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-5.0,1.793,1.943,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-4.5,1.724,2.02,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-4.0,1.662,2.1,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-3.5,1.613,2.18,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,NKA Universitas Pecs,Lointek Gernika Bizkaia,-3.0,1.571,2.26,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-11.5,1.862,1.877,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-14.0,2.26,1.571,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-13.5,2.18,1.613,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-13.0,2.1,1.662,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-12.5,2.02,1.724,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-12.0,1.943,1.793,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-11.0,1.781,1.952,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-10.5,1.714,2.04,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-10.0,1.653,2.11,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-9.5,1.606,2.2,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Zaglebie Sosnowiec,SL Benfica,-9.0,1.561,2.28,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,5.5,1.892,1.847,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,3.0,2.3,1.549,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,3.5,2.22,1.591,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,4.0,2.13,1.641,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,4.5,2.05,1.699,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,5.0,1.97,1.769,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,6.0,1.806,1.925,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,6.5,1.735,2.0,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,7.0,1.675,2.08,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,7.5,1.625,2.16,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Sleza Wroclaw,ESB Villeneuve d´Ascq,8.0,1.581,2.24,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-16.5,1.869,1.869,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-19.0,2.27,1.564,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-18.5,2.19,1.609,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-18.0,2.11,1.657,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-17.5,2.03,1.719,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-17.0,1.952,1.787,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-16.0,1.787,1.952,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-15.5,1.719,2.03,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-15.0,1.657,2.11,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-14.5,1.609,2.19,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Crvena Zvezda,Saarlouis Royals,-14.0,1.564,2.27,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-8.5,1.869,1.869,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-11.0,2.26,1.568,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-10.5,2.18,1.609,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-10.0,2.1,1.662,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-9.5,2.02,1.719,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-9.0,1.943,1.793,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-8.0,1.787,1.952,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-7.5,1.714,2.03,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-7.0,1.657,2.11,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-6.5,1.606,2.19,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Geas San Sesto Giovanni,Kangoeroes Mechelen,-6.0,1.564,2.27,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,9.0,1.819,1.925,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,6.5,2.2,1.606,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,7.0,2.12,1.649,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,7.5,2.04,1.704,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,8.0,1.97,1.763,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,8.5,1.892,1.84,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,9.5,1.74,2.01,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,10.0,1.675,2.09,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,10.5,1.617,2.17,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,11.0,1.571,2.26,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,ACS Sepsi Sic,KSC Szekszard,11.5,1.529,2.34,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-33.5,1.862,1.877,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-36.0,2.26,1.568,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-35.5,2.18,1.613,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-35.0,2.1,1.662,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-34.5,2.02,1.724,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-34.0,1.943,1.793,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-33.0,1.781,1.952,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-32.5,1.714,2.03,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-32.0,1.653,2.11,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-31.5,1.606,2.19,pinnacle
+Europe - Eurocup Women,2025-10-15 16:00:00,Frisco Sika Brno,ZKK Tresnjevka 2009,-31.0,1.561,2.28,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-13.5,1.909,1.909,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-16.0,2.31,1.602,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-15.5,2.23,1.645,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-15.0,2.15,1.694,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-14.5,2.07,1.757,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-14.0,1.99,1.826,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-13.0,1.826,1.99,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-12.5,1.751,2.07,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-12.0,1.689,2.15,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-11.5,1.641,2.24,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Bakken Bears,Anorthosis Famagusta,-11.0,1.598,2.32,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-5.0,1.952,1.869,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-7.5,2.38,1.568,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-7.0,2.29,1.613,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-6.5,2.21,1.662,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-6.0,2.12,1.719,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-5.5,2.04,1.787,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-4.5,1.869,1.943,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-4.0,1.793,2.02,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-3.5,1.729,2.1,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-3.0,1.675,2.18,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,MKS Start SA Lublin,KK Bosna Royal Sarajevo,-2.5,1.628,2.26,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,1.0,1.917,1.9,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,-3.0,2.31,1.606,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,-2.5,2.22,1.649,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,-2.0,2.15,1.694,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,-1.5,2.08,1.751,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,-1.0,2.02,1.8,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,1.5,1.854,1.952,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,2.0,1.787,2.03,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,2.5,1.729,2.1,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,3.0,1.675,2.18,pinnacle
+FIBA - Europe Cup,2025-10-15 16:30:00,Braunschweig,Anwil Wloclawek,3.5,1.628,2.26,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,4.5,1.961,1.847,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,2.0,2.36,1.574,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,2.5,2.29,1.609,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,3.0,2.2,1.653,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,3.5,2.12,1.709,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,4.0,2.04,1.775,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,5.0,1.877,1.917,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,5.5,1.806,1.99,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,6.0,1.746,2.06,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,6.5,1.694,2.14,pinnacle
+Europe - Eurocup,2025-10-15 16:30:00,Panionios BC,JL Bourg Basket,7.0,1.649,2.21,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-13.5,1.84,1.961,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-16.0,2.2,1.653,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-15.5,2.13,1.699,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-15.0,2.06,1.746,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-14.5,1.99,1.806,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-14.0,1.917,1.877,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-13.0,1.769,2.04,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-12.5,1.709,2.13,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-12.0,1.653,2.21,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-11.5,1.606,2.29,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,AEK Athens,Szolnoki Olaj,-11.0,1.568,2.38,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,3.5,1.892,1.909,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,1.0,2.24,1.636,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,1.5,2.18,1.662,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,2.0,2.11,1.709,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,2.5,2.05,1.757,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,3.0,1.97,1.826,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,4.0,1.819,1.98,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,4.5,1.751,2.06,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,5.0,1.694,2.13,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,5.5,1.649,2.21,pinnacle
+Europe - Champions League,2025-10-15 16:30:00,MLP Academics Heidelberg,Rytas Vilnius,6.0,1.606,2.29,pinnacle
+Slovenia - 1.SKL Women,2025-10-15 16:45:00,ZKD Jezica,ZKK Celje,33.5,1.862,1.746,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-1.0,1.943,1.8,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-3.5,2.33,1.537,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-3.0,2.24,1.581,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-2.5,2.15,1.628,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-2.0,2.08,1.684,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,-1.5,2.0,1.746,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,1.0,1.833,1.9,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,1.5,1.781,1.943,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,2.0,1.724,2.01,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,2.5,1.675,2.08,pinnacle
+Austria - SuperLiga,2025-10-15 17:00:00,BC Vienna,Swans Gmunden,3.0,1.628,2.15,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-7.5,1.813,1.854,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-10.0,2.19,1.552,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-9.5,2.11,1.595,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-9.0,2.04,1.645,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-8.5,1.961,1.704,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-8.0,1.884,1.775,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-7.0,1.729,1.934,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-6.5,1.666,2.02,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-6.0,1.606,2.1,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-5.5,1.558,2.18,pinnacle
+Turkey - TBL First League,2025-10-15 17:00:00,Cayirova Belediyesi,Kahramanmaras,-5.0,1.518,2.26,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,8.5,1.84,1.9,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,6.0,2.22,1.588,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,6.5,2.14,1.632,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,7.0,2.07,1.684,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,7.5,1.99,1.746,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,8.0,1.917,1.819,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,9.0,1.757,1.99,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,9.5,1.689,2.07,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,10.0,1.632,2.15,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,10.5,1.584,2.23,pinnacle
+Norway - BLNO,2025-10-15 17:00:00,Asker Aliens BC,TNT Towers,11.0,1.543,2.32,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-7.5,1.877,1.925,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-10.0,2.25,1.628,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-9.5,2.17,1.671,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-9.0,2.1,1.719,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-8.5,2.02,1.781,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-8.0,1.952,1.847,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-7.0,1.8,2.01,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-6.5,1.735,2.09,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-6.0,1.675,2.16,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-5.5,1.628,2.25,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Besiktas JK,BV Chemnitz 99,-5.0,1.591,2.33,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,3.5,1.869,1.934,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,1.0,2.2,1.657,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,1.5,2.15,1.684,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,2.0,2.08,1.729,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,2.5,2.02,1.787,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,3.0,1.943,1.854,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,4.0,1.793,2.02,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,4.5,1.729,2.09,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,5.0,1.671,2.17,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,5.5,1.625,2.25,pinnacle
+Europe - Eurocup,2025-10-15 17:00:00,Slask Wroclaw,Universitatea Cluj Napoca,6.0,1.584,2.34,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,10.5,1.847,1.892,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,8.0,2.23,1.584,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,8.5,2.16,1.628,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,9.0,2.08,1.68,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,9.5,2.0,1.74,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,10.0,1.925,1.813,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,11.0,1.763,1.98,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,11.5,1.699,2.06,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,12.0,1.641,2.14,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,12.5,1.591,2.22,pinnacle
+Europe - Eurocup Women,2025-10-15 17:00:00,Levharti Chomutov,Stars Keltern,13.0,1.549,2.3,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-16.5,1.854,1.97,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-19.0,2.24,1.641,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-18.5,2.16,1.684,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-18.0,2.08,1.74,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-17.5,2.01,1.806,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-17.0,1.934,1.877,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-16.0,1.775,2.05,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-15.5,1.709,2.14,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-15.0,1.649,2.22,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-14.5,1.602,2.31,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,PAOK BC,KB Trepca,-14.0,1.558,2.4,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-27.0,1.847,1.892,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-29.5,2.23,1.584,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-29.0,2.15,1.628,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-28.5,2.08,1.68,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-28.0,2.0,1.74,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-27.5,1.925,1.813,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-26.5,1.763,1.98,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-26.0,1.699,2.06,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-25.5,1.636,2.14,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-25.0,1.588,2.22,pinnacle
+Denmark - Basketligaen,2025-10-15 17:15:00,Team FOG Naestved,Vaerlose BBK,-24.5,1.546,2.3,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-23.0,1.763,1.909,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-25.5,2.13,1.588,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-25.0,2.06,1.632,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-24.5,1.98,1.684,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-24.0,1.909,1.746,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-23.5,1.84,1.819,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-22.5,1.689,1.99,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-22.0,1.628,2.07,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-21.5,1.571,2.15,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-21.0,1.526,2.24,pinnacle
+Europe - VTB United League,2025-10-15 16:30:00,CSKA Moscow,Nizhny Novgorod,-20.5,1.485,2.32,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-13.5,1.892,1.925,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-16.0,2.29,1.613,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-15.5,2.21,1.657,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-15.0,2.13,1.709,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-14.5,2.05,1.769,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-14.0,1.97,1.847,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-13.0,1.806,2.01,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-12.5,1.74,2.09,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-12.0,1.68,2.18,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-11.5,1.628,2.26,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,Zaragoza,Falco KC Szombathely,-11.0,1.584,2.35,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-5.5,1.917,1.9,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-8.0,2.32,1.595,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-7.5,2.24,1.641,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-7.0,2.16,1.689,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-6.5,2.08,1.751,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-6.0,2.0,1.819,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-5.0,1.833,1.99,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-4.5,1.757,2.07,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-4.0,1.699,2.14,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-3.5,1.645,2.23,pinnacle
+FIBA - Europe Cup,2025-10-15 18:00:00,JDA Dijon Basket,Pallacanestro Reggiana,-3.0,1.602,2.31,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-7.5,1.917,1.884,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-10.0,2.31,1.598,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-9.5,2.23,1.641,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-9.0,2.15,1.684,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-8.5,2.07,1.74,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-8.0,1.99,1.806,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-7.0,1.84,1.961,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-6.5,1.769,2.04,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-6.0,1.709,2.11,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-5.5,1.662,2.19,pinnacle
+Europe - Eurocup,2025-10-15 18:00:00,Reyer Venezia,BC Neptunas Klaipeda,-5.0,1.621,2.26,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-16.5,1.826,1.917,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-19.0,2.2,1.598,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-18.5,2.13,1.645,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-18.0,2.05,1.699,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-17.5,1.97,1.757,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-17.0,1.9,1.833,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-16.0,1.746,2.0,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-15.5,1.68,2.08,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-15.0,1.621,2.17,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-14.5,1.574,2.25,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,UF Angers Basket 49,CS Rapid Bucuresti,-14.0,1.531,2.34,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-3.5,1.943,1.8,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-6.0,2.38,1.515,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-5.5,2.29,1.555,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-5.0,2.2,1.602,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-4.5,2.12,1.657,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-4.0,2.03,1.724,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-3.0,1.862,1.869,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-2.5,1.781,1.943,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-2.0,1.724,2.01,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-1.5,1.675,2.08,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Charnay Basket Bourgogne Sud,AZS AJP Gorzow Wielkopolski,-1.0,1.645,2.13,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,3.5,1.813,1.934,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,1.0,2.14,1.636,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,1.5,2.09,1.666,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,2.0,2.02,1.714,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,2.5,1.961,1.775,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,3.0,1.884,1.847,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,4.0,1.735,2.02,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,4.5,1.666,2.1,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,5.0,1.609,2.18,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,5.5,1.564,2.27,pinnacle
+Europe - Eurocup Women,2025-10-15 18:00:00,Royal Castors Braine,Magnolia Basket,6.0,1.523,2.36,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-3.5,1.9,1.9,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-6.0,2.31,1.621,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-5.5,2.23,1.662,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-5.0,2.15,1.714,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-4.5,2.07,1.769,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-4.0,2.0,1.84,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-3.0,1.84,2.0,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-2.5,1.769,2.07,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-2.0,1.714,2.14,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-1.5,1.671,2.21,pinnacle
+Europe - Champions League,2025-10-15 18:00:00,Legia Warszawa,Promitheas Patras,-1.0,1.645,2.27,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-16.5,1.806,1.934,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-19.0,2.18,1.617,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-18.5,2.1,1.662,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-18.0,2.03,1.714,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-17.5,1.952,1.775,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-17.0,1.877,1.854,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-16.0,1.729,2.02,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-15.5,1.662,2.11,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-15.0,1.606,2.19,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-14.5,1.558,2.28,pinnacle
+Europe - Eurocup Women,2025-10-15 18:15:00,Ferrol,SBS Ostrava,-14.0,1.518,2.37,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-15.5,1.99,1.869,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-18.0,2.42,1.584,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-17.5,2.33,1.625,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-17.0,2.24,1.671,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-16.5,2.16,1.724,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-16.0,2.07,1.793,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-15.0,1.9,1.943,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-14.5,1.833,2.01,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-14.0,1.769,2.08,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-13.5,1.719,2.16,pinnacle
+Europe - Euroleague,2025-10-15 18:15:00,Panathinaikos BC,Asvel Villeurbanne,-13.0,1.671,2.24,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,5.5,1.961,1.854,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,3.0,2.4,1.561,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,3.5,2.31,1.602,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,4.0,2.22,1.649,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,4.5,2.14,1.709,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,5.0,2.05,1.775,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,6.0,1.877,1.934,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,6.5,1.8,2.01,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,7.0,1.74,2.08,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,7.5,1.684,2.16,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,Sporting Cp,Dinamo Basket Sassari,8.0,1.641,2.24,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-22.5,1.97,1.847,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-25.0,2.41,1.555,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-24.5,2.32,1.595,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-24.0,2.23,1.645,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-23.5,2.15,1.704,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-23.0,2.06,1.769,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-22.0,1.884,1.925,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-21.5,1.813,2.0,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-21.0,1.746,2.07,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-20.5,1.694,2.15,pinnacle
+FIBA - Europe Cup,2025-10-15 18:30:00,UCAM Murcia,Rilski Sportist,-20.0,1.645,2.23,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-31.0,1.847,1.892,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-33.5,2.24,1.581,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-33.0,2.16,1.625,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-32.5,2.08,1.675,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-32.0,2.01,1.735,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-31.5,1.925,1.806,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-30.5,1.769,1.97,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-30.0,1.704,2.05,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-29.5,1.641,2.13,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-29.0,1.595,2.21,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,CB Avenida,Nyon Basket,-28.5,1.552,2.3,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-22.5,1.862,1.877,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-25.0,2.25,1.574,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-24.5,2.17,1.617,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-24.0,2.09,1.666,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-23.5,2.02,1.729,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-23.0,1.934,1.8,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-22.0,1.781,1.961,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-21.5,1.709,2.04,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-21.0,1.649,2.12,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-20.5,1.602,2.2,pinnacle
+Europe - Eurocup Women,2025-10-15 18:30:00,Cb Jairis,BC Namur Capitale,-20.0,1.558,2.28,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,1.0,1.847,2.01,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,-3.0,2.2,1.694,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,-2.5,2.12,1.74,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,-2.0,2.06,1.787,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,-1.5,1.99,1.847,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,-1.0,1.943,1.9,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,1.5,1.8,2.07,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,2.0,1.735,2.14,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,2.5,1.684,2.22,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,3.0,1.636,2.3,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Valencia BC,Hapoel Tel-Aviv,3.5,1.595,2.39,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,4.5,1.909,1.943,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,2.0,2.29,1.645,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,2.5,2.21,1.684,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,3.0,2.14,1.735,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,3.5,2.06,1.793,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,4.0,1.98,1.862,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,5.0,1.826,2.03,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,5.5,1.757,2.11,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,6.0,1.704,2.18,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,6.5,1.653,2.27,pinnacle
+Europe - Euroleague,2025-10-15 18:30:00,Virtus Bologna,AS Monaco,7.0,1.613,2.35,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,3.5,1.917,1.884,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,1.0,2.26,1.621,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,1.5,2.21,1.653,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,2.0,2.14,1.694,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,2.5,2.07,1.746,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,3.0,1.99,1.813,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,4.0,1.833,1.961,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,4.5,1.769,2.04,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,5.0,1.709,2.11,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,5.5,1.662,2.19,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,Pallacanestro Trieste,Galatasaray,6.0,1.617,2.27,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-1.0,1.892,1.909,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-3.5,2.23,1.636,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-3.0,2.15,1.68,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-2.5,2.08,1.735,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-2.0,2.01,1.787,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,-1.5,1.943,1.854,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,1.0,1.793,2.01,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,1.5,1.751,2.06,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,2.0,1.699,2.13,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,2.5,1.653,2.2,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,BC Oostende,Mersin BSB,3.0,1.613,2.28,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-2.5,1.909,1.892,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-5.0,2.3,1.606,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-4.5,2.22,1.645,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-4.0,2.14,1.694,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-3.5,2.06,1.751,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-3.0,1.99,1.813,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-2.0,1.84,1.961,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-1.5,1.775,2.03,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,-1.0,1.735,2.08,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,1.0,1.666,2.18,pinnacle
+Europe - Eurocup,2025-10-15 18:45:00,Assignia Manresa,Hapoel Jerusalem,1.5,1.636,2.23,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-8.0,1.961,1.892,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-10.5,2.38,1.602,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-10.0,2.29,1.645,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-9.5,2.21,1.689,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-9.0,2.13,1.746,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-8.5,2.04,1.813,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-7.5,1.877,1.97,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-7.0,1.806,2.04,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-6.5,1.746,2.12,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-6.0,1.699,2.19,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Real Madrid,KK Partizan Belgrade,-5.5,1.653,2.27,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-5.5,1.892,1.961,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-8.0,2.27,1.653,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-7.5,2.19,1.699,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-7.0,2.11,1.746,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-6.5,2.04,1.806,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-6.0,1.97,1.877,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-5.0,1.813,2.05,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-4.5,1.746,2.13,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-4.0,1.689,2.21,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-3.5,1.641,2.29,pinnacle
+Europe - Euroleague,2025-10-15 18:45:00,Paris,Baskonia Vitoria Gasteiz,-3.0,1.602,2.38,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-9.5,1.854,1.943,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-12.0,2.22,1.641,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-11.5,2.15,1.684,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-11.0,2.07,1.735,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-10.5,2.0,1.793,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-10.0,1.934,1.862,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-9.0,1.781,2.03,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-8.5,1.719,2.11,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-8.0,1.662,2.19,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-7.5,1.617,2.27,pinnacle
+Europe - Champions League,2025-10-15 19:00:00,CB Gran Canaria,Le Mans Sarthe Basket,-7.0,1.578,2.35,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,1.5,1.877,1.925,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,-2.5,2.21,1.649,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,-2.0,2.15,1.689,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,-1.5,2.08,1.735,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,-1.0,2.03,1.775,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,1.0,1.925,1.869,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,2.0,1.813,1.99,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,2.5,1.751,2.06,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,3.0,1.694,2.14,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,3.5,1.645,2.22,pinnacle
+Europe - Champions League,2025-10-15 19:30:00,SL Benfica,Spartak Subotica,4.0,1.602,2.3,pinnacle
+Colombia - Baloncesto Profesional Colombiano,2025-10-16 01:25:00,Caimanes del Llano,Motilones del Norte,-4.5,1.775,1.826,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-1.0,1.884,1.854,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-3.5,2.2,1.549,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-3.0,2.12,1.595,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-2.5,2.04,1.645,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-2.0,1.97,1.704,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,-1.5,1.9,1.763,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,1.0,1.74,1.925,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,1.5,1.694,1.97,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,2.0,1.641,2.04,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,2.5,1.598,2.11,pinnacle
+Uruguay - Liga Femenina,2025-10-15 00:15:00,Urunday Universitario,Juventud Las Piedras,3.0,1.552,2.19,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,39.0,1.847,1.819,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,36.5,2.24,1.526,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,37.0,2.16,1.568,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,37.5,2.08,1.617,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,38.0,2.0,1.675,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,38.5,1.925,1.74,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,39.5,1.763,1.9,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,40.0,1.694,1.97,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,40.5,1.636,2.05,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,41.0,1.588,2.13,pinnacle
+Europe - VTB United League,2025-10-15 15:30:00,Samara,Zenit St Petersburg,41.5,1.543,2.2,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,3.0,1.854,1.884,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,-1.0,2.23,1.584,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,1.0,2.12,1.645,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,1.5,2.07,1.68,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,2.0,2.0,1.74,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,2.5,1.934,1.8,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,3.5,1.775,1.961,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,4.0,1.704,2.05,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,4.5,1.645,2.12,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,5.0,1.598,2.21,pinnacle
+Uruguay - Liga Femenina,2025-10-14 21:45:00,Malvin,Defensor Sporting,5.5,1.555,2.29,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,3.5,1.854,1.813,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,1.0,2.25,1.574,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,1.5,2.2,1.606,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,2.0,2.12,1.649,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,2.5,2.05,1.704,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,3.0,1.97,1.769,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,4.0,1.806,1.925,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,4.5,1.735,2.01,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,5.0,1.675,2.08,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,5.5,1.625,2.16,pinnacle
+Slovenia - 1. SKL,2025-10-15 15:00:00,Helios Domzale,KD Ilirija,6.0,1.581,2.24,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-2.5,1.84,1.826,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-5.0,2.23,1.529,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-4.5,2.16,1.571,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-4.0,2.08,1.621,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-3.5,2.0,1.68,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-3.0,1.917,1.746,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-2.0,1.769,1.892,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-1.5,1.704,1.961,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,-1.0,1.662,2.01,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,1.0,1.595,2.12,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:00:00,Dorados de Chihuahua,Diablos Rojos,1.5,1.564,2.17,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,4.0,1.892,1.775,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,1.5,2.29,1.5,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,2.0,2.22,1.537,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,2.5,2.14,1.578,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,3.0,2.06,1.632,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,3.5,1.98,1.699,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,4.5,1.813,1.847,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,5.0,1.74,1.917,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,5.5,1.675,1.99,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,6.0,1.625,2.07,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:30:00,Panteras de Aguascalientes,Soles de Mexicali,6.5,1.581,2.14,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-5.5,1.909,1.909,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-8.0,2.31,1.602,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-7.5,2.23,1.645,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-7.0,2.15,1.694,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-6.5,2.07,1.757,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-6.0,1.99,1.826,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-5.0,1.819,1.99,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-4.5,1.751,2.08,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-4.0,1.689,2.16,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-3.5,1.641,2.24,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,Kk Cedevita Zagreb Junior,KK Pelister,-3.0,1.595,2.32,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-10.0,1.884,1.934,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-12.5,2.28,1.617,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-12.0,2.2,1.662,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-11.5,2.12,1.714,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-11.0,2.04,1.775,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-10.5,1.961,1.847,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-9.5,1.806,2.02,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-9.0,1.735,2.1,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-8.5,1.675,2.18,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-8.0,1.625,2.27,pinnacle
+FIBA - Europe Cup,2025-10-15 17:00:00,BC Prievidza,Keravnos Strovolou Nicosia,-7.5,1.581,2.35,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,2.5,1.877,1.862,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,-1.5,2.24,1.581,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,-1.0,2.18,1.613,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,1.0,2.07,1.68,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,1.5,2.02,1.724,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,2.0,1.952,1.787,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,3.0,1.8,1.934,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,3.5,1.729,2.02,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,4.0,1.666,2.09,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,4.5,1.617,2.17,pinnacle
+Uruguay - Liga,2025-10-15 00:30:00,CA Cordon,Union Atletica,5.0,1.574,2.25,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,3.5,1.862,1.877,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,1.0,2.21,1.595,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,1.5,2.16,1.625,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,2.0,2.09,1.671,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,2.5,2.02,1.724,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,3.0,1.943,1.793,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,4.0,1.781,1.961,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,4.5,1.714,2.04,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,5.0,1.653,2.12,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,5.5,1.602,2.2,pinnacle
+Uruguay - Liga,2025-10-14 23:30:00,CA Goes,Club Bigua de Villa Biarritz,6.0,1.558,2.28,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-10.0,1.826,1.84,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-12.5,2.21,1.54,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-12.0,2.13,1.584,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-11.5,2.06,1.632,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-11.0,1.98,1.694,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-10.5,1.9,1.763,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-9.5,1.746,1.917,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-9.0,1.68,2.0,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-8.5,1.621,2.08,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-8.0,1.571,2.16,pinnacle
+Europe - WBBL Women,2025-10-15 16:00:00,RSU Merks,MKK Panevezys,-7.5,1.529,2.23,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-7.0,1.757,1.917,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-9.5,2.12,1.595,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-9.0,2.05,1.641,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-8.5,1.97,1.694,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-8.0,1.9,1.757,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-7.5,1.833,1.826,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-6.5,1.684,2.0,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-6.0,1.621,2.08,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-5.5,1.564,2.17,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-5.0,1.518,2.25,pinnacle
+Turkey - TBL First League,2025-10-15 16:00:00,Konya BBSK,TED Ankara Kolejliler,-4.5,1.48,2.34,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-14.5,1.862,1.961,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-17.0,2.25,1.636,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-16.5,2.17,1.68,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-16.0,2.09,1.735,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-15.5,2.01,1.8,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-15.0,1.934,1.869,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-14.0,1.781,2.05,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-13.5,1.714,2.13,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-13.0,1.653,2.21,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-12.5,1.606,2.3,pinnacle
+FIBA - Europe Cup,2025-10-15 17:15:00,Trefl Sopot,BK Sabah Baku,-12.0,1.564,2.39,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,8.0,1.909,1.763,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,5.5,2.33,1.483,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,6.0,2.24,1.523,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,6.5,2.16,1.568,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,7.0,2.08,1.625,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,7.5,1.99,1.689,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,8.5,1.819,1.84,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,9.0,1.751,1.909,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,9.5,1.684,1.98,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,10.0,1.632,2.05,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Alytaus Alytus,Vilnius Rytas-2,10.5,1.588,2.13,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-2.5,1.826,1.84,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-5.0,2.21,1.54,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-4.5,2.14,1.581,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-4.0,2.06,1.632,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-3.5,1.98,1.689,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-3.0,1.909,1.757,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-2.0,1.757,1.909,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-1.5,1.694,1.98,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,-1.0,1.649,2.03,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,1.0,1.581,2.14,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Vytis-VDU Sakiai,BC Zalgiris Kaunas II,1.5,1.552,2.19,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-2.5,1.869,1.8,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-5.0,2.27,1.51,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-4.5,2.19,1.549,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-4.0,2.11,1.598,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-3.5,2.03,1.653,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-3.0,1.952,1.719,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-2.0,1.793,1.869,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-1.5,1.729,1.934,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,-1.0,1.684,1.98,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,1.0,1.617,2.08,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,BC Telsiai,Plunge Olimpas,1.5,1.584,2.13,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-3.5,1.8,1.869,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-6.0,2.18,1.558,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-5.5,2.1,1.602,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-5.0,2.02,1.653,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-4.5,1.952,1.714,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-4.0,1.877,1.787,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-3.0,1.724,1.952,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-2.5,1.657,2.03,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-2.0,1.606,2.1,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-1.5,1.561,2.17,pinnacle
+Lithuania - National Basketball League,2025-10-16 15:00:00,Suduva-Mantinga,BC Olimpas Palanga,-1.0,1.531,2.23,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,3.5,1.833,1.833,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,1.0,2.18,1.555,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,1.5,2.13,1.584,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,2.0,2.06,1.628,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,2.5,1.99,1.684,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,3.0,1.917,1.751,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,4.0,1.757,1.909,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,4.5,1.689,1.99,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,5.0,1.628,2.06,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,5.5,1.578,2.14,pinnacle
+Lithuania - National Basketball League,2025-10-16 16:00:00,Kretingos Kretinga,BC Jurbarkas-Karys,6.0,1.537,2.22,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,4.0,1.833,1.833,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,1.5,2.21,1.543,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,2.0,2.14,1.581,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,2.5,2.07,1.625,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,3.0,1.99,1.684,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,3.5,1.917,1.751,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,4.5,1.757,1.909,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,5.0,1.684,1.99,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,5.5,1.628,2.06,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,6.0,1.578,2.14,pinnacle
+Mexico - Liga Nacional de Baloncesto Profesional,2025-10-15 02:05:00,Mineros Zacatecas,Fuerza Regia de Monterrey,6.5,1.534,2.22,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-4.0,1.9,1.84,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-6.5,2.31,1.546,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-6.0,2.23,1.588,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-5.5,2.14,1.636,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-5.0,2.06,1.694,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-4.5,1.98,1.763,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-3.5,1.813,1.917,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-3.0,1.746,2.0,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-2.5,1.68,2.07,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-2.0,1.636,2.14,pinnacle
+Russia - Super League,2025-10-14 14:00:00,Metallurg Magnitogorsk,Dome-Springs Izhevsk,-1.5,1.595,2.21,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-2.0,1.862,1.806,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-4.5,2.26,1.518,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-4.0,2.18,1.558,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-3.5,2.09,1.609,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-3.0,2.02,1.666,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-2.5,1.934,1.735,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-1.5,1.787,1.869,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,-1.0,1.74,1.917,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,1.0,1.657,2.02,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,1.5,1.621,2.07,pinnacle
+Europe - ENBL,2025-10-15 16:00:00,Spartak Pleven,Basketbal Olomouc,2.0,1.581,2.14,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-2.5,1.909,1.833,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-5.0,2.33,1.537,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-4.5,2.24,1.578,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-4.0,2.16,1.625,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-3.5,2.08,1.684,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-3.0,1.99,1.751,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-2.0,1.833,1.9,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-1.5,1.769,1.961,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,-1.0,1.724,2.01,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,1.0,1.649,2.12,pinnacle
+Dominican Republic - Torneo Baloncesto Superior,2025-10-14 23:00:00,Los Prados,Huellas del Siglo,1.5,1.621,2.17,pinnacle
+El Salvador - Liga Mayor de Baloncesto,2025-10-15 01:15:00,Salvadorenos,Brujos de Izalco BC,-27.0,1.833,1.769,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-9.5,1.787,1.884,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-12.0,2.16,1.571,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-11.5,2.08,1.617,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-11.0,2.01,1.666,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-10.5,1.934,1.729,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-10.0,1.862,1.8,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-9.0,1.709,1.961,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-8.5,1.645,2.05,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-8.0,1.588,2.13,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-7.5,1.54,2.21,pinnacle
+Philippines - UAAP,2025-10-15 06:00:00,DLSU Green Archers,UE Red Warriors,-7.0,1.5,2.29,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-4.0,1.9,1.769,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-6.5,2.31,1.49,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-6.0,2.23,1.529,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-5.5,2.15,1.574,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-5.0,2.07,1.632,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-4.5,1.98,1.694,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-3.5,1.813,1.847,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-3.0,1.74,1.917,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-2.5,1.68,1.99,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-2.0,1.632,2.06,pinnacle
+Philippines - NCAA,2025-10-15 06:30:00,University of Perpetual Altas,CSJL Knights,-1.5,1.591,2.12,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,5.0,1.909,1.763,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,2.5,2.32,1.485,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,3.0,2.24,1.526,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,3.5,2.15,1.571,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,4.0,2.07,1.628,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,4.5,1.99,1.689,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,5.5,1.819,1.84,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,6.0,1.746,1.909,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,6.5,1.684,1.98,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,7.0,1.632,2.06,pinnacle
+Philippines - NCAA,2025-10-15 03:00:00,SSC-R Stags,JRU Bombers,7.5,1.588,2.13,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-10.5,1.892,1.84,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-13.0,2.26,1.518,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-12.5,2.18,1.558,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-12.0,2.1,1.606,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-11.5,2.02,1.666,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-11.0,1.934,1.729,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-10.0,1.775,1.884,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-9.5,1.704,1.961,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-9.0,1.645,2.04,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-8.5,1.595,2.11,pinnacle
+Argentina - LLF Women,2025-10-15 00:00:00,Hindu Club,Club Gorriones,-8.0,1.552,2.19,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,5.5,1.952,1.793,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,3.0,2.34,1.478,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,3.5,2.26,1.518,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,4.0,2.17,1.561,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,4.5,2.09,1.617,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,5.0,2.0,1.68,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,6.0,1.833,1.826,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,6.5,1.757,1.9,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,7.0,1.694,1.97,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,7.5,1.641,2.04,pinnacle
+Argentina - LLF Women,2025-10-14 23:30:00,Tomas Rocamora,Club Obras Sanitarias,8.0,1.595,2.11,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-18.5,1.84,1.819,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-21.0,2.24,1.526,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-20.5,2.16,1.568,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-20.0,2.08,1.617,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-19.5,2.0,1.675,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-19.0,1.925,1.746,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-18.0,1.763,1.9,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-17.5,1.694,1.98,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-17.0,1.632,2.05,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-16.5,1.584,2.13,pinnacle
+Argentina - LLF Women,2025-10-15 23:00:00,Instituto De Cordoba,Bochas,-16.0,1.543,2.21,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-4.0,1.847,1.819,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-6.5,2.24,1.526,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-6.0,2.16,1.568,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-5.5,2.08,1.617,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-5.0,2.0,1.675,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-4.5,1.925,1.74,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-3.5,1.763,1.9,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-3.0,1.694,1.98,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-2.5,1.636,2.05,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-2.0,1.591,2.12,pinnacle
+Argentina - LLF Women,2025-10-15 23:30:00,CD Chanares,Riachuelo,-1.5,1.552,2.19,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,1.0,1.862,1.8,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,-3.0,2.25,1.52,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,-2.5,2.17,1.564,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,-2.0,2.1,1.606,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,-1.5,2.03,1.657,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,-1.0,1.97,1.704,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,1.5,1.806,1.854,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,2.0,1.74,1.917,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,2.5,1.684,1.98,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,3.0,1.628,2.06,pinnacle
+ABA - Liga 2,2025-10-15 18:00:00,KK Vojvodina,BC Spartak Primorye,3.5,1.581,2.14,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-2.5,1.833,1.833,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-5.0,2.27,1.564,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-4.5,2.19,1.609,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-4.0,2.11,1.657,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-3.5,2.03,1.719,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-3.0,1.952,1.787,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-2.0,1.793,1.943,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-1.5,1.735,2.01,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,-1.0,1.689,2.06,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,1.0,1.621,2.17,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,SPD Radnicki Kragujevac,KK TFT Skopje,1.5,1.588,2.22,pinnacle
+Czech Republic Cup,2025-10-15 17:00:00,BK Pardubice II,BK Napos Vysoka Nad Labem,-13.0,1.813,1.787,pinnacle
+Portugal - Nacional 2.Division,2025-10-15 20:30:00,Illiabum II,CD Gumiraes,2.5,1.8,1.8,pinnacle
+Tunisia - National A League,2025-10-15 17:00:00,Al Ansar,JS Kairouan,12.5,1.8,1.8,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-15.5,1.833,1.833,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-18.0,2.26,1.568,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-17.5,2.18,1.609,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-17.0,2.1,1.657,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-16.5,2.03,1.719,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-16.0,1.943,1.787,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-15.0,1.787,1.952,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-14.5,1.719,2.03,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-14.0,1.657,2.11,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-13.5,1.606,2.19,pinnacle
+ABA - Liga 2,2025-10-15 16:00:00,KK Mornar Bar,Student m:tel,-13.0,1.564,2.27,pinnacle
+Portugal - Nacional 2.Division,2025-10-15 20:45:00,Ovarense U23,FC Gaia,-8.5,1.8,1.8,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,4.0,1.877,1.793,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,1.5,2.26,1.512,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,2.0,2.19,1.552,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,2.5,2.12,1.591,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,3.0,2.04,1.649,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,3.5,1.961,1.714,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,4.5,1.793,1.869,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,5.0,1.719,1.943,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,5.5,1.662,2.02,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,6.0,1.609,2.09,pinnacle
+Finland - Division 1 Women,2025-10-15 16:30:00,Pyrinto Akatemia,Torpan Pojat II,6.5,1.564,2.17,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-7.5,1.862,1.806,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-10.0,2.27,1.512,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-9.5,2.19,1.555,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-9.0,2.1,1.602,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-8.5,2.03,1.657,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-8.0,1.943,1.724,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-7.0,1.781,1.877,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-6.5,1.714,1.952,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-6.0,1.649,2.03,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-5.5,1.602,2.11,pinnacle
+Philippines - UAAP,2025-10-15 08:30:00,UST Growling Tigers,FEU Tamaraws,-5.0,1.555,2.18,pinnacle
+Portugal - Nacional 2.Division,2025-10-15 20:45:00,Guifoes SC,UAA Aroso,-6.5,1.8,1.8,pinnacle
+Switzerland - NLB,2025-10-15 18:30:00,Bernex,Union Lavaux Riviera Basket,-3.0,1.775,1.819,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,15.0,1.892,1.775,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,12.5,2.31,1.492,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,13.0,2.23,1.531,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,13.5,2.14,1.578,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,14.0,2.06,1.636,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,14.5,1.98,1.699,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,15.5,1.813,1.847,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,16.0,1.74,1.925,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,16.5,1.675,1.99,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,17.0,1.625,2.07,pinnacle
+Brazil - Campeonato FCB,2025-10-15 23:00:00,Ajab Secel,APAB Blumenau,17.5,1.578,2.14,pinnacle

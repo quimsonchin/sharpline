@@ -82,8 +82,8 @@ def load_data():
     script_dir = Path(__file__).parent.resolve()
     # Go up one directory from dashboards/ to odds_pipeline/
     pipeline_dir = script_dir.parent
-    full_path = pipeline_dir / "output" / "tennis" / "comparison_tennis_moneyline.csv"
-    filtered_path = pipeline_dir / "output" / "tennis" / "comparison_tennis_moneyline_filtered.csv"
+    full_path = pipeline_dir / "sports_data" / "tennis" / "comparison_tennis_moneyline.csv"
+    filtered_path = pipeline_dir / "sports_data" / "tennis" / "comparison_tennis_moneyline_filtered.csv"
     
     try:
         df_all = pd.read_csv(full_path)

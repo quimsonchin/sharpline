@@ -3,7 +3,7 @@ import os, pathlib
 import pandas as pd
 from datetime import datetime
 from core.fetch_pinnacle import load_soccer_league as pin_load
-from core.fetch_moj_hockey import load_all_hockey_leagues as moj_load_all
+from core.moj_scrapers.fetch_moj_hockey import load_all_hockey_leagues as moj_load_all
 from core.ev import implied_probs_from_odds, no_vig_probs, ev_rate, ev_per_100
 from core.matcher import pair_rows
 
@@ -32,7 +32,7 @@ def compare_all_hockey(tz_local="America/Toronto"):
     
     # Load ALL hockey leagues from MoJ (read from the saved CSV file)
     script_dir = pathlib.Path(__file__).parent.resolve()
-    moj_csv = script_dir / "data" / "hockey" / "moj_all_leagues.csv"
+    moj_csv = script_dir / "sports_data" / "hockey" / "moj_all_leagues.csv"
     
     if not moj_csv.exists():
         raise RuntimeError(f"MoJ hockey data not found at {moj_csv}. Run fetch_moj_hockey.py first!")
@@ -172,7 +172,7 @@ def compare_all_hockey(tz_local="America/Toronto"):
 
     # --- output paths ---
     script_dir = pathlib.Path(__file__).parent.resolve()
-    outdir = script_dir / "output" / "hockey"
+    outdir = script_dir / "sports_data" / "hockey"
     full_path = outdir / "comparison_hockey_moneyline.csv"
     write_csv_atomic(df, full_path)
 
