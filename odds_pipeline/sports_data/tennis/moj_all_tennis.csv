@@ -1,99 +1,67 @@
 league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds
-Men,,Alexander Zverev,Taylor Fritz,2.1,,1.5
-Men,,Jannik Sinner,Stefanos Tsitsipas,1.07,,4.8
-Men,,Alex Michelsen,Beibit Zhukayev,1.28,,2.75
-Men,,Flavio Cobolli,Rinky Hijikata,1.35,,2.5
-Men,,James Duckworth,Gabriel Diallo,3.65,,1.15
-Men,,Mackenzie McDonald,Jan-Lennard Struff,2.0,,1.55
-Men,,Shintaro Mochizuki,Arthur Cazaux,2.75,,1.28
-Men,,Fabian Marozsan,Brandon Nakashima,2.0,,1.55
-Men,,Camilo Ugo Carabelli,Aleksandar Kovacevic,2.8,,1.27
-Men,,Marton Fucsovics,Jesper de Jong,1.45,,2.2
-Men,,Lorenzo Sonego,Arthur Fery,1.6,,1.95
-Men,,Kamil Majchrzak,Sebastian Korda,2.35,,1.4
-Men,,Denis Shapovalov,Leo Borg,1.04,,5.5
-Men,,Nikoloz Basilashvili,Quentin Halys,1.8,,1.7
-Men,,Damir Dzumhur,Federico Cina,1.5,,2.1
-Men,,Valentin Royer,Benjamin Bonzi,1.8,,1.7
-Men,,Matteo Arnaldi,Yannick Hanfmann,1.85,,1.65
-Men,,Gilles-Arnaud Bailly,Jiri Lehecka,4.25,,1.1
-Men,,Alejan. Davidovich Fokina,Marcos Giron,1.5,,2.1
-Men,,Alexander Zverev,Taylor Fritz,2.0,,1.55
-Men,,Jannik Sinner,Stefanos Tsitsipas,1.16,,3.55
-Men,,Alex Michelsen,Beibit Zhukayev,1.4,,2.35
-Men,,Flavio Cobolli,Rinky Hijikata,1.4,,2.35
-Men,,James Duckworth,Gabriel Diallo,2.95,,1.24
-Men,,Mackenzie McDonald,Jan-Lennard Struff,1.95,,1.6
-Men,,Shintaro Mochizuki,Arthur Cazaux,2.5,,1.35
-Men,,Fabian Marozsan,Brandon Nakashima,1.95,,1.6
-Men,,Camilo Ugo Carabelli,Aleksandar Kovacevic,2.5,,1.35
-Men,,Marton Fucsovics,Jesper de Jong,1.5,,2.1
-Men,,Lorenzo Sonego,Arthur Fery,1.65,,1.85
-Men,,Kamil Majchrzak,Sebastian Korda,2.2,,1.45
-Men,,Denis Shapovalov,Leo Borg,1.11,,4.15
-Men,,Nikoloz Basilashvili,Quentin Halys,1.8,,1.7
-Men,,Damir Dzumhur,Federico Cina,1.55,,2.0
-Men,,Valentin Royer,Benjamin Bonzi,1.8,,1.7
-Men,,Matteo Arnaldi,Yannick Hanfmann,1.85,,1.65
-Men,,Gilles-Arnaud Bailly,Jiri Lehecka,3.4,,1.18
-Men,,Alejan. Davidovich Fokina,Marcos Giron,1.55,,2.0
-Women,,Alina Korneeva,Yexin Ma,1.16,,3.55
-Women,,Lulu Sun,Arianne Hartono,1.08,,4.6
-Women,,Xinyu Gao,Haruka Kaji,1.27,,2.8
-Women,,Anna Bondar,Sijia Wei,1.22,,3.1
-Women,,Polina Iatcenko,Janice Tjen,3.15,,1.21
-Women,,Priska Madelyn Nugroho,Whitney Osuigwe,2.35,,1.4
-Women,,Tatiana Prozorova,Anastasia Zakharova,2.1,,1.5
-Women,,Veronika Erjavec,Arina Rodionova,1.35,,2.5
-Women,,Amelia Rajecki,Lea Ma,2.5,,1.35
-Women,,Kayla Cross,Emina Bektas,2.2,,1.45
-Women,,Valeriya Strakhova,Harriet Dart,5.5,,1.04
-Women,,Anastasia Tikhonova,Gabriela Lee,1.3,,2.65
-Women,,Cadence Brace,Hanna Chang,1.35,,2.5
-Women,,Marina Stakusic,Alana Smith,1.11,,4.15
-Women,,Elizabeth Mandlik,Hanne Vandewinkel,1.55,,2.0
-Women,,Tessah Andrianjafitrimo,Jessica Hinojosa Gomez,1.02,,6.25
-Women,,Sloane Stephens,Sahaja Yamalapalli,1.35,,2.5
-Women,,Diletta Cherubini,Caroline Dolehide,5.75,,1.03
-Women,,Jessica Bouzas Maneiro,Jaqueline Cristian,1.6,,1.95
-Women,,Olga Danilovic,Ashlyn Krueger,1.85,,1.65
-Women,,Suzan Lamens,Naomi Osaka,3.9,,1.13
-Women,,Katie Boulter,Sorana Cirstea,2.0,,1.55
-Women,,Diana Shnaider,Karolina Muchova,2.65,,1.3
-Women,,Yuliia Starodubtseva,Belinda Bencic,3.9,,1.13
-Women,,Zeynep Sonmez,Ajla Tomljanovic,1.85,,1.65
-Women,,Lin Zhu,Mirra Andreeva,4.15,,1.11
-Women,,Luisina Giovannini,Simona Waltert,3.5,,1.17
-Women,,Pietra Rivoli,Martina Capurro Taborda,5.75,,1.03
-Women,,Thaisa Grana Pedretti,Antonia Vergara Rivera,1.35,,2.5
-Women,,Laura Pigossi,Julia Grabher,2.7,,1.29
-Women,,Alina Korneeva,Yexin Ma,1.23,,3.05
-Women,,Lulu Sun,Arianne Hartono,1.14,,3.75
-Women,,Xinyu Gao,Haruka Kaji,1.4,,2.35
-Women,,Anna Bondar,Sijia Wei,1.29,,2.7
-Women,,Polina Iatcenko,Janice Tjen,2.8,,1.27
-Women,,Priska Madelyn Nugroho,Whitney Osuigwe,2.1,,1.5
-Women,,Tatiana Prozorova,Anastasia Zakharova,2.0,,1.55
-Women,,Veronika Erjavec,Arina Rodionova,1.4,,2.35
-Women,,Amelia Rajecki,Lea Ma,2.2,,1.45
-Women,,Kayla Cross,Emina Bektas,2.1,,1.5
-Women,,Valeriya Strakhova,Harriet Dart,4.45,,1.09
-Women,,Anastasia Tikhonova,Gabriela Lee,1.4,,2.35
-Women,,Cadence Brace,Hanna Chang,1.4,,2.35
-Women,,Marina Stakusic,Alana Smith,1.17,,3.5
-Women,,Elizabeth Mandlik,Hanne Vandewinkel,1.6,,1.95
-Women,,Tessah Andrianjafitrimo,Jessica Hinojosa Gomez,1.06,,5.0
-Women,,Sloane Stephens,Sahaja Yamalapalli,1.4,,2.35
-Women,,Diletta Cherubini,Caroline Dolehide,4.6,,1.08
-Women,,Jessica Bouzas Maneiro,Jaqueline Cristian,1.65,,1.85
-Women,,Olga Danilovic,Ashlyn Krueger,1.85,,1.65
-Women,,Suzan Lamens,Naomi Osaka,3.15,,1.21
-Women,,Katie Boulter,Sorana Cirstea,1.95,,1.6
-Women,,Diana Shnaider,Karolina Muchova,2.35,,1.4
-Women,,Yuliia Starodubtseva,Belinda Bencic,3.25,,1.2
-Women,,Zeynep Sonmez,Ajla Tomljanovic,1.8,,1.7
-Women,,Lin Zhu,Mirra Andreeva,3.4,,1.18
-Women,,Luisina Giovannini,Simona Waltert,3.05,,1.23
-Women,,Pietra Rivoli,Martina Capurro Taborda,4.6,,1.08
-Women,,Thaisa Grana Pedretti,Antonia Vergara Rivera,1.4,,2.35
-Women,,Laura Pigossi,Julia Grabher,2.5,,1.35
+Men,,Alex Michelsen,Aleksandar Vukic,1.45,,2.2
+Men,,Daniil Medvedev,Adam Walton,1.09,,4.45
+Men,,Shintaro Mochizuki,Luciano Darderi,2.0,,1.55
+Men,,Jan-Lennard Struff,Karen Khachanov,2.65,,1.3
+Men,,Aleksandar Kovacevic,Lorenzo Sonego,2.65,,1.3
+Men,,Miomir Kecmanovic,Tomas Martin Etcheverry,1.5,,2.1
+Men,,Matteo Berrettini,Ugo Humbert,1.65,,1.85
+Men,,Marton Fucsovics,Holger Rune,2.35,,1.4
+Men,,Elias Ymer,Jacob Fearnley,3.5,,1.17
+Men,,Giovan. Mpetshi Perricard,Nikoloz Basilashvili,1.5,,2.1
+Men,,Félix Auger-Aliassime,Damir Dzumhur,1.12,,4.0
+Men,,Yannick Hanfmann,Lorenzo Musetti,2.95,,1.24
+Men,,Eliot Spizzirri,Botic van de Zandschulp,2.2,,1.45
+Men,,Alex Michelsen,Aleksandar Vukic,1.55,,2.0
+Men,,Daniil Medvedev,Adam Walton,1.18,,3.4
+Men,,Shintaro Mochizuki,Luciano Darderi,1.95,,1.6
+Men,,Jan-Lennard Struff,Karen Khachanov,2.35,,1.4
+Men,,Aleksandar Kovacevic,Lorenzo Sonego,2.35,,1.4
+Men,,Miomir Kecmanovic,Tomas Martin Etcheverry,1.55,,2.0
+Men,,Matteo Berrettini,Ugo Humbert,1.7,,1.8
+Men,,Marton Fucsovics,Holger Rune,2.1,,1.5
+Men,,Elias Ymer,Jacob Fearnley,2.9,,1.25
+Men,,Giovan. Mpetshi Perricard,Nikoloz Basilashvili,1.55,,2.0
+Men,,Félix Auger-Aliassime,Damir Dzumhur,1.2,,3.25
+Men,,Yannick Hanfmann,Lorenzo Musetti,2.5,,1.35
+Men,,Eliot Spizzirri,Botic van de Zandschulp,2.1,,1.5
+Women,,Anna Bondar,Yexin Ma,1.24,,2.95
+Women,,Arina Rodionova,Priska Madelyn Nugroho,1.6,,1.95
+Women,,Lulu Sun,Anastasia Zakharova,1.65,,1.85
+Women,,Xinyu Gao,Janice Tjen,3.5,,1.17
+Women,,Dasha Plekhanova,Harriet Dart,3.4,,1.18
+Women,,Kayla Cross,Jessica Pieri,1.5,,2.1
+Women,,Katrina Scott,Caroline Dolehide,2.95,,1.24
+Women,,Lea Ma,Elvina Kalieva,1.75,,1.75
+Women,,Petra Marcinko,Sahaja Yamalapalli,1.06,,5.0
+Women,,Tessah Andrianjafitrimo,Hanne Vandewinkel,2.35,,1.4
+Women,,Cadence Brace,Leonie Kung,1.21,,3.15
+Women,,Marina Stakusic,Anastasia Tikhonova,1.16,,3.55
+Women,,Leylah Fernandez,Dalma Galfi,1.24,,2.95
+Women,,Rebecca Sramkova,Ann Li,2.1,,1.5
+Women,,Tereza Valentova,Elise Mertens,1.65,,1.85
+Women,,Viktorija Golubic,Marie Bouzkova,2.5,,1.35
+Women,,Jasmine Paolini,Veronika Kudermetova,1.4,,2.35
+Women,,Liudmila Samsonova,McCartney Kessler,1.7,,1.8
+Women,,Yue Yuan,Ekaterina Alexandrova,3.1,,1.22
+Women,,Elena Rybakina,Dayana Yastremska,1.1,,4.25
+Women,,Anna Bondar,Yexin Ma,1.3,,2.65
+Women,,Arina Rodionova,Priska Madelyn Nugroho,1.65,,1.85
+Women,,Lulu Sun,Anastasia Zakharova,1.65,,1.85
+Women,,Xinyu Gao,Janice Tjen,2.95,,1.24
+Women,,Dasha Plekhanova,Harriet Dart,2.9,,1.25
+Women,,Kayla Cross,Jessica Pieri,1.55,,2.0
+Women,,Katrina Scott,Caroline Dolehide,2.65,,1.3
+Women,,Lea Ma,Elvina Kalieva,1.75,,1.75
+Women,,Petra Marcinko,Sahaja Yamalapalli,1.12,,4.0
+Women,,Tessah Andrianjafitrimo,Hanne Vandewinkel,2.2,,1.45
+Women,,Cadence Brace,Leonie Kung,1.27,,2.8
+Women,,Marina Stakusic,Anastasia Tikhonova,1.23,,3.05
+Women,,Leylah Fernandez,Dalma Galfi,1.35,,2.5
+Women,,Rebecca Sramkova,Ann Li,2.0,,1.55
+Women,,Tereza Valentova,Elise Mertens,1.65,,1.85
+Women,,Viktorija Golubic,Marie Bouzkova,2.35,,1.4
+Women,,Jasmine Paolini,Veronika Kudermetova,1.45,,2.2
+Women,,Liudmila Samsonova,McCartney Kessler,1.7,,1.8
+Women,,Yue Yuan,Ekaterina Alexandrova,2.65,,1.3
+Women,,Elena Rybakina,Dayana Yastremska,1.18,,3.4

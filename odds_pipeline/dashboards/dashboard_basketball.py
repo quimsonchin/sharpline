@@ -267,8 +267,8 @@ st.sidebar.markdown("---")
 st.sidebar.subheader("View Selection")
 view_mode = st.sidebar.radio(
     "Select View",
-    ["Top Opportunities (EV)", "MoJ Favored Matches", "Complete Comparison", "All Views"],
-    index=3
+    ["Top Opportunities (EV)", "MoJ Favored Matches", "Point Spreads", "Complete Comparison", "All Views"],
+    index=4
 )
 
 # Summary metrics
@@ -505,6 +505,73 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
         st.info("No MoJ favored matches found. Adjust filters in sidebar to see more results.")
 
 # ============================================================================
+# POINT SPREADS SECTION
+# ============================================================================
+if view_mode in ["Point Spreads", "All Views"]:
+    st.header("Point Spreads - Side-by-Side Comparison")
+    st.markdown("**Shows MoJ spreads with matching Pinnacle spreads for the same games**")
+    
+    # Load the comparison data that already has matches
+    df_spreads_all, df_spreads_filtered = load_spreads_data()
+    
+    if df_spreads_all is None or df_spreads_all.empty:
+        st.warning("No spreads comparison data available. Run `python compare_driver_basketball.py` to generate spreads data.")
+    else:
+        # Check if data has the new format with separate handicaps
+        if 'pin_handicap' in df_spreads_all.columns and 'moj_handicap' in df_spreads_all.columns:
+            # Display matched spreads with both handicaps
+            spreads_display_cols = [
+                'league', 'home', 'away', 
+                'moj_handicap', 'moj_home_spread_odds', 'moj_away_spread_odds',
+                'pin_handicap', 'pin_home_spread_odds', 'pin_away_spread_odds'
+            ]
+            
+            df_spreads_display = df_spreads_all[spreads_display_cols].copy()
+            
+            # Rename columns for display
+            df_spreads_display.columns = [
+                'League', 'Home', 'Away',
+                'MoJ Handicap', 'MoJ Home Odds', 'MoJ Away Odds',
+                'Pin Handicap', 'Pin Home Odds', 'Pin Away Odds'
+            ]
+            
+            # Format and display
+            styled_spreads = df_spreads_display.style.format({
+                'MoJ Handicap': '{:+.1f}',
+                'MoJ Home Odds': '{:.2f}',
+                'MoJ Away Odds': '{:.2f}',
+                'Pin Handicap': '{:+.1f}',
+                'Pin Home Odds': '{:.2f}',
+                'Pin Away Odds': '{:.2f}'
+            })
+            
+            st.dataframe(styled_spreads, width='stretch', hide_index=True)
+            st.caption(f"Displaying {len(df_spreads_display)} matched spreads")
+            
+            # Add explanation
+            with st.expander("Understanding Point Spreads Comparison"):
+                st.markdown("""
+                **Point Spread Explained:**
+                - The **Handicap** column shows the point spread for each site
+                - **Positive handicap** (+X): Team gets X points added to their final score
+                - **Negative handicap** (-X): Team must win by more than X points
+                - **Example**: If Home has -7.5, they must win by more than 7.5 points for the bet to win
+                
+                **How to Read This Table:**
+                - **MoJ Handicap/Odds**: The spread and odds from Mise-o-jeu
+                - **Pin Handicap/Odds**: The spread and odds from Pinnacle for the SAME game
+                - **Compare handicaps**: Different handicaps between sites can indicate value
+                - **Compare odds**: Even with same handicap, odds may differ
+                """)
+        else:
+            # Old format - show error
+            st.error("⚠️ Spreads data is in old format. Please regenerate by running:")
+            st.code("python compare_driver_basketball.py", language="bash")
+            st.info("The new format shows handicaps from BOTH sites side-by-side for matched games.")
+    
+    st.markdown("---")
+
+# ============================================================================
 # COMPLETE COMPARISON TABLE
 # ============================================================================
 if view_mode in ["Complete Comparison", "All Views"]:
@@ -512,50 +579,72 @@ if view_mode in ["Complete Comparison", "All Views"]:
     if ev_categories:
         st.markdown(f"**Showing matches with EV in:** {', '.join(ev_categories)}")
 
-    # Prepare display dataframe with datetime formatting (2-way markets - no draw)
-    display_cols = [
-        'match_datetime_utc', 'league', 'home', 'away', 
-        'pin_home_odds', 'pin_away_odds',
-        'moj_home_odds', 'moj_away_odds',
-        'ev_home_per_100', 'ev_away_per_100',
-        'match_quality'
-    ]
+    # Prepare display dataframe (2-way markets - no draw)
+    # Check if datetime column exists
+    has_datetime = 'match_datetime_utc' in df_all.columns
+    
+    if has_datetime:
+        display_cols = [
+            'match_datetime_utc', 'league', 'home', 'away', 
+            'pin_home_odds', 'pin_away_odds',
+            'moj_home_odds', 'moj_away_odds',
+            'ev_home_per_100', 'ev_away_per_100',
+            'match_quality'
+        ]
+    else:
+        display_cols = [
+            'league', 'home', 'away', 
+            'pin_home_odds', 'pin_away_odds',
+            'moj_home_odds', 'moj_away_odds',
+            'ev_home_per_100', 'ev_away_per_100',
+            'match_quality'
+        ]
 
     df_display = df_all[display_cols].copy()
 
-    # Format datetime column
-    def format_datetime(dt_val):
-        if pd.notna(dt_val) and dt_val != '':
-            try:
-                dt = pd.to_datetime(dt_val)
-                return dt.strftime("%m/%d %H:%M")
-            except:
-                return str(dt_val)[:16] if len(str(dt_val)) > 16 else str(dt_val)
-        else:
-            return "TBD"
-
-    df_display['match_datetime_utc'] = df_display['match_datetime_utc'].apply(format_datetime)
-
-    df_display.columns = [
-        'Date & Time', 'League', 'Home', 'Away',
-        'Pin Home', 'Pin Away',
-        'MoJ Home', 'MoJ Away',
-        'EV Home %', 'EV Away %',
-        'Quality %'
-    ]
-
-    # Apply filters (match quality and max odds for both bookmakers)
+    # Apply filters (match quality and max odds for both bookmakers) BEFORE renaming columns
     mask = (
-        (df_display['Quality %'] >= min_match_quality) &
+        (df_display['match_quality'] >= min_match_quality) &
         (
             # At least one bet type should meet the max odds criteria (home or away - no draw)
             (
-                ((df_display['MoJ Home'] <= max_moj_odds_global) & (df_display['Pin Home'] <= max_pin_odds_global)) |
-                ((df_display['MoJ Away'] <= max_moj_odds_global) & (df_display['Pin Away'] <= max_pin_odds_global))
+                ((df_display['moj_home_odds'] <= max_moj_odds_global) & (df_display['pin_home_odds'] <= max_pin_odds_global)) |
+                ((df_display['moj_away_odds'] <= max_moj_odds_global) & (df_display['pin_away_odds'] <= max_pin_odds_global))
             )
         )
     )
     df_display = df_display[mask]
+    
+    # Drop the quality column before renaming and displaying
+    df_display = df_display.drop(columns=['match_quality'])
+    
+    # Format datetime column if it exists
+    if has_datetime:
+        def format_datetime(dt_val):
+            if pd.notna(dt_val) and dt_val != '':
+                try:
+                    dt = pd.to_datetime(dt_val)
+                    return dt.strftime("%m/%d %H:%M")
+                except:
+                    return str(dt_val)[:16] if len(str(dt_val)) > 16 else str(dt_val)
+            else:
+                return "TBD"
+
+        df_display['match_datetime_utc'] = df_display['match_datetime_utc'].apply(format_datetime)
+
+        df_display.columns = [
+            'Date & Time', 'League', 'Home', 'Away',
+            'Pin Home', 'Pin Away',
+            'MoJ Home', 'MoJ Away',
+            'EV Home %', 'EV Away %'
+        ]
+    else:
+        df_display.columns = [
+            'League', 'Home', 'Away',
+            'Pin Home', 'Pin Away',
+            'MoJ Home', 'MoJ Away',
+            'EV Home %', 'EV Away %'
+        ]
     
     # Apply EV category filter
     if ev_categories:
@@ -611,8 +700,7 @@ if view_mode in ["Complete Comparison", "All Views"]:
         'MoJ Home': '{:.2f}',
         'MoJ Away': '{:.2f}',
         'EV Home %': '{:.2f}',
-        'EV Away %': '{:.2f}',
-        'Quality %': '{:.0f}'
+        'EV Away %': '{:.2f}'
     })
 
     st.dataframe(styled_df, width='stretch', hide_index=True)

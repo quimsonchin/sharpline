@@ -1,0 +1,253 @@
+[
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1795115284,
+    "httpOnly": false,
+    "name": "_ga_1E52QWYHPK",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1760552712$o2$g1$t1760555284$j58$l0$h0"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1795115284,
+    "httpOnly": false,
+    "name": "_ga_E0K49XXEDV",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1760552712$o2$g1$t1760555284$j58$l0$h0"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "rxvt",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1760557082644|1760552712197"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "typeMenu",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "parTypesParis"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "idAct",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "3"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "derniereVisite",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "3$null"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1792169023,
+    "httpOnly": false,
+    "name": "didomi_accept_cookie",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "1"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "descActivites",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "hockey/nationale-lnh/matchs"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "dtCookie",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "v_4_srv_26_sn_497UE9B9GU37AHNHQ3VP7FJQTJI8FND8_app-3A06e5b9324104ecb3_1_ol_0_perc_100000_mul_1_rcs-3Acss_0"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1792169023,
+    "httpOnly": false,
+    "name": "didomi_token",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "eyJ1c2VyX2lkIjoiMTk5ZThjMTgtZWM2Mi02NWNkLWEyM2YtOTZhYmU5NDE0YmZkIiwiY3JlYXRlZCI6IjIwMjUtMTAtMTVUMTY6NDM6NDMuMTc0WiIsInVwZGF0ZWQiOiIyMDI1LTEwLTE1VDE2OjQzOjQzLjcxMVoiLCJ2ZW5kb3JzIjp7ImVuYWJsZWQiOlsiYzpzYWxlc2ZvcmNlLWhNVW1FaDJHIiwiYzp0d2l0Y2gtblA0TDhENFIiLCJjOmluc3RhZ3JhbS1XNHh6RWttSyIsImM6ZmFjZWJvb2stcWpVSmJiSmkiLCJjOmZpcmViYXNlcC0yTkRSMmFQYyIsImM6Z29vZ2xlYW5hLTdOZ2Nwa3dmIiwiYzpmaXJlYmFzZS1kQmRVZFlHViIsImM6cXVhbnRjYXN0LUNCWmhwZExGIiwiYzpzdGFja2FkYXAteTZhUmVQTVAiLCJjOnlvdXR1YmUteGhCVktma3EiLCJjOmZpcmViYXNlYS1rYUNKeXg5YyIsImM6YXVkaWVuY2VpLTlrRTk5bjNtIiwiYzp0b29ybmFtZW50LWhFUTZhS0RaIiwiYzpnb29nbGVhZHYtYnBMRkQ4UGsiLCJjOmJpbmdhZHMtTVBETERXZ2giLCJjOnh0cmVtZXB1c2gtQ0ZWSmtlVkEiLCJjOmNlaW50ZXJwcmUtWUY2Q3RpZ0ciLCJjOmNvdmVvYXRlLUNiMk5VRHdoIiwiYzpnb29nbGVtYXAtY0JheGRGTkwiLCJjOm1hbmRhdG9yeS1ZZjJZRnJlWCIsImM6c3ByZWFrZXItQmJaN1dyTGUiLCJjOmR5bmF0cmFjZS1EcmtlQTR0ViJdfSwicHVycG9zZXMiOnsiZW5hYmxlZCI6WyIyTFFQZXJzb25hbGl6YXRpb24iLCI0TFFBZHZlcnRpc2luZyIsIjNMUVN0YXRzQW5hbHl0aWMiXX0sInZlcnNpb24iOjJ9"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1795115283,
+    "httpOnly": false,
+    "name": "_ga",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GA1.1.717894094.1760546624"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "dtSa",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "-"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "Themes",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "hockey"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1795115284,
+    "httpOnly": false,
+    "name": "_ga_ZG1RK2F0D6",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1760552712$o2$g1$t1760555284$j58$l0$h0"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "dtPC",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "26$155282516_23h-vRQDFUAPAUOEREGOELUOBFRUHODGSQGRR-0e0"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1792045152,
+    "httpOnly": true,
+    "name": "visid_incap_2155501",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "ZwB/L242Q7K/ZMjBI4D82z7P72gAAAAAQUIPAAAAAAB64M1uXWXECQNu5fDV/A/2"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1792169023,
+    "httpOnly": false,
+    "name": "euconsent-v2",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "CQZVOgAQZVOgAAHABBENCAFgAAAAAAAAAAQAAAAAAAAA.YAAAAAAAAAAA"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "reseau",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "2"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "incap_ses_1709_2155501",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "E+67Cu0Z9AtDyOHH4Za3Fwfn72gAAAAAoufVwZs9YbwTF6r7ywi7nw=="
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": true,
+    "name": "JSESSIONID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "\"NKCd+hmUAjXef+9m2j4Fsnqq.hc-j01-trx02-2b:jvm-j01-trx02-2b\""
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "Themes",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "hockey"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "derniereVisite",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "3$null"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "idAct",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "3"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "reseau",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "2"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "rxVisitor",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "1760546623939G0HMMHP57ODD7FS3S9QGQHG6NM3JS1TF"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "descActivites",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "hockey/nationale-lnh/matchs"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "typeMenu",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "parTypesParis"
+  }
+]

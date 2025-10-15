@@ -1,260 +1,501 @@
 league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds
-U-20 World Cup,,France U20,Maroc U20,2.15,3.15,2.8
-U-20 World Cup,,Colombie U20,Argentine U20,4.1,3.05,1.75
-Friendly Nations,,Colombie,Canada,1.85,3.15,3.6
-Friendly Nations,,Australie,États-Unis,4.05,3.45,1.65
-Friendly Nations,,Equateur,Mexique,2.85,2.95,2.25
-Friendly Nations,,Argentine,Porto Rico,1.12,4.7,28.0
-Amer. Major League Soccer,,Chicago,Nouvelle-Angleterre,2.15,3.6,2.55
-Amer. Major League Soccer,,D.C.,Atlanta,3.2,3.55,1.85
-Amer. Major League Soccer,,Miami,Nashville,2.5,3.6,2.2
+U-20 World Cup,,Colombie U20,Argentine U20,4.9,3.4,1.55
+South Afr. Premier League,,Durban City,AmaZulu FC,2.85,2.75,2.35
+South Afr. Premier League,,TS Galaxy FC,Magesi FC,2.65,2.6,2.6
+South Afr. Premier League,,Chippa United,Marumo Gallants FC,3.95,2.6,2.0
+South Afr. Premier League,,Orbit College FC,Richards Bay FC,4.3,2.55,1.95
 Amer. Major League Soccer,,Montréal,Cincinnati,4.5,4.15,1.5
-Amer. Major League Soccer,,New York Red Bulls,Columbus,4.5,3.9,1.5
+Amer. Major League Soccer,,Dallas,Vancouver,4.6,4.15,1.45
+Amer. Major League Soccer,,New York Red Bulls,Columbus,4.65,3.95,1.5
+Amer. Major League Soccer,,D.C.,Atlanta,3.25,3.65,1.8
+Amer. Major League Soccer,,Austin FC,San Jose,3.35,3.65,1.75
+Amer. Major League Soccer,,Los Angeles FC,Colorado,1.9,3.65,3.0
+Amer. Major League Soccer,,Miami,Nashville,2.5,3.6,2.2
+Amer. Major League Soccer,,Salt Lake City,Saint Louis,2.45,3.6,2.2
+Amer. Major League Soccer,,Chicago,Nouvelle-Angleterre,2.1,3.55,2.6
 Amer. Major League Soccer,,Orlando,Toronto,1.85,3.55,3.2
 Amer. Major League Soccer,,Philadelphie,Charlotte FC,2.4,3.45,2.3
 Amer. Major League Soccer,,Seattle,New York City,2.85,3.45,2.0
-Amer. Major League Soccer,,Austin FC,San Jose,3.15,3.6,1.85
-Amer. Major League Soccer,,Dallas,Vancouver,4.6,4.1,1.45
 Amer. Major League Soccer,,Houston,Kansas City,2.35,3.45,2.35
-Amer. Major League Soccer,,Los Angeles FC,Colorado,1.8,3.6,3.2
-Amer. Major League Soccer,,Minnesota,Los Angeles Galaxy,2.35,3.4,2.4
-Amer. Major League Soccer,,Salt Lake City,Saint Louis,2.45,3.6,2.2
 Amer. Major League Soccer,,San Diego,Portland,2.3,3.45,2.45
-America USL Championship,,San Antonio,Orange County,2.95,3.1,2.1
-Germany Bundesliga 1,,Borussia Monchengladbach,Union Berlin,2.85,3.2,2.1
-Germany Bundesliga 1,,Augsburg,Koln,3.15,3.4,1.9
-Germany Bundesliga 1,,Bayer Leverkusen,Mainz 05,2.25,3.15,2.6
-Germany Bundesliga 1,,Hamburger,RB Leipzig,5.1,4.45,1.4
-Germany Bundesliga 1,,Stuttgart,Wolfsburg,2.35,3.35,2.4
-Germany Bundesliga 1,,Werder Bremen,Heidenheim,2.2,3.25,2.65
-Germany Bundesliga 1,,Borussia Dortmund,Bayern Munich,6.25,5.0,1.28
+Amer. Major League Soccer,,Minnesota,Los Angeles Galaxy,2.35,3.4,2.4
+America USL Championship,,San Antonio,Orange County,3.1,3.2,2.0
+America USL Championship,,Sacramento,Lexington SC,2.6,3.05,2.35
+Algeria Ligue 1,,JS Saoura,MC Oran,4.4,3.2,1.65
+Algeria Ligue 1,,CS Constantine,Ben Aknoun,2.95,2.95,2.2
+Germany Bundesliga 1,,Borussia Dortmund,Bayern Munich,6.2,5.0,1.29
+Germany Bundesliga 1,,Hamburger,RB Leipzig,5.35,4.55,1.35
+Germany Bundesliga 1,,Augsburg,Koln,3.15,3.45,1.9
+Germany Bundesliga 1,,Stuttgart,Wolfsburg,2.35,3.3,2.45
 Germany Bundesliga 1,,Eintracht Frankfurt,Freiburg,2.45,3.3,2.35
+Germany Bundesliga 1,,Werder Bremen,Heidenheim,2.2,3.25,2.65
+Germany Bundesliga 1,,Borussia Monchengladbach,Union Berlin,2.85,3.2,2.1
 Germany Bundesliga 1,,Hoffenheim,St. Pauli,2.6,3.2,2.25
+Germany Bundesliga 1,,Bayer Leverkusen,Mainz 05,2.3,3.15,2.6
+Germany Bundesliga 2,,Greuther Furth,SV Elversberg,4.35,3.9,1.55
 Germany Bundesliga 2,,Eintracht Braunschweig,Fortuna Dusseldorf,3.5,3.4,1.8
 Germany Bundesliga 2,,Schalke 04,Hannover 96,3.4,3.4,1.8
-Germany Bundesliga 2,,Arminia Bielefeld,Paderborn 07,3.8,3.4,1.7
-Germany Bundesliga 2,,Dynamo Dresden,Preussen Munster,2.65,3.3,2.2
+Germany Bundesliga 2,,Dynamo Dresden,Preussen Munster,2.6,3.4,2.15
+Germany Bundesliga 2,,Magdeburg,Darmstadt 98,3.7,3.4,1.75
+Germany Bundesliga 2,,Arminia Bielefeld,Paderborn 07,3.95,3.35,1.7
 Germany Bundesliga 2,,Kaiserslautern,Karlsruher,2.45,3.3,2.3
+Germany Bundesliga 2,,Holstein Kiel,Nuremberg,2.4,3.25,2.4
 Germany Bundesliga 2,,Hertha Berlin,Bochum,2.7,3.1,2.25
-Germany Bundesliga 3,,Waldhof Mannheim,Erzgebirge Aue,2.55,3.25,2.25
-Germany Bundesliga 3,,FC Schweinfurt 05,VfB Stuttgart II,3.5,3.65,1.7
-Germany Bundesliga 3,,Ingolstadt 04,Alemannia Aachen,2.7,3.4,2.1
-Germany Bundesliga 3,,TSG Hoffenheim II,Osnabruck,3.25,3.4,1.85
+Germany Bundesliga 3,,FC Schweinfurt 05,VfB Stuttgart II,3.45,3.6,1.75
 Germany Bundesliga 3,,Verl,Saarbrucken,2.75,3.55,2.0
+Germany Bundesliga 3,,TSG Hoffenheim II,Osnabruck,3.3,3.5,1.8
+Germany Bundesliga 3,,Ingolstadt 04,Alemannia Aachen,2.7,3.4,2.1
 Germany Bundesliga 3,,Wehen Wiesbaden,Hansa Rostock,3.0,3.4,1.95
 Germany Bundesliga 3,,FC Viktoria Koln,Rot-Weiss Essen,3.35,3.4,1.8
-England Premier League,,Chelsea,Nottingham Forest,1.85,3.4,3.3
-England Premier League,,AFC Bournemouth,Crystal Palace,3.0,3.1,2.05
-England Premier League,,Everton,Manchester City,6.3,4.15,1.35
-England Premier League,,Leeds United,Burnley,2.1,3.0,3.05
-England Premier League,,Newcastle United,Brighton & Hove Albion,2.5,3.2,2.3
-England Premier League,,Wolverhampton Wanderers,Sunderland,2.85,2.85,2.25
+Germany Bundesliga 3,,Energie Cottbus,Ulm 1846,2.4,3.4,2.35
+Germany Bundesliga 3,,Jahn Regensburg,Havelse,2.05,3.4,2.75
+Germany Bundesliga 3,,Waldhof Mannheim,Erzgebirge Aue,2.55,3.25,2.25
+Germany Bundesliga 3,,Duisburg,Munich 1860,3.0,3.2,2.0
+England Premier League,,Everton,Manchester City,6.35,4.2,1.35
+England Premier League,,Manchester United,Liverpool,4.35,3.95,1.5
 England Premier League,,Arsenal,Fulham,1.5,3.75,5.0
+England Premier League,,Chelsea,Nottingham Forest,1.8,3.4,3.35
 England Premier League,,Aston Villa,Tottenham Hotspur,3.0,3.3,2.0
-England Premier League,,Manchester United,Liverpool,4.4,3.95,1.5
-England Premier League,,Brentford,West Ham United,2.6,3.15,2.25
+England Premier League,,Newcastle United,Brighton & Hove Albion,2.45,3.2,2.35
+England Premier League,,Brentford,West Ham United,2.6,3.15,2.3
+England Premier League,,AFC Bournemouth,Crystal Palace,3.0,3.1,2.05
+England Premier League,,Leeds United,Burnley,2.15,3.0,2.95
+England Premier League,,Wolverhampton Wanderers,Sunderland,2.9,2.85,2.25
+England Championship,,Blackburn Rovers,Coventry City,5.05,3.85,1.45
+England Championship,,Sheffield Wednesday,Charlton Athletic,4.9,3.45,1.55
+England Championship,,Portsmouth,Leicester City,4.65,3.45,1.6
+England Championship,,Hull City,Birmingham City,4.1,3.35,1.65
+England Championship,,Swansea City,Southampton,3.7,3.2,1.8
+England Championship,,Wrexham,Stoke City,3.55,3.2,1.85
+England Championship,,Bristol City,Norwich City,2.55,3.15,2.35
+England Championship,,Preston North End,West Bromwich Albion,4.1,3.15,1.75
+England Championship,,Watford,Sheffield United,3.5,3.1,1.9
 England Championship,,Ipswich Town,Middlesbrough,2.35,3.05,2.6
 England Championship,,Derby County,Oxford United,2.8,2.85,2.3
 England Championship,,Millwall,Queens Park Rangers,2.55,2.85,2.5
-England Championship,,Swansea City,Southampton,3.7,3.2,1.8
-England Championship,,Blackburn Rovers,Coventry City,5.05,3.85,1.45
-England Championship,,Bristol City,Norwich City,2.55,3.15,2.35
-England Championship,,Hull City,Birmingham City,4.0,3.3,1.7
-England Championship,,Preston North End,West Bromwich Albion,4.1,3.15,1.75
-England Championship,,Sheffield Wednesday,Charlton Athletic,4.95,3.35,1.55
-England Championship,,Watford,Sheffield United,3.5,3.1,1.9
-England Championship,,Wrexham,Stoke City,3.55,3.2,1.85
-England Championship,,Portsmouth,Leicester City,4.65,3.45,1.6
-England League One,,Bolton Wanderers,Huddersfield Town,2.4,3.2,2.45
-Saudi Arabia Pro League,,Al-Ittihad Club,Al-Fayha FC,1.6,3.85,3.9
-Saudi Arabia Pro League,,Al-Najma SC,Al-Kholood,3.1,3.25,1.95
-Saudi Arabia Pro League,,Al-Shabab FC,Al-Ahli FC,5.1,4.1,1.45
-England League Trophy,,Newcastle United Academy,Mansfield Town,7.8,5.05,1.23
-Australia A-League,,Sydney FC,Adelaide United,2.45,3.4,2.3
+England League One,,Exeter City,Stockport County,5.45,3.9,1.45
+England League One,,Reading,Cardiff City,4.65,3.9,1.5
+England League One,,Mansfield Town,Luton Town,4.5,3.65,1.55
+England League One,,Barnsley,Bradford City,3.0,3.35,2.0
+England League One,,Peterborough United,Burton Albion,2.65,3.3,2.15
+England League One,,Northampton Town,Doncaster Rovers,3.85,3.3,1.75
+England League One,,Leyton Orient,Rotherham United,2.25,3.25,2.6
+England League One,,AFC Wimbledon,Plymouth Argyle,3.3,3.2,1.9
+England League One,,Bolton Wanderers,Huddersfield Town,2.35,3.15,2.55
+England League One,,Wycombe Wanderers,Blackpool,2.35,3.1,2.55
+England League One,,Stevenage FC,Lincoln City,2.8,3.0,2.25
+England League One,,Port Vale,Wigan Athletic,2.6,2.95,2.4
+England League Two,,Harrogate Town,Colchester United,4.15,3.45,1.65
+England League Two,,Fleetwood Town,Chesterfield,3.95,3.4,1.7
+England League Two,,Crewe Alexandra,Milton Keynes Dons,3.65,3.3,1.75
+England League Two,,Oldham Athletic,Salford City,3.35,3.25,1.85
+England League Two,,Gillingham,Grimsby Town,3.2,3.25,1.9
+England League Two,,Notts County,Barnet,3.1,3.25,1.95
+England League Two,,Tranmere Rovers,Bristol Rovers,3.6,3.25,1.8
+England League Two,,Barrow,Walsall,3.95,3.2,1.75
+England League Two,,Swindon Town,Accrington Stanley,1.95,3.2,3.15
+England League Two,,Crawley Town,Shrewsbury Town,2.8,3.15,2.15
+England League Two,,Bromley,Cambridge United,3.2,3.05,2.0
+England League Two,,Cheltenham Town,Newport County,2.85,3.05,2.2
+Saudi Arabia Pro League,,Al-Fateh SC,Al-Nassr FC,9.05,5.7,1.17
+Saudi Arabia Pro League,,Al-Hilal FC,Al-Ettifaq FC,1.35,4.45,5.8
+Saudi Arabia Pro League,,Al-Shabab FC,Al-Ahli FC,5.0,4.05,1.45
+Saudi Arabia Pro League,,Al-Ittihad Club,Al-Fayha FC,1.65,3.8,3.7
+Saudi Arabia Pro League,,Al-Najma SC,Al-Kholood,3.25,3.3,1.9
+Saudi Arabia Pro League,,Al-Hazem SC,Al-Okhdoud Club,2.9,3.3,2.05
+Australia A-League,,Wellington Phoenix,Perth Glory,3.4,3.65,1.75
+Australia A-League,,Melbourne City,West Sydney,2.4,3.45,2.3
+Australia A-League,,Newcastle Jets,Central Coast Mariners,2.0,3.45,2.9
+Australia A-League,,Sydney FC,Adelaide United,2.4,3.35,2.35
 Australia A-League,,Macarthur FC,Brisbane Roar,2.5,3.35,2.3
 Australia A-League,,Auckland FC,Melbourne Victory,2.7,3.2,2.2
-Australia A-League,,Melbourne City,West Sydney,2.4,3.45,2.3
-Australia A-League,,Wellington Phoenix,Perth Glory,3.4,3.65,1.75
-Belarus Premier League,,Neman Grodno,Slutsk,1.5,3.4,5.05
-Belarus Premier League,,Isloch,FK Arsenal Dzerzhinsk,1.95,3.1,3.35
+Austria Bundesliga,,Cashpoint SCR Altach,Red Bull Salzburg,4.7,3.7,1.5
+Austria Bundesliga,,LASK Linz,Rapid Wien,3.85,3.5,1.7
+Austria Bundesliga,,Ried,Wolfsberger AC,3.85,3.35,1.7
+Austria Bundesliga,,Austria Wien,WSG Tirol,1.8,3.25,3.5
+Austria Bundesliga,,Sturm Graz,Blau Weiss Linz,1.75,3.25,3.9
+Austria Bundesliga,,Hartberg,Grazer AK,2.6,2.95,2.35
+Belarus Premier League,,Naftan Novopolotsk,Neman Grodno,5.35,3.95,1.45
+Belarus Premier League,,Gomel,Dinamo Minsk,6.1,3.65,1.45
+Belarus Premier League,,FC Minsk,Maxline Vitebsk,6.65,3.65,1.4
 Belarus Premier League,,Vitebsk,Dinamo Brest,5.25,3.45,1.5
-Belarus Premier League,,BATE,FC Smorgon,2.05,3.15,3.0
-Belarus Premier League,,Slavia-Mozyr,Torpedo-BelAZ Zhodino,3.3,3.0,2.0
-Belarus Premier League,,Gomel,Dinamo Minsk,6.65,3.95,1.35
-Belgium Pro League,,Antwerp,Standard Liège,2.95,3.05,2.1
-Belgium Pro League,,Westerlo,RAAL La Louvière,2.35,3.2,2.5
-Belgium Pro League,,Club Brugge,Oud Heverlee Leuven,1.45,3.9,5.05
+Belarus Premier League,,FC Molodechno,Slutsk,3.3,3.25,1.9
+Belarus Premier League,,BATE,FC Smorgon,2.1,3.2,2.8
+Belarus Premier League,,Slavia-Mozyr,Torpedo-BelAZ Zhodino,3.2,3.05,2.0
+Belarus Premier League,,Isloch,FK Arsenal Dzerzhinsk,2.1,3.0,3.0
 Belgium Pro League,,Royal Charleroi,Union Saint-Gilloise,6.45,4.15,1.35
-Brazil Serie A,,Bragantino,Palmeiras,7.1,4.2,1.3
-Brazil Serie A,,Flamengo,Botafogo RJ,1.95,2.95,3.45
-Brazil Serie A,,Ceara,Sport Recife,2.95,2.85,2.25
-Brazil Serie A,,Internacional RS,Mirassol,3.25,3.0,2.0
-Brazil Serie A,,Corinthians,Santos SP,3.3,2.85,2.05
-Brazil Serie A,,Cruzeiro MG,Atlético Mineiro Belo H.,2.45,2.8,2.7
-Brazil Serie A,,Vasco Gama,Fortaleza,2.95,3.05,2.1
-Brazil Serie B,,Botafogo SP,Chapecoense,5.2,3.45,1.5
-Brazil Serie B,,Remo,Paysandu,2.5,2.9,2.55
-Brazil Serie B,,Avai,Atlético Paranaense,5.05,3.3,1.55
-Bulgaria Division A,,POFC Botev Vratsa,Lokomotiv Plovdiv,3.8,3.05,1.8
+Belgium Pro League,,Club Brugge,Oud Heverlee Leuven,1.45,3.9,5.05
+Belgium Pro League,,Genk,Cercle Brugge,2.05,3.4,2.85
+Belgium Pro League,,Anderlecht,St. Truidense,2.1,3.25,2.75
+Belgium Pro League,,Gent,Zulte Waregem,2.35,3.25,2.45
+Belgium Pro League,,Westerlo,RAAL La Louvière,2.35,3.2,2.5
+Belgium Pro League,,Yellow-Red KV Mechelen,FCV Dender EH,2.3,3.1,2.6
+Belgium Pro League,,Antwerp,Standard Liège,2.95,3.05,2.1
+Bosnia-H. Premijer liga,,Velez Mostar,Borac Banja Luka,9.25,4.55,1.23
+Bosnia-H. Premijer liga,,Rudar Prijedor,NK Siroki Brijeg,6.7,4.0,1.35
+Bosnia-H. Premijer liga,,Zrinjski Mostar,FK Sloga Doboj,1.4,3.7,6.0
+Bosnia-H. Premijer liga,,NK Posusje,Zeljeznicar,4.8,3.5,1.55
+Bosnia-H. Premijer liga,,FK Sarajevo,Radnik Bijeljina,2.1,3.35,2.75
+Brazil Serie A,,Juventude,Fluminense,7.95,4.1,1.3
+Brazil Serie A,,Vasco Gama,Fortaleza,2.9,3.0,2.15
+Brazil Serie A,,Ceara,Sport Recife,2.75,2.95,2.3
+Brazil Serie A,,Internacional RS,Mirassol,3.2,2.95,2.05
+Brazil Serie A,,Flamengo,Botafogo RJ,1.85,2.9,3.85
+Brazil Serie A,,Corinthians,Santos SP,3.45,2.85,2.0
+Brazil Serie A,,Sao Paulo,Grêmio FBPA,2.4,2.85,2.7
+Brazil Serie A,,Bahia,Vitoria BA,2.45,2.85,2.65
+Brazil Serie A,,Cruzeiro MG,Atlético Mineiro Belo H.,2.2,2.8,3.05
+Bulgaria Division A,,Spartak Varna,Ludogorets,15.0,6.55,1.09
+Bulgaria Division A,,CSKA Sofia,Dobrudzha,1.29,4.2,7.95
 Bulgaria Division A,,Slavia Sofia,Botev Plovdiv,3.9,3.25,1.75
-Bulgaria Division A,,Spartak Varna,Ludogorets,15.5,6.6,1.08
-Cyprus First Division,,Ethnikos Achna FC,Pafos FC,8.9,5.25,1.19
-Colombia Primera A,,Deportivo Cali,Atlético Nacional Med.,6.05,3.8,1.4
-Colombia Primera A,,Millonarios,Deportivo Pereira,2.8,2.95,2.25
-Costa Rica Primera Div.,,Puntarenas,Municipal Liberia,4.0,3.25,1.7
-Costa Rica Primera Div.,,Perez Zeledon,Sporting San Jose FC,3.6,3.2,1.8
-Costa Rica Primera Div.,,Deportivo Saprissa,San Carlos,1.75,3.3,3.65
-Costa Rica Primera Div.,,Guadelupe FC,Cartagines,4.7,3.75,1.5
+Bulgaria Division A,,POFC Botev Vratsa,Lokomotiv Plovdiv,3.75,3.0,1.85
+Bulgaria Division A,,FC CSKA 1948,Lokomotiv Sofia,1.95,3.0,3.5
+Bulgaria Division A,,Levski Sofia,Cherno More,2.05,2.75,3.4
+Canada Premier League,,Cavalry FC,Vancouver FC,1.5,3.9,4.7
+Canada Premier League,,Valour FC,Pacific FC,2.65,3.5,2.1
+Canada Premier League,,Atlético Ottawa,HFX Wanderers FC,2.45,3.25,2.4
+Canada Premier League,,York 9 FC,Forge FC,3.45,3.2,1.85
+Cyprus First Division,,Ethnikos Achna FC,Pafos FC,9.45,5.25,1.19
+Cyprus First Division,,AEL Limassol,Aris Limassol,8.0,4.8,1.24
+Cyprus First Division,,Olympiakos Nicosia,APOEL,9.5,4.65,1.22
+Cyprus First Division,,AC Omonia Nicosia,Krasava Ypsonas,1.35,4.05,6.1
+Colombia Primera A,,Millonarios,Deportivo Pereira,2.4,2.85,2.65
+Costa Rica Primera Div.,,Guadelupe FC,Cartagines,4.55,3.75,1.5
+Costa Rica Primera Div.,,Deportivo Saprissa,San Carlos,1.7,3.4,3.95
+Costa Rica Primera Div.,,Perez Zeledon,Sporting San Jose FC,3.8,3.25,1.75
+Costa Rica Primera Div.,,Alajuelense,Herediano,2.65,3.05,2.3
+Croatia 1. HNL,,NK Osijek,GNK Dinamo Zagreb,7.2,4.4,1.29
 Croatia 1. HNL,,NK Lokomotiva,Vukovar 1991,2.0,3.15,3.1
 Croatia 1. HNL,,HNK Rijeka,Slaven Belupo,2.05,3.1,3.05
-Croatia 1. HNL,,NK Osijek,GNK Dinamo Zagreb,7.2,4.4,1.29
-Denmark Superligaen,,FC Copenhague,Silkeborg IF,1.5,3.9,4.7
-Denmark 1. division,,Hobro,Esbjerg fB,3.2,3.45,1.85
-Denmark 1. division,,Kolding IF,HB Koge,1.55,3.7,4.4
+Croatia 1. HNL,,Hajduk Split,Istra 1961,1.95,3.0,3.4
+Croatia 1. HNL,,NK Varazdin,HNK Gorica,2.55,2.85,2.5
+Denmark Superligaen,,Vejle Boldklub Kolding,FC Midtjylland,5.8,4.45,1.35
+Denmark Superligaen,,FC Copenhague,Silkeborg IF,1.5,3.85,4.55
+Denmark Superligaen,,Randers FC,FC Nordsjaelland,3.15,3.4,1.9
+Denmark Superligaen,,Odense BK,Viborg FF,3.1,3.35,1.95
+Denmark Superligaen,,Aarhus,Brondby IF,2.7,3.25,2.2
+Denmark 1. division,,Kolding IF,HB Koge,1.55,3.7,4.3
 Denmark 1. division,,Aalborg BK,B 93 Kopenhagen,1.85,3.55,3.2
+Denmark 1. division,,Hobro,Esbjerg fB,3.2,3.45,1.85
+Denmark 1. division,,Aarhus Fremad,Lyngby,3.25,3.4,1.85
 Denmark 1. division,,AC Horsens,Middelfart,1.75,3.3,3.85
 Denmark 1. division,,Hvidovre IF,Hillerod,3.25,3.15,1.95
-Scotland Championship,,Raith Rovers,Dunfermline Athletic,2.35,2.85,2.75
-Scotland Championship,,Airdrieonians,Queens Park FC,2.85,3.2,2.1
-Scotland Championship,,Greenock Morton,Ayr United,3.85,3.25,1.75
-Scotland Championship,,Ross County,Partick,3.35,3.25,1.85
+Scotland Premiership,,Celtic FC,Dundee FC,1.19,5.35,8.85
+Scotland Premiership,,Dundee United,Rangers FC,6.0,4.55,1.3
+Scotland Premiership,,Livingston FC,Hibernian,5.0,3.9,1.45
+Scotland Premiership,,Falkirk,Motherwell,3.3,3.3,1.85
+Scotland Premiership,,Heart of Midlothian,Kilmarnock FC,1.75,3.3,3.8
+Scotland Premiership,,Aberdeen,St. Mirren,2.65,3.15,2.25
 Scotland Championship,,St. Johnstone,Arbroath,1.5,3.75,4.7
-Egypt Premier League,,Modern Sport FC,Wadi Degla,3.0,2.6,2.4
-Egypt Premier League,,ENPPI,Al Mokawloon,3.05,2.6,2.3
-Egypt Premier League,,Kahraba Ismailia,Ghazl El Mahalla,3.45,2.9,2.0
+Scotland Championship,,Ross County,Partick,3.6,3.35,1.8
+Scotland Championship,,Greenock Morton,Ayr United,3.85,3.25,1.75
+Scotland Championship,,Airdrieonians,Queens Park FC,2.85,3.2,2.1
+Scotland Championship,,Raith Rovers,Dunfermline Athletic,2.3,2.85,2.8
+Scotland League One,,Kelty Hearts F.C.,Inverness CT,9.7,5.1,1.19
+Scotland League One,,East Fife,Alloa Athletic,3.0,3.25,2.0
+Scotland League One,,Stenhousemuir,Cove Rangers,1.8,3.25,3.55
+Scotland League One,,Queen of the South,Peterhead,2.4,3.25,2.4
+Scotland League One,,Hamilton Academical,Montrose FC,2.2,3.15,2.65
+Scotland League Two,,Elgin City,East Kilbride,4.3,4.0,1.5
+Scotland League Two,,Stranraer,Edinburgh City,4.1,3.65,1.6
+Scotland League Two,,Stirling Albion,Annan Athletic,2.65,3.4,2.15
+Scotland League Two,,Clyde,Forfar Athletic,2.35,3.35,2.4
+Scotland League Two,,Spartans,Dumbarton,2.45,3.35,2.3
+Egypt Premier League,,Talaea El-Gaish,Ceramica Cleopatra,4.7,3.05,1.65
 Egypt Premier League,,National Bank of Egypt SC,El Gouna,1.95,2.85,3.7
+Egypt Premier League,,Kahraba Ismailia,Ghazl El Mahalla,3.5,2.8,2.0
+Egypt Premier League,,Petrojet,ZED FC,3.0,2.75,2.25
+Egypt Premier League,,Modern Sport FC,Wadi Degla,2.95,2.65,2.35
+Egypt Premier League,,ENPPI,Al Mokawloon,3.05,2.6,2.3
 Egypt Premier League,,Haras El Hodoud,Ismaily,2.65,2.6,2.65
 UAE Arabian Gulf League,,Al Dhafra SSC,Al Sharjah SCC,6.8,4.7,1.28
 UAE Arabian Gulf League,,Al Wahda FC,Al Bataeh Club,1.6,3.75,4.1
 UAE Arabian Gulf League,,Shabab Al-Ahli Dubai FC,Al Ittihad Kalba,1.8,3.5,3.45
-Spain La Liga,,Espanyol,Real Oviedo,2.3,2.95,2.75
-Spain La Liga,,Mallorca,Sevilla FC,4.0,3.1,1.75
+Spain La Liga,,Girona FC,Barcelona,9.35,6.2,1.15
+Spain La Liga,,Osasuna,Atlético Madrid,7.1,4.15,1.3
+Spain La Liga,,Real Madrid,Getafe,1.35,3.95,6.85
 Spain La Liga,,Real Betis,Villarreal,3.5,3.35,1.8
-Spain La Liga,,Osasuna,Atlético Madrid,6.8,4.05,1.35
-Spain La Liga,,Real Madrid,Getafe,1.35,3.9,6.8
-Spain La Liga,,Athletic Bilbao,Elche,2.05,2.95,3.2
+Spain La Liga,,Mallorca,Sevilla FC,3.95,3.1,1.8
 Spain La Liga,,Real Sociedad,Celta Vigo,3.15,3.1,2.0
-Spain La Liga,,Rayo Vallecano,Levante,2.3,3.15,2.55
-Spain La Liga,,Girona FC,Barcelona,8.15,3.2,1.4
-Spain La Liga,,Valencia,Deportivo Alaves,3.0,2.8,2.25
-Spain Segunda Division,,Granada CF,Andorre CF,2.95,3.15,2.05
-Spain Segunda Division,,Mirandés,Ceuta,3.75,3.05,1.85
+Spain La Liga,,Rayo Vallecano,Levante,2.3,3.1,2.6
+Spain La Liga,,Athletic Bilbao,Elche,2.05,2.95,3.25
+Spain La Liga,,Espanyol,Real Oviedo,2.35,2.9,2.7
+Spain La Liga,,Valencia,Deportivo Alaves,3.05,2.8,2.2
+Spain Segunda Division,,Albacete,Castellon,3.8,3.6,1.65
 Spain Segunda Division,,Cultural Leonesa,Real Zaragoza,4.2,3.4,1.65
-Spain Segunda Division,,Huesca,Real Sociedad B,2.45,2.8,2.65
-France Ligue 1,,Strasbourg,Paris Saint-Germain,7.35,5.0,1.25
-France Ligue 1,,Lyon,Nice,2.6,3.2,2.25
-France Ligue 1,,Monaco,Angers,1.55,3.7,4.6
-France Ligue 1,,Le Havre,Marseille,7.3,4.6,1.27
+Spain Segunda Division,,Almeria,Cordoba,2.35,3.2,2.5
+Spain Segunda Division,,Granada CF,Andorre CF,2.95,3.15,2.05
+Spain Segunda Division,,Sporting Gijon,Real Valladolid,3.75,3.15,1.8
+Spain Segunda Division,,Deportivo de La Coruna,Racing Santander,2.65,3.1,2.25
+Spain Segunda Division,,Mirandés,Ceuta,3.75,3.05,1.85
+Spain Segunda Division,,Malaga,Leganés,3.8,3.05,1.8
+Spain Segunda Division,,Eibar,Union Deport. Las Palmas,4.0,2.8,1.85
+Spain Segunda Division,,Huesca,Real Sociedad B,2.5,2.75,2.65
+Estonia Premium Liiga,,JK Tallinna Kalev,Flora Tallinn,19.0,7.55,1.05
+Estonia Premium Liiga,,Levadia Tallinn,FC Kuressaare,1.1,6.4,14.0
+Estonia Premium Liiga,,Tartu Tammeka,Paide Linnameeskond,9.15,5.3,1.19
+Estonia Premium Liiga,,Nõmme Kalju,Harju JK Laagri,1.35,4.4,5.7
+Estonia Premium Liiga,,Pärnu JK Vaprus,Narva Trans,2.95,3.4,2.0
+Finland Ykkösliiga,,Klubi 04,Ekenas IF,4.0,4.15,1.55
+Finland Ykkösliiga,,SalPa,Käpylän Pallo,3.55,3.95,1.65
+Finland Ykkösliiga,,Jippo,Järvenpään Palloseura,1.65,3.75,3.7
+Finland Ykkösliiga,,PK-35,SJK Akatemia,1.95,3.7,2.75
+Finland Ykkösliiga,,Lahti,Turku PS,2.0,3.5,2.8
+France Ligue 1,,Strasbourg,Paris Saint-Germain,7.45,5.0,1.24
+France Ligue 1,,Le Havre,Marseille,7.35,4.6,1.27
+France Ligue 1,,Monaco,Angers,1.55,3.65,4.5
+France Ligue 1,,Metz,Toulouse,4.95,3.6,1.5
 France Ligue 1,,Paris FC,Lens,3.5,3.45,1.75
-France Ligue 1,,Auxerre,Stade Rennais,4.1,3.5,1.65
-France Ligue 1,,Metz,Toulouse,5.0,3.65,1.5
-France Ligue 1,,Stade Brestois,Lorient,2.6,3.1,2.3
+France Ligue 1,,Auxerre,Stade Rennais,4.0,3.45,1.65
 France Ligue 1,,Lille,Nantes,1.75,3.35,3.8
-France Ligue 2,,FC Annecy,Clermont,2.65,3.0,2.35
-France Ligue 2,,Guingamp,Boulogne US,2.5,3.15,2.35
-France Ligue 2,,Pau FC,Grenoble,2.3,3.0,2.7
-France Ligue 2,,SC Bastia,Troyes,3.55,3.1,1.85
-France Ligue 2,,Stade Reims,Rodez,2.05,3.25,2.9
-France Ligue 2,,Montpellier,Dunkerque,3.05,3.15,2.05
-France Ligue 2,,Red Star,Stade Lavallois,2.5,2.95,2.5
+France Ligue 1,,Lyon,Nice,2.55,3.2,2.3
+France Ligue 1,,Stade Brestois,Lorient,2.5,3.1,2.4
 France Ligue 2,,Le Mans,Saint Étienne,4.7,3.7,1.5
+France Ligue 2,,Stade Reims,Rodez,2.05,3.25,2.9
+France Ligue 2,,SC Bastia,Troyes,3.75,3.15,1.8
+France Ligue 2,,Montpellier,Dunkerque,3.05,3.15,2.05
+France Ligue 2,,Guingamp,Boulogne US,2.6,3.0,2.4
+France Ligue 2,,Red Star,Stade Lavallois,2.5,2.95,2.5
+France Ligue 2,,FC Annecy,Clermont,2.55,2.8,2.55
+France Ligue 2,,Pau FC,Grenoble,2.35,2.8,2.8
+France National,,US Quevilly Rouen,Dijon,4.65,3.35,1.55
 France National,,Aubagne,Sochaux,4.2,3.3,1.65
-France National,,Bourg-Péronnas,Stade Briochin,3.3,3.0,1.95
-France National,,Caen,Orléans,2.7,3.1,2.25
-France National,,FC Versailles,Fleury,2.8,2.85,2.3
-France National,,FC Villefranche-Beauj.,Le Puy Foot 43 Auvergne,3.4,3.1,1.9
-France National,,Paris 13 Atletico,Rouen,4.15,3.25,1.65
+France National,,Paris 13 Atletico,Rouen,4.3,3.2,1.65
 France National,,US Concarneau,Valenciennes,3.4,3.15,1.9
-France National,,US Quevilly Rouen,Dijon,4.8,3.4,1.55
-Georgia Erovnuli Liga,,FC Dila Gori,FC Gareji,1.75,3.25,3.9
+France National,,FC Villefranche-Beauj.,Le Puy Foot 43 Auvergne,3.65,3.05,1.85
+France National,,Caen,Orléans,2.65,3.0,2.3
+France National,,Bourg-Péronnas,Stade Briochin,3.3,2.9,2.05
+France National,,FC Versailles,Fleury,2.8,2.9,2.3
 Georgia Erovnuli Liga,,FC Dinamo Batumi,Dinamo Tbilisi,4.1,3.45,1.65
-Guatemala Liga Nacional,,Antigua GFC,Marquense,2.45,3.05,2.5
-Honduras Liga National,,Lobos UPNFM,CD Choloma,1.65,3.5,3.9
-Honduras Liga National,,Real Espana,Marathon,3.1,3.3,1.95
-Noth. Ireland Premiership,,Linfield,Portadown,1.4,3.9,5.65
-Noth. Ireland Premiership,,Ballymena United,Glentoran,4.75,3.65,1.5
-Noth. Ireland Premiership,,Carrick Rangers,Glenavon,2.1,3.2,2.8
-Noth. Ireland Premiership,,Crusaders FC,Bangor FC,2.1,3.3,2.75
+Georgia Erovnuli Liga,,FC Dila Gori,FC Gareji,1.75,3.25,3.9
+Greece Superleague,,Olympiakos Piraeus,Larissa FC,1.25,4.55,8.45
+Greece Superleague,,Panserraikos,Volos,4.2,3.4,1.65
+Greece Superleague,,APO Levadiakos,Atromitos,2.6,3.1,2.3
+Greece Superleague,,Panathinaikos,Aris Thessalonique,2.15,3.0,2.95
+Greece Superleague,,OFI Crète,Panetolikos,2.3,2.95,2.75
+Greece Superleague,,AE Kifisia,Asteras Tripolis,3.45,2.95,1.95
+Greece Superleague,,PAOK Thessalonique,AEK Athènes,2.9,2.95,2.2
+Guatemala Liga Nacional,,Antigua GFC,Marquense,2.3,3.1,2.6
+Honduras Liga National,,Juticalpa,Olancho FC,6.1,4.1,1.35
+Honduras Liga National,,Motagua,CD Olimpia,3.3,3.4,1.85
+Honduras Liga National,,Real Espana,Marathon,2.95,3.1,2.1
+Hungary NB1,,Diosgyori VTK,Gyori ETO FC,4.6,4.15,1.45
+Hungary NB1,,Debreceni VSC,Paksi FC,3.75,3.85,1.65
+Hungary NB1,,Ferencvaros,Ujpest FC,1.7,3.55,3.65
+Hungary NB1,,Nyiregyhaza Spartacus FC,MTK Budapest,3.45,3.5,1.8
+Hungary NB1,,Puskas Academy,Zalaegerszeg,2.05,3.35,2.85
+Hungary NB1,,Kisvarda FC,Kazincbarcikai SC,2.1,3.25,2.8
 Noth. Ireland Premiership,,Dungannon Swifts,Coleraine FC,6.5,4.4,1.3
+Noth. Ireland Premiership,,Linfield,Portadown,1.45,3.85,5.4
+Noth. Ireland Premiership,,Ballymena United,Glentoran,4.75,3.65,1.5
+Noth. Ireland Premiership,,Crusaders FC,Bangor FC,2.1,3.3,2.75
+Noth. Ireland Premiership,,Carrick Rangers,Glenavon,2.15,3.25,2.75
 Noth. Ireland Premiership,,Larne FC,Cliftonville,2.45,3.15,2.4
-Italy Serie A,,Hellas Verona,Pisa,2.8,2.9,2.3
-Italy Serie A,,Sassuolo,Lecce,2.45,2.9,2.55
-Italy Serie A,,Napoli,Torino,1.65,3.2,4.5
-Italy Serie A,,Inter Milan,AS Roma,2.3,2.95,2.75
-Italy Serie A,,Juventus,Como,2.25,3.05,2.7
-Italy Serie A,,Bologna,Cagliari,2.1,3.0,3.05
-Italy Serie A,,Parma,Genoa,3.45,2.95,1.95
-Italy Serie A,,Lazio,Atalanta,3.7,3.4,1.75
-Italy Serie A,,Fiorentina,AC Milan,5.3,3.8,1.45
+Israel Premier League,,Hapoel Be'er Sheva,Ironi Kiryat Shmona,1.29,4.45,7.1
+Israel Premier League,,Maccabi Netanya,Maccabi Haïfa,5.0,4.1,1.45
+Israel Premier League,,Maccabi Tel Aviv,Hapoel Tel Aviv,1.55,3.85,4.35
+Israel Premier League,,Hapoel Katamon Jerusalem,Hapoël Petah Tikva FC,3.25,3.35,1.85
+Israel Premier League,,Hapoel Haifa FC,Maccabi Bney Reine,2.25,3.25,2.6
+Israel Premier League,,Ironi Tiberias,Bnei Sakhnin,2.7,3.0,2.3
+Italy Serie A,,Fiorentina,AC Milan,5.4,3.85,1.45
+Italy Serie A,,Lazio,Atalanta,3.95,3.5,1.65
 Italy Serie A,,Udinese,Cremonese,2.4,3.2,2.45
-Italy Serie B,,Sampdoria,Virtus Entella,2.9,2.75,2.3
+Italy Serie A,,Napoli,Torino,1.65,3.15,4.55
+Italy Serie A,,Juventus,Como,2.3,3.05,2.65
+Italy Serie A,,Bologna,Cagliari,2.05,3.0,3.1
+Italy Serie A,,Inter Milan,AS Roma,2.2,2.95,2.9
+Italy Serie A,,Sassuolo,Lecce,2.35,2.9,2.7
+Italy Serie A,,Parma,Genoa,3.45,2.9,2.0
+Italy Serie A,,Hellas Verona,Pisa,2.75,2.85,2.35
+Italy Serie B,,Cesena,Spezia,3.3,3.05,1.95
+Italy Serie B,,FC Sudtirol,Mantova,2.3,3.0,2.65
+Italy Serie B,,Monza,Frosinone,2.55,2.95,2.45
+Italy Serie B,,Modena,Palermo,3.2,2.95,2.05
+Italy Serie B,,Avellino,Juve Stabia,3.55,2.9,1.95
 Italy Serie B,,Bari,Reggiana,2.5,2.85,2.55
 Italy Serie B,,Carrarese,Delfino Pescara 1936,2.3,2.85,2.8
-Italy Serie B,,FC Sudtirol,Mantova,2.3,3.0,2.7
-Italy Serie B,,Monza,Frosinone,2.55,2.95,2.45
-Italy Serie B,,Avellino,Juve Stabia,3.55,2.9,1.95
-Italy Serie B,,Cesena,Spezia,3.15,3.05,2.05
-Japan J. League 1,,FC Tokyo,Sanfrecce Hiroshima,4.9,3.65,1.5
+Italy Serie B,,Venezia,Empoli,2.4,2.85,2.7
+Italy Serie B,,Padova,Catanzaro,3.2,2.85,2.1
+Italy Serie B,,Sampdoria,Virtus Entella,2.9,2.75,2.3
+Japan J. League 1,,FC Tokyo,Sanfrecce Hiroshima,5.0,3.75,1.5
+Japan J. League 1,,Shimizu S-Pulse,Kawasaki Frontale,4.05,3.75,1.6
+Japan J. League 1,,Kyoto Sanga FC,Shonan Bellmare,1.8,3.45,3.5
+Japan J. League 1,,Avispa Fukuoka,FC Machida Zelvia,4.7,3.3,1.6
+Japan J. League 1,,Kashiwa Reysol,Gamba Osaka,2.5,3.25,2.3
+Japan J. League 1,,Urawa Red Diamonds,Yokohama F. Marinos,2.1,3.25,2.8
+Japan J. League 1,,Cerezo Osaka,Fagiano Okayama,2.1,3.2,2.85
 Japan J. League 1,,Kashima Antlers,Vissel Kobe,3.45,3.1,1.9
 Japan J. League 1,,Albirex Niigata,Tokyo Verdy,3.3,2.85,2.05
-Japan J. League 1,,Avispa Fukuoka,FC Machida Zelvia,4.55,3.25,1.65
-Japan J. League 1,,Cerezo Osaka,Fagiano Okayama,2.1,3.2,2.85
-Japan J. League 1,,Kashiwa Reysol,Gamba Osaka,2.5,3.25,2.3
 Japan J. League 1,,Nagoya Grampus,Yokohama FC,2.5,2.8,2.6
-Japan J. League 1,,Shimizu S-Pulse,Kawasaki Frontale,4.05,3.75,1.6
-Japan J. League 1,,Urawa Red Diamonds,Yokohama F. Marinos,2.1,3.25,2.8
-Lithaunia A Lyga,,FK Panevezys,Banga Gargzdai,2.25,2.85,2.9
-Lithaunia A Lyga,,FC Hegelmann,Vilniaus Riteriai,1.45,4.05,4.7
-Lithaunia A Lyga,,FK Suduva Marijampole,Dziugas,2.35,3.4,2.4
-Mexico Primera Division,,Club Tijuana,Puebla,2.3,3.35,2.45
+Japan J. League 2,,Ehime FC,Iwaki FC,4.85,3.85,1.45
+Japan J. League 2,,Ventforet Kofu,V-Varen Nagasaki,4.7,3.75,1.5
+Japan J. League 2,,Fujieda MYFC,Omiya Ardija,3.45,3.5,1.75
+Japan J. League 2,,Roasso Kumamoto,Montedio Yamagata,2.9,3.25,2.05
+Japan J. League 2,,Consadole Sapporo,Kataller Toyama,2.05,3.15,2.95
+Japan J. League 2,,Renofa Yamaguchi FC,FC Imabari,3.3,3.1,1.95
+Japan J. League 2,,Blaublitz Akita,Sagan Tosu,3.25,3.05,2.0
+Japan J. League 2,,Tokushima Vortis,Jubilo Iwata,2.75,3.05,2.25
+Japan J. League 2,,JEF United Chiba,Mito HollyHock,2.7,3.05,2.25
+Japan J. League 2,,Vegalta Sendai,Oita Trinita,2.0,2.95,3.25
+Latvia Virsliga,,Riga FC,FS METTA,1.06,7.6,15.5
+Latvia Virsliga,,Rigas Futbola Skola,FK Tukums 2000/Tss,1.3,4.85,6.05
+Latvia Virsliga,,SK Super Nova,Grobinas SC/LFS,2.75,3.7,1.95
+Latvia Virsliga,,BFC Daugavpils,FK Jelgava,2.55,3.4,2.2
+Lithaunia A Lyga,,Zalgiris Vilnius,Dfk Dainava Alytus,1.28,4.3,7.75
+Lithaunia A Lyga,,FC Hegelmann,Vilniaus Riteriai,1.4,4.1,5.35
+Lithaunia A Lyga,,FA Siauliai,FK Kauno Zalgiris,5.85,3.95,1.4
+Lithaunia A Lyga,,FK Suduva Marijampole,Dziugas,2.35,3.3,2.4
+Lithaunia A Lyga,,FK Panevezys,Banga Gargzdai,2.25,2.9,2.85
+Mexico Primera Division,,Necaxa,Tigres UANL,4.75,3.95,1.5
 Mexico Primera Division,,Atlas,Atlético San Luis,3.5,3.5,1.75
-Mexico Primera Division,,Necaxa,Tigres UANL,4.9,4.0,1.45
-Norway 1. Divisjon,,Lyn,Lillestrom,5.7,4.3,1.35
-Norway 1. Divisjon,,Stabaek,Skeid,1.8,3.55,3.3
+Mexico Primera Division,,Club Tijuana,Puebla,2.2,3.4,2.6
+Norway Eliteserien,,Haugesund,Brann,14.5,7.25,1.07
+Norway Eliteserien,,Bodo/Glimt,Sarpsborg 08,1.5,4.25,4.4
+Norway Eliteserien,,Sandefjord,Molde,3.5,3.65,1.7
+Norway Eliteserien,,Kristiansund,KFUM Oslo,4.55,3.5,1.55
+Norway Eliteserien,,Rosenborg,Bryne,2.05,3.35,2.9
+Norway Eliteserien,,Viking,Tromso,2.5,3.35,2.3
+Norway Eliteserien,,Valerenga,Ham-Kam,2.4,3.35,2.35
+Norway Eliteserien,,Fredrikstad,Stromsgodset,2.7,3.2,2.2
+Norway 1. Divisjon,,Lyn,Lillestrom,5.7,4.25,1.35
 Norway 1. Divisjon,,Aalesund,Mjondalen,1.5,4.0,4.55
-Norway 1. Divisjon,,Asane,Hodd,2.65,3.25,2.2
-Norway 1. Divisjon,,Kongsvinger,Moss,1.95,3.5,2.95
-Norway 1. Divisjon,,Ranheim,Odds Ballklubb,2.75,3.4,2.05
+Norway 1. Divisjon,,Stabaek,Skeid,1.7,3.65,3.55
+Norway 1. Divisjon,,Kongsvinger,Moss,1.85,3.65,3.1
 Norway 1. Divisjon,,Raufoss,Egersund,3.8,3.6,1.65
 Norway 1. Divisjon,,Start,Sogndal,2.05,3.45,2.75
-Netherlands Eerste Div.,,Willem II,RKC Waalwijk,2.9,3.4,2.0
-Netherlands Eerste Div.,,Cambuur,Almere City,2.3,3.3,2.45
-Netherlands Eerste Div.,,Den Bosch,Roda JC,3.2,3.65,1.8
-Netherlands Eerste Div.,,FC Dordrecht,ADO Den Haag,6.2,4.75,1.3
-Netherlands Eerste Div.,,FC Emmen,VVV-Venlo,2.7,3.5,2.1
-Netherlands Eerste Div.,,Jong AZ Alkmaar,Helmond Sport,3.1,3.4,1.9
+Norway 1. Divisjon,,Ranheim,Odds Ballklubb,2.75,3.4,2.05
+Norway 1. Divisjon,,Asane,Hodd,2.65,3.25,2.2
+Uzbekistan PFL,,Kokand 1912,Nasaf,8.8,4.6,1.24
+Paraguay Primera Division,,Club Atlético Tembetary,General Caballero JLM,3.75,3.1,1.8
+Netherlands Eredivisie,,Go Ahead Eagles,PSV Eindhoven,7.45,5.8,1.2
+Netherlands Eredivisie,,Feyenoord,Heracles Almelo,1.35,4.55,5.9
+Netherlands Eredivisie,,FC Volendam,FC Utrecht,6.1,4.4,1.35
+Netherlands Eredivisie,,AZ Alkmaar,Ajax Amsterdam,3.15,3.55,1.85
+Netherlands Eredivisie,,FC Twente,NEC Nijmegen,2.5,3.45,2.25
+Netherlands Eredivisie,,Heerenveen,Telstar,2.3,3.35,2.5
+Netherlands Eredivisie,,Sparta Rotterdam,FC Groningen,3.6,3.35,1.75
+Netherlands Eredivisie,,PEC Zwolle,NAC Breda,2.95,3.3,2.0
+Netherlands Eredivisie,,Fortuna Sittard,Excelsior,2.75,3.25,2.15
+Netherlands Eerste Div.,,FC Dordrecht,ADO Den Haag,7.9,5.2,1.22
+Netherlands Eerste Div.,,FC Oss,De Graafschap,6.0,4.75,1.3
 Netherlands Eerste Div.,,Jong PSV Eindhoven,Jong Ajax,2.45,3.7,2.2
+Netherlands Eerste Div.,,Den Bosch,Roda JC,3.2,3.65,1.8
+Netherlands Eerste Div.,,FC Emmen,VVV-Venlo,2.45,3.55,2.25
 Netherlands Eerste Div.,,MVV Maastricht,Jong FC Utrecht,2.65,3.5,2.1
-Netherlands Eerste Div.,,Vitesse Arnheim,FC Eindhoven,2.6,3.5,2.15
-Netherlands Eerste Div.,,FC Oss,De Graafschap,5.7,4.75,1.35
-Peru Primera Division,,Alianza Univ. de Huanuco,FBC Melgar,7.5,4.55,1.27
-Poland Ekstraklasa,,GKS Katowice,Motor Lublin,2.8,3.3,2.1
-Poland Ekstraklasa,,Radomiak Radom,Widzew Lodz,3.7,3.4,1.75
-Poland Ekstraklasa,,Gornik Zabrze,Korona Kielce,2.5,3.1,2.4
+Netherlands Eerste Div.,,Vitesse Arnheim,FC Eindhoven,2.5,3.5,2.2
+Netherlands Eerste Div.,,Willem II,RKC Waalwijk,2.8,3.4,2.05
+Netherlands Eerste Div.,,Cambuur,Almere City,2.3,3.4,2.45
+Netherlands Eerste Div.,,Jong AZ Alkmaar,Helmond Sport,3.1,3.4,1.9
+Peru Primera Division,,Sport Boys,Alianza Lima,6.75,4.2,1.35
 Poland Ekstraklasa,,Arka Gdynia,Jagiellonia Bialystok,5.0,3.8,1.5
+Poland Ekstraklasa,,Pogon Szczecin,Lech Poznan,3.65,3.6,1.7
+Poland Ekstraklasa,,Legia Warszawa,Zaglebie Lubin,1.8,3.45,3.45
+Poland Ekstraklasa,,GKS Katowice,Motor Lublin,2.6,3.3,2.2
+Poland Ekstraklasa,,Radomiak Radom,Widzew Lodz,3.7,3.3,1.75
+Poland Ekstraklasa,,Lechia Gdansk,Piast Gliwice,3.2,3.2,1.95
+Poland Ekstraklasa,,Gornik Zabrze,Korona Kielce,2.5,3.1,2.4
 Poland Ekstraklasa,,Rakow Czestochowa,Cracovia,2.15,3.0,2.95
-Poland I liga,,Ruch Chorzow,Pogon Grodzisk Mazowiecki,2.55,3.3,2.25
+Poland I liga,,Stal Mielec,Slask Wroclaw,4.55,3.95,1.5
 Poland I liga,,Pogon Siedlce,Miedz Legnica,3.95,3.65,1.65
+Poland I liga,,Odra Opole,Polonia Bytom,4.35,3.55,1.6
 Poland I liga,,LKS Lodz,Stal Rzeszow,2.0,3.4,2.9
-Poland I liga,,Polonia Warszawa,Chrobry Glogow,2.2,3.3,2.65
 Poland I liga,,Wieczysta Krakow,GKS Tychy,1.95,3.4,3.05
-Qatar Stars League,,Al Sadd SC,Umm Salal SC,1.35,4.85,5.1
-Qatar Stars League,,Al Wakrah SC,Al Shamal,2.5,3.45,2.2
-Qatar Stars League,,Al Ahli Doha SC,Al Arabi Doha SC,2.95,3.55,1.9
-R. Ireland Premier Div.,,Bohemians Dublin,Galway United,2.2,3.15,2.75
+Poland I liga,,Polonia Warszawa,Chrobry Glogow,2.2,3.3,2.65
+Poland I liga,,Ruch Chorzow,Pogon Grodzisk Mazowiecki,2.5,3.25,2.3
+Poland I liga,,Znicz Pruszkow,Gornik Leczna,2.6,3.25,2.25
+Portugal LigaPro,,Marítimo,FC Porto B,2.05,3.05,3.1
+Portugal LigaPro,,Feirense,Penafiel,2.6,2.85,2.45
+R. Ireland Premier Div.,,Sligo Rovers,Shelbourne,5.65,4.0,1.4
 R. Ireland Premier Div.,,Cork City,Drogheda United,4.35,3.3,1.65
-R. Ireland Premier Div.,,Derry City,Waterford United,1.8,3.3,3.65
+R. Ireland Premier Div.,,Derry City,Waterford United,1.8,3.3,3.55
+R. Ireland Premier Div.,,Bohemians Dublin,Galway United,2.25,3.15,2.65
 R. Ireland Premier Div.,,Shamrock Rovers,St. Patricks Athl.,2.8,2.85,2.3
-R. Ireland Premier Div.,,Sligo Rovers,Shelbourne,5.85,4.0,1.4
-Romania Liga I,,CFR 1907 Cluj,Csikszereda M. Ciuc,1.6,3.55,4.35
+Korea Rep. K League 1,,Suwon FC,Jeonbuk Hyundai Motors,3.8,3.65,1.65
+Korea Rep. K League 1,,Jeju United,Daejeon Citizen,3.6,3.35,1.75
+Korea Rep. K League 1,,Gimcheon Sangmu FC,FC Anyang,2.0,3.3,2.95
+Korea Rep. K League 1,,Gangwon FC,Daegu FC,2.15,3.2,2.8
+Korea Rep. K League 1,,Gwangju FC,Ulsan Hyundai,3.55,3.2,1.85
+Korea Rep. K League 1,,Pohang Steelers,FC Seoul,3.05,3.1,2.05
+Korea Rep. K League 2,,Cheonan City FC,Bucheon FC 1995,3.8,3.5,1.7
+Korea Rep. K League 2,,Incheon United,Ansan Greeners FC,1.5,3.5,5.1
+Korea Rep. K League 2,,Suwon Samsung Bluewings,Hwaseong FC,1.55,3.5,4.5
+Korea Rep. K League 2,,Jeonnam Dragons,Chungbuk Cheongju FC,1.75,3.35,3.65
+Korea Rep. K League 2,,Seongnam FC,Gyeongnam FC,1.95,3.1,3.2
+Korea Rep. K League 2,,Gimpo FC,Chungnam Asan FC,3.0,3.0,2.1
+Korea Rep. K League 2,,Busan IPark,Seoul E-Land FC,2.5,2.95,2.5
+Czech Republic 1. Liga,,FC Zlin,Slavia Prague,11.0,5.85,1.14
+Czech Republic 1. Liga,,Sparta Prague,Slovacko,1.3,4.3,6.65
+Czech Republic 1. Liga,,Dukla Prague,FK Jablonec,5.9,4.05,1.4
+Czech Republic 1. Liga,,Mlada Boleslav,Pardubice,2.5,3.25,2.3
+Czech Republic 1. Liga,,Viktoria Plzen,Bohemians 1905,1.9,3.25,3.3
+Czech Republic 1. Liga,,Hradec Kralove,Banik Ostrava,3.0,3.25,2.0
+Czech Republic 1. Liga,,Slovan Liberec,Teplice,2.15,3.1,2.85
+Czech Republic 1. Liga,,Sigma Olomouc,MFK Karvina,2.7,2.9,2.35
+Romania Liga I,,Steaua Bucarest,Metaloglobus Bucuresti,1.35,4.2,6.8
+Romania Liga I,,FC Unirea 2004 Slobozia,Universitatea Craiova,6.2,3.95,1.4
+Romania Liga I,,CFR 1907 Cluj,Csikszereda M. Ciuc,1.55,3.55,4.5
 Romania Liga I,,Champions FC Arges,Farul Constanta,3.4,3.05,1.95
 Romania Liga I,,FC Botosani,Universitatea Cluj,3.25,3.0,2.0
-Romania Liga I,,FC Unirea 2004 Slobozia,Universitatea Craiova,5.45,3.75,1.45
-Romania Liga I,,Steaua Bucarest,Metaloglobus Bucuresti,1.35,4.05,7.05
-Slovenia PrvaLiga,,NS Mura,Aluminij,2.2,3.25,2.65
+Romania Liga I,,Otelul Galati,UTA Arad,2.85,2.95,2.25
+Romania Liga I,,Rapid Bucarest,Dinamo Bucarest,2.8,2.95,2.25
+Serbia Superliga,,FK IMT,Crvena Zvezda,19.0,7.95,1.04
+Serbia Superliga,,FK Partizan,FK TSC Backa Topola,1.7,3.55,3.55
+Serbia Superliga,,FK Radnicki 1923,Vojvodina Novi Sad,3.85,3.5,1.7
+Serbia Superliga,,FK Napredak Krusevac,OFK Beograd,3.8,3.45,1.7
+Serbia Superliga,,FK Novi Pazar,FK Cukaricki,3.2,3.25,1.95
+Serbia Superliga,,FK Radnik Surdulica,Javor Matis,2.65,3.15,2.25
+Serbia Superliga,,Radnicki Nis,Spartak Subotica,2.7,3.15,2.2
+Serbia Superliga,,Zeleznicar Pancevo,Mladost Lucani,2.35,3.1,2.55
+Slovakia Superliga,,MSK Zilina,DAC Dunajska Streda,4.55,3.85,1.5
+Slovakia Superliga,,MFK Zemplin Michalovce,FK Kosice,3.0,3.5,1.95
+Slovakia Superliga,,KFC Komárno,MFK Ruzomberok,3.2,3.45,1.85
+Slovakia Superliga,,Slovan Bratislava,Spartak Trnava,2.4,3.45,2.35
+Slovakia Superliga,,Podbrezova,FC Tatran Presov,2.65,3.2,2.2
+Slovakia Superliga,,MFK Skalica,AS Trencin,3.0,3.15,2.05
+Slovenia PrvaLiga,,Primorje,NK Bravo,4.5,3.85,1.5
+Slovenia PrvaLiga,,Olimpija Ljubljana,Celje,4.05,3.6,1.6
 Slovenia PrvaLiga,,NK Radomlje,Domzale,2.25,3.4,2.45
-Slovenia PrvaLiga,,Olimpija Ljubljana,Celje,3.75,3.75,1.65
-Switzerland Challenge L.,,Stade Nyonnais,FC Rapperswil-Jona,3.95,3.55,1.65
+Slovenia PrvaLiga,,Maribor,Koper,2.45,3.25,2.35
+Slovenia PrvaLiga,,NS Mura,Aluminij,2.15,3.2,2.7
+Sweden Allsvenskan,,Sirius,BK Häcken,2.8,3.65,1.95
+Sweden Allsvenskan,,Malmö FF,IFK Norrköping,1.6,3.6,4.25
+Sweden Allsvenskan,,Östers IF,IF Elfsborg,3.5,3.6,1.75
+Sweden Allsvenskan,,AIK Stockholm,Hammarby,4.5,3.5,1.6
+Sweden Allsvenskan,,Brommapojkarna,IFK Värnamo,2.25,3.45,2.45
+Sweden Allsvenskan,,Djurgardens,GAIS,2.85,3.1,2.15
+Sweden Superettan,,GIF Sundsvall,Västeras,6.95,4.35,1.3
+Sweden Superettan,,IK Oddevold,Kalmar FF,5.3,3.85,1.45
+Sweden Superettan,,Umea FC,Landskrona BoIS,4.1,3.65,1.6
+Sweden Superettan,,Örgryte,Falkenbergs,1.9,3.55,3.0
+Sweden Superettan,,Örebro SK,Helsingborgs,2.9,3.5,1.95
+Sweden Superettan,,Sandvikens IF,Varbergs Bois FC,3.3,3.45,1.8
+Sweden Superettan,,IK Brage,Östersunds,3.15,3.4,1.9
+Sweden Superettan,,Trelleborgs,Utsiktens BK,2.65,3.15,2.25
+Switzerland Super League,,Winterthur,FC Basel,7.35,5.45,1.22
+Switzerland Super League,,St. Gallen,Young Boys,3.65,3.75,1.65
+Switzerland Super League,,FC Zürich,Lugano,3.3,3.6,1.8
+Switzerland Super League,,Servette,Thun,2.65,3.5,2.1
+Switzerland Super League,,Lausanne-Sport,Luzern,2.6,3.4,2.2
+Switzerland Super League,,Sion,Grasshopper Club Zürich,2.3,3.15,2.55
+Switzerland Challenge L.,,Bellinzona,Yverdon Sport FC,6.2,4.05,1.35
+Switzerland Challenge L.,,Stade Nyonnais,FC Rapperswil-Jona,4.05,3.6,1.6
+Switzerland Challenge L.,,Vaduz,Wil,2.2,3.35,2.6
 Switzerland Challenge L.,,Aarau,Stade-Lausanne-Ouchy,2.4,3.25,2.4
-Switzerland Challenge L.,,Neuchâtel Xamax,Etoile Carouge FC,2.1,3.2,2.9
-Ukraine Premier League,,FC Obolon Kiev,SC Poltava,2.25,2.9,2.8
+Switzerland Challenge L.,,Neuchâtel Xamax,Etoile Carouge FC,1.95,3.25,3.2
+Turkey Süper Lig,,Fatih Karagumruk,Fenerbahce,10.0,5.7,1.15
+Turkey Süper Lig,,Gençlerbirligi,Besiktas,7.45,4.8,1.25
+Turkey Süper Lig,,Galatasaray,Istanbul Basaksehir FK,1.45,4.05,4.7
+Turkey Süper Lig,,Antalyaspor,Gaziantep Bld Spor,3.5,3.25,1.85
+Turkey Süper Lig,,Kocaelispor,Konyaspor,3.5,3.2,1.85
+Turkey Süper Lig,,Samsunspor,Kayserispor,2.2,3.2,2.7
+Turkey Süper Lig,,Trabzonspor,Caykur Rizespor,2.25,3.15,2.65
+Turkey Süper Lig,,Goztepe,Alanyaspor,2.3,3.0,2.7
+Turkey 1. Lig,,Corum FK,Hatayspor,1.45,4.05,5.1
+Turkey 1. Lig,,Boluspor,Igdir FK,3.95,3.5,1.65
+Turkey 1. Lig,,Amed SK,Serik Belediyespor,1.65,3.45,4.0
+Turkey 1. Lig,,BB Erzurumspor,Manisa Futbol Kulubu,2.0,3.15,3.15
+Turkey 1. Lig,,Sivasspor,Keciorengucu,2.75,3.15,2.2
+Turkey 1. Lig,,Bodrum Bele. Bodrumspor,Esenler Erokspor,2.15,3.15,2.8
+Turkey 1. Lig,,Pendikspor,Vanspor FK,2.55,3.1,2.4
+Turkey 1. Lig,,Sariyer,Ümraniyespor,2.4,2.95,2.55
+Ukraine Premier League,,FC Obolon Kiev,SC Poltava,2.0,2.95,3.35

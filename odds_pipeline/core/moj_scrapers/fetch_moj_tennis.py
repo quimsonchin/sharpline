@@ -13,92 +13,123 @@ from typing import Optional, List, Dict
 import pandas as pd
 from selenium import webdriver
 from selenium.webdriver.common.by import By
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException, NoSuchElementException
-from webdriver_manager.chrome import ChromeDriverManager
+
+try:
+    from .utils import (
+        create_driver,
+        ensure_absolute_url,
+        load_cache,
+        parse_match_count,
+        persist_cookies,
+        prime_cookies,
+        save_cache,
+    )
+except ImportError:  # pragma: no cover - direct script execution
+    import sys
+    from pathlib import Path
+
+    sys.path.append(str(Path(__file__).resolve().parent))
+    from utils import (
+        create_driver,
+        ensure_absolute_url,
+        load_cache,
+        parse_match_count,
+        persist_cookies,
+        prime_cookies,
+        save_cache,
+    )
 
 
 # Base URL for tennis betting
 TENNIS_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/tennis"
+TENNIS_BASE_DOMAIN = "https://miseojeu.lotoquebec.com"
 
 # Directory for saving tennis data
 TENNIS_DATA_DIR = Path(__file__).parent.parent.parent / "sports_data" / "tennis"
 TENNIS_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
+TOURNAMENT_CACHE_NAME = "tennis_tournaments"
+COOKIE_CACHE_KEY = "tennis"
+TOURNAMENT_URLS = load_cache(TOURNAMENT_CACHE_NAME, max_age_hours=12) or {}
 
-def create_driver(headless: bool = True) -> webdriver.Chrome:
-    """
-    Create and configure a Chrome WebDriver
-    
-    Args:
-        headless: Run browser in background (no visible window)
-    
-    Returns:
-        Configured Chrome WebDriver
-    """
-    options = Options()
-    
-    if headless:
-        options.add_argument('--headless=new')  # Use new headless mode
-    
-    # Performance and stability options
-    options.add_argument('--no-sandbox')
-    options.add_argument('--disable-dev-shm-usage')
-    options.add_argument('--disable-gpu')
-    options.add_argument('--disable-extensions')
-    options.add_argument('--disable-infobars')
-    options.add_argument('--disable-blink-features=AutomationControlled')  # Hide automation
-    
-    # Set window size (smaller window)
-    options.add_argument('--window-size=1024,768')
-    
-    # User agent to look more like a real browser
-    options.add_argument('user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
-    
-    # Additional options to avoid detection
-    options.add_experimental_option("excludeSwitches", ["enable-automation"])
-    options.add_experimental_option('useAutomationExtension', False)
-    options.add_argument('--disable-blink-features=AutomationControlled')
-    
-    # Suppress logging
-    options.add_argument('--log-level=3')
-    
-    # Set page load strategy to 'eager' - don't wait for all images/stylesheets
-    options.page_load_strategy = 'eager'
-    
-    # Create driver with automatic ChromeDriver management
-    service = Service(ChromeDriverManager().install())
-    driver = webdriver.Chrome(service=service, options=options)
-    
-    # Remove webdriver property to avoid detection
-    driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {
-        'source': '''
-            Object.defineProperty(navigator, 'webdriver', {
-                get: () => undefined
-            })
-        '''
-    })
-    
-    # Set timeouts
-    driver.set_page_load_timeout(30)
-    driver.implicitly_wait(3)  # Reduced from 10s - use explicit waits for critical elements
-    
-    return driver
+COLLECT_MATCHES_JS_2WAY = """
+const results = [];
+const homeCells = document.querySelectorAll('td.gabarit3colonne1.selectable');
+
+const readCell = (cell) => {
+    if (!cell) return { name: '', odds: '' };
+    const span = cell.querySelector('span.souligne');
+    const lines = span
+        ? span.textContent
+              .split('\\n')
+              .map((text) => text.trim())
+              .filter(Boolean)
+        : [];
+    let name = cell.getAttribute('descactivite') || '';
+    if (!name && lines.length > 0) {
+        name = lines[0];
+    }
+    const odds = lines.length > 1 ? lines[1] : '';
+    return { name, odds };
+};
+
+homeCells.forEach((homeCell) => {
+    const row = homeCell.closest('tr');
+    if (!row) {
+        return;
+    }
+    const awayCell = row.querySelector('td.gabarit3colonne2.selectable');
+    if (!awayCell) {
+        return;
+    }
+
+    const homeInfo = readCell(homeCell);
+    const awayInfo = readCell(awayCell);
+
+    const timeCell = row.querySelector('td.colonneHeureAvecIcones');
+    const record = {
+        home: homeInfo.name || '',
+        away: awayInfo.name || '',
+        homeOdds: homeInfo.odds || '',
+        awayOdds: awayInfo.odds || '',
+        timeText: timeCell ? timeCell.textContent.trim() : '',
+    };
+
+    let cursor = row.previousElementSibling;
+    while (cursor) {
+        const dateDiv = cursor.querySelector('.titreDate');
+        if (dateDiv) {
+            record.dateText = dateDiv.textContent.trim();
+            break;
+        }
+        cursor = cursor.previousElementSibling;
+    }
+
+    results.push(record);
+});
+
+return results;
+"""
 
 
-def discover_tennis_tournaments(headless: bool = True) -> dict:
+def discover_tennis_tournaments(headless: bool = True, force_refresh: bool = False) -> dict:
     """
     Scan MoJ website to discover all available tennis tournaments
     
     Args:
-        headless: Run browser in background
+        headless: Run browser in background (MoJ-compatible headless by default)
     
     Returns:
         Dictionary mapping tournament names to URLs
     """
+    global TOURNAMENT_URLS
+
+    if not force_refresh and TOURNAMENT_URLS:
+        return TOURNAMENT_URLS.copy()
+
     driver = None
     try:
         print(f"\n{'='*60}")
@@ -106,6 +137,7 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
         print(f"{'='*60}")
         
         driver = create_driver(headless=headless)
+        prime_cookies(driver, TENNIS_BASE_URL, COOKIE_CACHE_KEY)
         
         print(f"\n[INFO] Loading: {TENNIS_BASE_URL}")
         driver.get(TENNIS_BASE_URL)
@@ -196,7 +228,15 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
                 try:
                     # Get the first link which should have the tournament name
                     link = parent.find_element(By.TAG_NAME, "a")
-                    href = link.get_attribute("href")
+                    raw_href = link.get_attribute("href") or ""
+                    href = ensure_absolute_url(TENNIS_BASE_DOMAIN, raw_href)
+                    if not href:
+                        continue
+
+                    link_text = (link.text or "").strip()
+                    match_count = parse_match_count(link_text)
+                    if match_count is not None and match_count <= 0:
+                        continue
                     
                     # Get the name from span
                     span = link.find_element(By.TAG_NAME, "span")
@@ -218,10 +258,6 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
                             parent_span = parent_link.find_element(By.TAG_NAME, "span")
                             tournament_name = parent_span.text.strip().split("(")[0].strip()
                             
-                            # Make sure href is absolute URL
-                            if not href.startswith("http"):
-                                href = f"https://miseojeu.lotoquebec.com/{href}"
-                            
                             if tournament_name and tournament_name not in discovered_tournaments:
                                 discovered_tournaments[tournament_name] = href
                                 print(f"[FOUND] {tournament_name}")
@@ -231,10 +267,6 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
                     
                     # Case 2: Direct matches link (tournament name is in the same element)
                     elif href and "matches" in href.lower() and name and name != "Matches":
-                        # Make sure href is absolute URL
-                        if not href.startswith("http"):
-                            href = f"https://miseojeu.lotoquebec.com/{href}"
-                        
                         if name not in discovered_tournaments:
                             discovered_tournaments[name] = href
                             print(f"[FOUND] {name}")
@@ -250,8 +282,12 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
                 all_links = driver.find_elements(By.CSS_SELECTOR, "a[href*='/tennis/'][href*='/matches']")
                 for link in all_links:
                     try:
-                        href = link.get_attribute("href")
-                        text = link.text.strip()
+                        raw_href = link.get_attribute("href") or ""
+                        href = ensure_absolute_url(TENNIS_BASE_DOMAIN, raw_href)
+                        text = (link.text or "").strip()
+                        match_count = parse_match_count(text)
+                        if match_count is not None and match_count <= 0:
+                            continue
                         
                         if href and text and len(text) > 3:
                             # Clean up name
@@ -268,17 +304,22 @@ def discover_tennis_tournaments(headless: bool = True) -> dict:
         
         if discovered_tournaments:
             print(f"\n[SUCCESS] Discovered {len(discovered_tournaments)} tournaments")
+            TOURNAMENT_URLS = dict(discovered_tournaments)
+            save_cache(TOURNAMENT_CACHE_NAME, TOURNAMENT_URLS)
         else:
             print("\n[INFO] No tournaments auto-discovered")
+            if not TOURNAMENT_URLS:
+                TOURNAMENT_URLS = {}
         
-        return discovered_tournaments
+        return TOURNAMENT_URLS.copy()
         
     except Exception as e:
         print(f"[ERROR] Failed to discover tournaments: {e}")
-        return {}
-        
+        return TOURNAMENT_URLS.copy()
+    
     finally:
         if driver:
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
 
 
@@ -308,6 +349,77 @@ def scrape_moj_odds(driver: webdriver.Chrome, tournament_url: str, tournament_na
     except:
         pass  # No cookie popup or already accepted
     
+    # Ensure "Match winner - 2 way" section is expanded
+    try:
+        print("[INFO] Ensuring 'Match winner - 2 way' section is expanded...")
+        
+        # Try multiple methods to find and expand the Match Winner section
+        expanded = False
+        
+        # Method 1: Look for expand/collapse button with specific name
+        expand_buttons = driver.find_elements(By.CSS_SELECTOR, "img[name='Match winner - 2 way']")
+        if expand_buttons:
+            for btn in expand_buttons:
+                try:
+                    # Check if it's currently closed (arrow pointing right)
+                    if "ferme" in btn.get_attribute("src") or "closed" in btn.get_attribute("src"):
+                        btn.click()
+                        print("[INFO] Expanded 'Match winner - 2 way' section via button")
+                        time.sleep(1)
+                        expanded = True
+                        break
+                    else:
+                        print("[INFO] 'Match winner - 2 way' section already expanded")
+                        expanded = True
+                        break
+                except Exception as e:
+                    print(f"[WARNING] Could not click expand button: {e}")
+        
+        # Method 2: Try alternative: click by h3 text
+        if not expanded:
+            try:
+                h3_elements = driver.find_elements(By.TAG_NAME, "h3")
+                for h3 in h3_elements:
+                    if "Match winner - 2 way" in h3.text or "Match winner" in h3.text:
+                        h3.click()
+                        print("[INFO] Clicked Match winner section via h3")
+                        time.sleep(1)
+                        expanded = True
+                        break
+            except:
+                pass
+        
+        # Method 3: Look for any expandable section and try to expand it
+        if not expanded:
+            for expandable_id in ['1001', '1002', '1003', '1004']:
+                try:
+                    # Try both expandableid and expandid attributes
+                    section = None
+                    try:
+                        section = driver.find_element(By.CSS_SELECTOR, f"div[expandableid='{expandable_id}']")
+                    except:
+                        try:
+                            section = driver.find_element(By.CSS_SELECTOR, f"div[expandid='{expandable_id}']")
+                        except:
+                            continue
+                    
+                    if section:
+                        # Look for expand button within this section
+                        expand_btn = section.find_element(By.CSS_SELECTOR, "img")
+                        if expand_btn:
+                            expand_btn.click()
+                            print(f"[INFO] Expanded section with expandableid/expandid='{expandable_id}'")
+                            time.sleep(1)
+                            expanded = True
+                            break
+                except:
+                    continue
+        
+        if not expanded:
+            print("[INFO] No expandable sections found or already expanded")
+    except Exception as e:
+        print(f"[WARNING] Error handling 'Match winner - 2 way' section: {e}")
+    
     # Optimized scrolling: single scroll to trigger lazy loading
     try:
         # Scroll to bottom to trigger lazy loading
@@ -336,14 +448,79 @@ def scrape_moj_odds(driver: webdriver.Chrome, tournament_url: str, tournament_na
             print("[WARNING] Timeout waiting for match elements")
             return matches
         
-        # Look for Player A cells (gabarit3colonne1) - first player in each match
-        player_a_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit3colonne1.selectable")
-        print(f"[INFO] Found {len(player_a_cells)} potential tennis matches")
+        raw_rows = []
+        try:
+            raw_rows = driver.execute_script(COLLECT_MATCHES_JS_2WAY)
+        except Exception as exc:
+            print(f"[DEBUG] JS extraction failed: {exc}")
+
+        if raw_rows:
+            for record in raw_rows:
+                match_data = {"league": tournament_name}
+
+                player_a = (record.get("home") or "").strip()
+                player_b = (record.get("away") or "").strip()
+                if player_a:
+                    match_data["home"] = player_a
+                if player_b:
+                    match_data["away"] = player_b
+
+                home_odds = parse_odds(record.get("homeOdds"))
+                away_odds = parse_odds(record.get("awayOdds"))
+                if home_odds is not None:
+                    match_data["home_odds"] = home_odds
+                if away_odds is not None:
+                    match_data["away_odds"] = away_odds
+
+                date_text = record.get("dateText")
+                time_text = record.get("timeText")
+                if date_text and time_text:
+                    try:
+                        datetime_str = f"{date_text} {time_text.split('\\n')[0]}"
+                        match_data["match_datetime_utc"] = pd.to_datetime(datetime_str, errors="coerce")
+                    except Exception:
+                        pass
+
+                if "home_odds" in match_data and "away_odds" in match_data:
+                    match_data["draw_odds"] = None
+                    matches.append(match_data)
+
+            if matches:
+                print(f"[SUCCESS] Extracted {len(matches)} matches from {tournament_name}")
+                return matches
+
+        # Look for cells within the "Match winner - 2 way" expandable section
+        # Try multiple possible expandableid values
+        match_winner_section = None
+        for expandable_id in ['1001', '1002', '1003', '1004']:
+            try:
+                # Try both expandableid and expandid attributes
+                try:
+                    match_winner_section = driver.find_element(By.CSS_SELECTOR, f"div[expandableid='{expandable_id}']")
+                    print(f"[INFO] Found Match Winner section with expandableid='{expandable_id}'")
+                    break
+                except:
+                    try:
+                        match_winner_section = driver.find_element(By.CSS_SELECTOR, f"div[expandid='{expandable_id}']")
+                        print(f"[INFO] Found Match Winner section with expandid='{expandable_id}'")
+                        break
+                    except:
+                        continue
+            except:
+                continue
         
+        if match_winner_section:
+            player_a_cells = match_winner_section.find_elements(By.CSS_SELECTOR, "td.gabarit3colonne1.selectable")
+            print(f"[INFO] Found {len(player_a_cells)} potential tennis matches in Match Winner section")
+        else:
+            print("[WARNING] Could not find Match Winner section, using fallback method")
+            player_a_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit3colonne1.selectable")
+            print(f"[INFO] Found {len(player_a_cells)} potential tennis matches (fallback)")
+
         if not player_a_cells:
             print("[WARNING] No match data found on page")
             return matches
-        
+
         # For each Player A cell, find Player B sibling
         for idx, player_a_cell in enumerate(player_a_cells, 1):
             try:
@@ -538,7 +715,7 @@ def normalize_to_dataframe(matches: List[Dict]) -> pd.DataFrame:
     return df
 
 
-def load_tennis_tournament(tournament_name: str, tz_local: str = "America/Toronto", headless: bool = False) -> pd.DataFrame:
+def load_tennis_tournament(tournament_name: str, tz_local: str = "America/Toronto", headless: bool = True) -> pd.DataFrame:
     """
     Main function to load odds for a tennis tournament using Selenium
     Public API used by compare_driver_tennis.py
@@ -546,7 +723,7 @@ def load_tennis_tournament(tournament_name: str, tz_local: str = "America/Toront
     Args:
         tournament_name: Name of the tournament
         tz_local: Timezone (unused, kept for compatibility with compare_driver)
-        headless: Run browser in background
+        headless: Run browser in background (MoJ-compatible headless by default)
     
     Returns:
         DataFrame with odds data
@@ -578,6 +755,7 @@ def load_tennis_tournament(tournament_name: str, tz_local: str = "America/Toront
         # Create driver
         print("[INFO] Starting Chrome browser...")
         driver = create_driver(headless=headless)
+        prime_cookies(driver, TENNIS_BASE_URL, COOKIE_CACHE_KEY)
         
         # Scrape odds
         tournament_url = TOURNAMENT_URLS[tournament_name]
@@ -602,14 +780,11 @@ def load_tennis_tournament(tournament_name: str, tz_local: str = "America/Toront
     finally:
         if driver:
             print("[INFO] Closing browser...")
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
 
 
-# Tournament URL mappings (will be auto-discovered on first run)
-TOURNAMENT_URLS = {}
-
-
-def load_all_tennis_tournaments(headless: bool = False) -> pd.DataFrame:
+def load_all_tennis_tournaments(headless: bool = True) -> pd.DataFrame:
     """
     Load odds from ALL available tennis tournaments and save to ONE CSV file
     Uses ONE browser instance for all tournaments (much faster)
@@ -638,14 +813,19 @@ def load_all_tennis_tournaments(headless: bool = False) -> pd.DataFrame:
     all_matches = []
     tournaments_with_data = 0
     driver = None
-    
+    fresh_tournaments = {}
+    removed_tournaments = []
+    original_order = list(TOURNAMENT_URLS.items())
+    result_df = pd.DataFrame()
+
     try:
         # Create ONE browser instance for all tournaments
         print("[INFO] Starting browser (reusing for all tournaments)...")
         driver = create_driver(headless=headless)
+        prime_cookies(driver, TENNIS_BASE_URL, COOKIE_CACHE_KEY)
         
-        for idx, (tournament_name, tournament_url) in enumerate(TOURNAMENT_URLS.items(), 1):
-            print(f"\n[{idx}/{len(TOURNAMENT_URLS)}] Processing: {tournament_name}")
+        for idx, (tournament_name, tournament_url) in enumerate(original_order, 1):
+            print(f"\n[{idx}/{len(original_order)}] Processing: {tournament_name}")
             
             try:
                 # Scrape using the shared driver
@@ -658,14 +838,18 @@ def load_all_tennis_tournaments(headless: bool = False) -> pd.DataFrame:
                     if not df.empty:
                         all_matches.append(df)
                         tournaments_with_data += 1
+                        fresh_tournaments[tournament_name] = tournament_url
                         print(f"[SUCCESS] Got {len(df)} matches from {tournament_name}")
                     else:
                         print(f"[SKIP] No data from {tournament_name}")
+                        removed_tournaments.append(tournament_name)
                 else:
                     print(f"[SKIP] No matches from {tournament_name}")
+                    removed_tournaments.append(tournament_name)
                     
             except Exception as e:
                 print(f"[ERROR] Failed to fetch {tournament_name}: {e}")
+                fresh_tournaments.setdefault(tournament_name, tournament_url)
                 continue
         
         if all_matches:
@@ -686,15 +870,28 @@ def load_all_tennis_tournaments(headless: bool = False) -> pd.DataFrame:
             timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
             print(f"[SCRAPED AT] {timestamp}")
             
-            return combined_df
+            result_df = combined_df
         else:
             print("\n[ERROR] No data from any tournament")
-            return pd.DataFrame()
+            result_df = pd.DataFrame()
             
     finally:
         if driver:
             print("\n[INFO] Closing browser...")
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
+
+    if fresh_tournaments:
+        TOURNAMENT_URLS = dict(fresh_tournaments)
+    else:
+        TOURNAMENT_URLS = {}
+
+    if removed_tournaments:
+        removed_str = ", ".join(sorted(set(removed_tournaments)))
+        print(f"\n[INFO] Removing tournaments with no matches: {removed_str}")
+
+    save_cache(TOURNAMENT_CACHE_NAME, TOURNAMENT_URLS)
+    return result_df
 
 
 if __name__ == "__main__":
@@ -702,7 +899,7 @@ if __name__ == "__main__":
     
     if len(sys.argv) > 1 and sys.argv[1] == "--discover":
         # Discover available tournaments
-        tournaments = discover_tennis_tournaments(headless=False)
+        tournaments = discover_tennis_tournaments(headless=True)
         print("\n" + "="*60)
         print("DISCOVERED TENNIS TOURNAMENTS")
         print("="*60)
@@ -713,7 +910,7 @@ if __name__ == "__main__":
     
     elif len(sys.argv) > 1 and sys.argv[1] == "--all":
         # Scrape all available tournaments
-        df = load_all_tennis_tournaments(headless=False)
+        df = load_all_tennis_tournaments(headless=True)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all tournaments")
@@ -733,7 +930,7 @@ if __name__ == "__main__":
         print()
         
         # Automatically scrape all tournaments
-        df = load_all_tennis_tournaments(headless=False)
+        df = load_all_tennis_tournaments(headless=True)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all tournaments")

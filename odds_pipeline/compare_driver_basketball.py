@@ -192,14 +192,14 @@ def compare_all_basketball(tz_local="America/Toronto"):
     return df
 
 
-def match_spreads(pin_df, moj_df, handicap_tolerance=0.5, min_team_score=80):
+def match_spreads(pin_df, moj_df, min_team_score=80):
     """
-    Match MoJ spread bets with Pinnacle spread bets.
+    Match MoJ spread bets with Pinnacle spread bets by LEAGUE and TEAM NAMES ONLY.
+    Does NOT match by handicap - this allows us to see handicap inconsistencies between sites.
     
     Args:
         pin_df: Pinnacle spreads DataFrame
         moj_df: MoJ spreads DataFrame
-        handicap_tolerance: Max difference in handicap lines (default 0.5 points)
         min_team_score: Minimum fuzzy match score for team names
     
     Returns:
@@ -209,6 +209,7 @@ def match_spreads(pin_df, moj_df, handicap_tolerance=0.5, min_team_score=80):
     used_pinnacle = set()
     
     print(f"[MATCHER] Matching {len(moj_df)} MoJ spreads vs {len(pin_df)} Pinnacle spreads")
+    print(f"[MATCHER] Matching by LEAGUE and TEAM NAMES ONLY (not by handicap)")
     
     for j, mr in moj_df.iterrows():
         best = None
@@ -217,7 +218,6 @@ def match_spreads(pin_df, moj_df, handicap_tolerance=0.5, min_team_score=80):
         # Normalize team names
         moj_home_clean = normalize_team_name(mr["home"])
         moj_away_clean = normalize_team_name(mr["away"])
-        moj_handicap = mr["handicap"]
         
         for i, pr in pin_df.iterrows():
             if i in used_pinnacle:
@@ -225,11 +225,6 @@ def match_spreads(pin_df, moj_df, handicap_tolerance=0.5, min_team_score=80):
             
             pin_home_clean = normalize_team_name(pr["home"])
             pin_away_clean = normalize_team_name(pr["away"])
-            pin_handicap = abs(pr["handicap"])  # Use absolute value for comparison
-            
-            # Check if handicaps are similar (within tolerance) - compare absolute values
-            if abs(moj_handicap - pin_handicap) > handicap_tolerance:
-                continue
             
             # Calculate team name match scores
             normal_score = (fuzz.token_set_ratio(moj_home_clean, pin_home_clean) + 
@@ -280,8 +275,8 @@ def compare_basketball_spreads():
     moj = pd.read_csv(moj_csv)
     print(f"[compare] Loaded {len(pin)} Pinnacle spreads and {len(moj)} MoJ spreads")
     
-    # Match spreads (lower threshold for spreads due to name variations)
-    pairs = match_spreads(pin, moj, handicap_tolerance=0.5, min_team_score=70)
+    # Match spreads by league/team names only (lower threshold for spreads due to name variations)
+    pairs = match_spreads(pin, moj, min_team_score=70)
     rows = []
     
     def safe_float(val):
@@ -344,7 +339,8 @@ def compare_basketball_spreads():
             "moj_league": mr.league,
             "home": home_team,
             "away": away_team,
-            "handicap": pr.handicap,
+            "pin_handicap": pr.handicap,  # Pinnacle's handicap
+            "moj_handicap": mr.handicap,  # MoJ's handicap
             "pin_home_spread_odds": pin_home_display,
             "pin_away_spread_odds": pin_away_display,
             "pin_home_prob_nv": p_nv.get("A", 0.0) if is_flipped else p_nv.get("H", 0.0),
@@ -364,9 +360,9 @@ def compare_basketball_spreads():
         print("\n[WARNING] No matching spreads found!")
         print(f"  Pinnacle has {len(pin)} spreads")
         print(f"  MoJ has {len(moj)} spreads")
-        df = pd.DataFrame(columns=['league', 'home', 'away', 'handicap'])
+        df = pd.DataFrame(columns=['league', 'home', 'away', 'pin_handicap', 'moj_handicap'])
     else:
-        df = pd.DataFrame(rows).sort_values(["league", "handicap"])
+        df = pd.DataFrame(rows).sort_values(["league", "pin_handicap"])
     
     # Compute deltas
     if not df.empty:
@@ -375,7 +371,7 @@ def compare_basketball_spreads():
     
     # Round numbers
     numeric_cols = [
-        "handicap", "pin_home_spread_odds", "pin_away_spread_odds",
+        "pin_handicap", "moj_handicap", "pin_home_spread_odds", "pin_away_spread_odds",
         "pin_home_prob_nv", "pin_away_prob_nv",
         "moj_home_spread_odds", "moj_away_spread_odds",
         "ev_home", "ev_away", "ev_home_per_100", "ev_away_per_100",

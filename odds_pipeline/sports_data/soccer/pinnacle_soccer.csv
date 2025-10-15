@@ -1,60 +1,54 @@
 league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds,source
-Australia - A League,2025-10-18 06:00:00,Western Sydney Wanderers,Melbourne City,2.48,3.68,2.67,pinnacle
-Australia - A League,2025-10-19 04:00:00,Central Coast Mariners,Newcastle Jets,3.19,3.79,2.11,pinnacle
-Australia - A League,2025-10-18 10:45:00,Perth Glory,Wellington Phoenix,1.833,4.1,3.79,pinnacle
-Australia - A League,2025-10-17 10:05:00,Brisbane Roar,Macarthur FC,2.46,3.66,2.7,pinnacle
+Australia - A League,2025-10-18 06:00:00,Western Sydney Wanderers,Melbourne City,2.54,3.58,2.65,pinnacle
+Australia - A League,2025-10-19 04:00:00,Central Coast Mariners,Newcastle Jets,3.22,3.86,2.08,pinnacle
+Australia - A League,2025-10-18 10:45:00,Perth Glory,Wellington Phoenix,1.892,4.03,3.62,pinnacle
+Australia - A League,2025-10-17 10:05:00,Brisbane Roar,Macarthur FC,2.33,3.67,2.87,pinnacle
 Australia - A League,2025-10-18 08:35:00,Melbourne Victory,Auckland FC,2.36,3.4,3.02,pinnacle
-Australia - A League,2025-10-17 08:00:00,Adelaide United,Sydney FC,2.5,3.62,2.68,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Andorra,Serbia,23.0,7.6,1.162,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Portugal,Hungary,1.222,7.3,12.5,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Ireland,Armenia,1.606,4.1,5.73,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Italy,Israel,1.166,7.95,19.0,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Spain,Bulgaria,1.013,36.0,76.0,pinnacle
-FIFA - World Cup Qualifiers Europe,2025-10-14 18:45:00,Turkiye,Georgia,1.641,4.15,5.28,pinnacle
+Australia - A League,2025-10-17 08:00:00,Adelaide United,Sydney FC,2.47,3.69,2.68,pinnacle
 CONMEBOL - Copa Libertadores,2025-10-24 00:30:00,LDU Quito,Palmeiras,3.13,2.96,2.51,pinnacle
 CONMEBOL - Copa Libertadores,2025-10-23 00:30:00,Flamengo,Racing Club,1.406,4.45,7.8,pinnacle
-CONMEBOL - Copa Sudamericana,2025-10-22 00:30:00,Independiente del Valle,Atletico Mineiro,2.0,3.24,4.02,pinnacle
-CONMEBOL - Copa Sudamericana,2025-10-23 22:00:00,Universidad de Chile,Lanus,2.65,2.97,2.95,pinnacle
+CONMEBOL - Copa Sudamericana,2025-10-22 00:30:00,Independiente del Valle,Atletico Mineiro,2.01,3.22,4.02,pinnacle
+CONMEBOL - Copa Sudamericana,2025-10-23 22:00:00,Universidad de Chile,Lanus,2.64,2.99,2.93,pinnacle
 Russia - Premier League,2025-10-18 10:00:00,Krylia Sovetov,Orenburg,1.97,3.78,3.59,pinnacle
 Russia - Premier League,2025-10-18 14:30:00,Dynamo Makhachkala,Krasnodar,5.03,3.44,1.769,pinnacle
 Russia - Premier League,2025-10-19 14:00:00,Rubin Kazan,Baltika Kaliningrad,2.54,3.0,3.11,pinnacle
 Russia - Premier League,2025-10-18 12:15:00,Spartak Moscow,Rostov,1.564,4.18,5.64,pinnacle
-Russia - Premier League,2025-10-19 11:30:00,Sochi,Zenit,7.61,4.86,1.389,pinnacle
+Russia - Premier League,2025-10-19 11:30:00,Sochi,Zenit,7.67,4.91,1.383,pinnacle
 Russia - Premier League,2025-10-19 16:30:00,Dynamo Moscow,Akhmat Grozny,1.704,3.93,4.69,pinnacle
 Russia - Premier League,2025-10-18 16:45:00,Lokomotiv Moscow,CSKA Moscow,2.74,3.37,2.58,pinnacle
 Russia - Premier League,2025-10-18 10:00:00,Nizhny Novgorod,Akron Togliatti,2.46,3.5,2.8,pinnacle
 UEFA - Champions League,2025-10-22 16:45:00,Galatasaray,Bodo Glimt,1.537,4.6,5.32,pinnacle
 UEFA - Champions League,2025-10-22 19:00:00,Sporting CP,Marseille,2.15,3.69,3.18,pinnacle
-UEFA - Champions League,2025-10-22 16:45:00,Athletic Bilbao,Qarabag,1.342,5.0,8.93,pinnacle
-UEFA - Champions League,2025-10-21 19:00:00,Newcastle United,Benfica,1.645,4.15,4.86,pinnacle
+UEFA - Champions League,2025-10-22 16:45:00,Athletic Bilbao,Qarabag,1.321,5.17,9.37,pinnacle
+UEFA - Champions League,2025-10-21 19:00:00,Newcastle United,Benfica,1.613,4.21,5.04,pinnacle
 UEFA - Champions League,2025-10-21 19:00:00,Villarreal,Manchester City,4.39,4.08,1.719,pinnacle
 UEFA - Champions League,2025-10-21 19:00:00,Arsenal,Atletico Madrid,1.584,4.05,5.62,pinnacle
 UEFA - Champions League,2025-10-22 19:00:00,Real Madrid,Juventus,1.549,4.39,5.46,pinnacle
 UEFA - Champions League,2025-10-21 16:45:00,Kairat Almaty,Pafos FC,2.7,3.42,2.59,pinnacle
 UEFA - Champions League,2025-10-21 19:00:00,PSV,Napoli,3.05,3.72,2.2,pinnacle
-UEFA - Champions League,2025-10-22 19:00:00,Bayern Munich,Club Brugge,1.241,5.8,11.81,pinnacle
+UEFA - Champions League,2025-10-22 19:00:00,Bayern Munich,Club Brugge,1.239,5.83,11.93,pinnacle
 UEFA - Champions League,2025-10-22 19:00:00,Monaco,Tottenham Hotspur,2.73,3.65,2.44,pinnacle
-UEFA - Champions League,2025-10-22 19:00:00,Chelsea,Ajax,1.242,6.44,9.72,pinnacle
+UEFA - Champions League,2025-10-22 19:00:00,Chelsea,Ajax,1.242,6.45,9.71,pinnacle
 UEFA - Champions League,2025-10-22 19:00:00,Atalanta,Slavia Prague,1.492,4.84,5.56,pinnacle
-UEFA - Champions League,2025-10-21 19:00:00,Bayer Leverkusen,Paris Saint-Germain,4.97,4.28,1.609,pinnacle
+UEFA - Champions League,2025-10-21 19:00:00,Bayer Leverkusen,Paris Saint-Germain,4.97,4.27,1.613,pinnacle
 UEFA - Champions League,2025-10-21 19:00:00,Union Saint-Gilloise,Internazionale,4.17,4.14,1.746,pinnacle
-UEFA - Champions League,2025-10-22 19:00:00,Eintracht Frankfurt,Liverpool,4.52,4.46,1.641,pinnacle
-UEFA - Champions League,2025-10-21 19:00:00,FC Copenhagen,Borussia Dortmund,3.73,3.61,1.98,pinnacle
-UEFA - Champions League,2025-10-21 16:45:00,Barcelona,Olympiakos,1.156,8.13,13.91,pinnacle
-UEFA - Conference League,2025-10-23 19:00:00,Universitatea Craiova,Noah,1.943,3.54,3.83,pinnacle
-UEFA - Conference League,2025-10-23 19:00:00,Sigma Olomouc,Rakow Czestochowa,2.34,3.03,3.36,pinnacle
+UEFA - Champions League,2025-10-22 19:00:00,Eintracht Frankfurt,Liverpool,4.75,4.54,1.598,pinnacle
+UEFA - Champions League,2025-10-21 19:00:00,FC Copenhagen,Borussia Dortmund,3.83,3.64,1.934,pinnacle
+UEFA - Champions League,2025-10-21 16:45:00,Barcelona,Olympiakos,1.156,8.14,13.93,pinnacle
+UEFA - Conference League,2025-10-23 19:00:00,Universitatea Craiova,Noah,1.917,3.57,3.92,pinnacle
+UEFA - Conference League,2025-10-23 19:00:00,Sigma Olomouc,Rakow Czestochowa,2.3,3.13,3.33,pinnacle
 UEFA - Conference League,2025-10-23 16:45:00,Strasbourg,Jagiellonia Bialystok,1.507,4.33,5.94,pinnacle
 UEFA - Conference League,2025-10-23 16:45:00,Shkendija,Shelbourne,2.04,3.46,3.61,pinnacle
-UEFA - Conference League,2025-10-23 16:45:00,HNK Rijeka,Sparta Prague,3.57,3.38,2.08,pinnacle
-UEFA - Conference League,2025-10-23 19:00:00,Shamrock Rovers,Celje,3.7,3.31,2.07,pinnacle
-UEFA - Conference League,2025-10-23 19:00:00,Crystal Palace,AEK Larnaca,1.16,7.34,14.78,pinnacle
+UEFA - Conference League,2025-10-23 16:45:00,HNK Rijeka,Sparta Prague,3.76,3.41,2.01,pinnacle
+UEFA - Conference League,2025-10-23 19:00:00,Shamrock Rovers,Celje,3.62,3.37,2.07,pinnacle
+UEFA - Conference League,2025-10-23 19:00:00,Crystal Palace,AEK Larnaca,1.17,6.9,15.03,pinnacle
 UEFA - Conference League,2025-10-23 16:45:00,AEK Athens,Aberdeen,1.373,5.08,7.25,pinnacle
-UEFA - Conference League,2025-10-23 16:45:00,Hacken,Rayo Vallecano,4.28,3.86,1.769,pinnacle
-UEFA - Conference League,2025-10-23 19:00:00,AZ Alkmaar,Slovan Bratislava,1.319,5.53,8.02,pinnacle
-UEFA - Conference League,2025-10-23 16:45:00,Drita,Omonia Nicosia,3.39,3.35,2.17,pinnacle
+UEFA - Conference League,2025-10-23 16:45:00,Hacken,Rayo Vallecano,4.39,3.89,1.74,pinnacle
+UEFA - Conference League,2025-10-23 19:00:00,AZ Alkmaar,Slovan Bratislava,1.304,5.62,8.38,pinnacle
+UEFA - Conference League,2025-10-23 16:45:00,Drita,Omonia Nicosia,3.11,3.46,2.25,pinnacle
 UEFA - Conference League,2025-10-23 19:00:00,Lincoln Red Imps,Lech Poznan,8.52,5.63,1.301,pinnacle
-UEFA - Conference League,2025-10-23 16:45:00,Breidablik,KuPS,2.12,3.73,3.17,pinnacle
-UEFA - Conference League,2025-10-23 16:45:00,Shakhtar Donetsk,Legia Warsaw,1.581,4.25,5.16,pinnacle
+UEFA - Conference League,2025-10-23 16:45:00,Breidablik,KuPS,2.09,3.81,3.16,pinnacle
+UEFA - Conference League,2025-10-23 16:45:00,Shakhtar Donetsk,Legia Warsaw,1.724,3.96,4.41,pinnacle
 UEFA - Europa League,2025-10-23 19:00:00,Freiburg,FC Utrecht,1.546,4.33,5.61,pinnacle
 UEFA - Europa League,2025-10-23 16:45:00,Go Ahead Eagles,Aston Villa,5.55,4.53,1.526,pinnacle
 UEFA - Europa League,2025-10-23 19:00:00,Malmo,Dinamo Zagreb,3.26,3.46,2.2,pinnacle
@@ -75,126 +69,123 @@ UEFA - Europa League,2025-10-23 16:45:00,Lyon,Basel,1.588,4.39,5.04,pinnacle
 UEFA - Europa League,2025-10-23 16:45:00,Feyenoord,Panathinaikos,1.653,4.04,4.93,pinnacle
 UEFA - Europa League,2025-10-23 19:00:00,Celtic,Sturm Graz,1.502,4.4,6.09,pinnacle
 UEFA - Europa League,2025-10-23 16:45:00,FCSB,Bologna,4.48,3.73,1.781,pinnacle
-International - Friendlies,2025-10-15 01:00:00,USA,Australia,1.689,4.03,4.66,pinnacle
-International - Friendlies,2025-10-15 02:30:00,Mexico,Ecuador,2.5,2.98,3.18,pinnacle
-FIFA - World Cup Qualifiers Asia,2025-10-14 18:45:00,Saudi Arabia,Iraq,1.561,3.95,6.66,pinnacle
-Germany - Bundesliga,2025-10-17 18:30:00,Union Berlin,Borussia Monchengladbach,2.25,3.59,3.22,pinnacle
-France - Ligue 1,2025-10-17 18:45:00,Paris Saint-Germain,Strasbourg,1.303,6.14,9.25,pinnacle
-Spain - La Liga,2025-10-17 19:00:00,Real Oviedo,Espanyol,3.01,3.23,2.55,pinnacle
-England - Premier League,2025-10-18 11:30:00,Nottingham Forest,Chelsea,3.81,3.88,1.943,pinnacle
-Spain - La Liga,2025-10-18 12:00:00,Sevilla,Mallorca,1.952,3.32,4.54,pinnacle
-Italy - Serie A,2025-10-18 13:00:00,Lecce,Sassuolo,3.06,3.13,2.59,pinnacle
-Italy - Serie A,2025-10-18 13:00:00,Pisa,Hellas Verona,2.61,3.18,2.99,pinnacle
-Germany - Bundesliga,2025-10-18 13:30:00,Mainz 05,Bayer Leverkusen,2.87,3.48,2.51,pinnacle
-Germany - Bundesliga,2025-10-18 13:30:00,FC Koln,Augsburg,2.01,3.95,3.51,pinnacle
+Germany - Bundesliga,2025-10-17 18:30:00,Union Berlin,Borussia Monchengladbach,2.25,3.56,3.25,pinnacle
+France - Ligue 1,2025-10-17 18:45:00,Paris Saint-Germain,Strasbourg,1.283,6.24,9.53,pinnacle
+Spain - La Liga,2025-10-17 19:00:00,Real Oviedo,Espanyol,2.98,3.25,2.57,pinnacle
+England - Premier League,2025-10-18 11:30:00,Nottingham Forest,Chelsea,3.85,3.93,1.917,pinnacle
+Spain - La Liga,2025-10-18 12:00:00,Sevilla,Mallorca,1.917,3.36,4.6,pinnacle
+Italy - Serie A,2025-10-18 13:00:00,Lecce,Sassuolo,3.03,3.13,2.61,pinnacle
+Italy - Serie A,2025-10-18 13:00:00,Pisa,Hellas Verona,2.63,3.16,2.97,pinnacle
+Germany - Bundesliga,2025-10-18 13:30:00,Mainz 05,Bayer Leverkusen,2.97,3.49,2.44,pinnacle
+Germany - Bundesliga,2025-10-18 13:30:00,FC Koln,Augsburg,1.99,3.98,3.56,pinnacle
 Germany - Bundesliga,2025-10-18 13:30:00,Wolfsburg,Stuttgart,2.72,3.66,2.55,pinnacle
 Germany - Bundesliga,2025-10-18 13:30:00,RB Leipzig,Hamburger SV,1.431,5.34,6.57,pinnacle
-Germany - Bundesliga,2025-10-18 13:30:00,Heidenheim,Werder Bremen,2.9,3.66,2.41,pinnacle
+Germany - Bundesliga,2025-10-18 13:30:00,Heidenheim,Werder Bremen,2.88,3.65,2.43,pinnacle
 England - Premier League,2025-10-18 14:00:00,Crystal Palace,Bournemouth,2.26,3.41,3.35,pinnacle
 England - Premier League,2025-10-18 14:00:00,Sunderland,Wolverhampton,2.48,3.15,3.19,pinnacle
-England - Premier League,2025-10-18 14:00:00,Burnley,Leeds United,3.4,3.34,2.27,pinnacle
-England - Premier League,2025-10-18 14:00:00,Manchester City,Everton,1.406,5.16,7.48,pinnacle
-England - Premier League,2025-10-18 14:00:00,Brighton,Newcastle United,2.57,3.56,2.75,pinnacle
-Spain - La Liga,2025-10-18 14:15:00,Barcelona,Girona,1.172,8.4,14.32,pinnacle
+England - Premier League,2025-10-18 14:00:00,Burnley,Leeds United,3.32,3.28,2.34,pinnacle
+England - Premier League,2025-10-18 14:00:00,Manchester City,Everton,1.404,5.17,7.51,pinnacle
+England - Premier League,2025-10-18 14:00:00,Brighton,Newcastle United,2.65,3.54,2.68,pinnacle
+Spain - La Liga,2025-10-18 14:15:00,Barcelona,Girona,1.173,8.39,14.3,pinnacle
 France - Ligue 1,2025-10-18 15:00:00,Nice,Lyon,2.54,3.52,2.81,pinnacle
 Italy - Serie A,2025-10-18 16:00:00,Torino,Napoli,5.71,3.29,1.793,pinnacle
-Germany - Bundesliga,2025-10-18 16:30:00,Bayern Munich,Borussia Dortmund,1.35,5.73,8.11,pinnacle
-Spain - La Liga,2025-10-18 16:30:00,Villarreal,Real Betis,1.943,3.77,3.91,pinnacle
+Germany - Bundesliga,2025-10-18 16:30:00,Bayern Munich,Borussia Dortmund,1.355,5.66,8.05,pinnacle
+Spain - La Liga,2025-10-18 16:30:00,Villarreal,Real Betis,1.952,3.75,3.9,pinnacle
 England - Premier League,2025-10-18 16:30:00,Fulham,Arsenal,5.71,4.49,1.564,pinnacle
 France - Ligue 1,2025-10-18 17:00:00,Angers,Monaco,5.17,4.19,1.653,pinnacle
-Italy - Serie A,2025-10-18 18:45:00,Roma,Internazionale,3.33,3.16,2.4,pinnacle
-Spain - La Liga,2025-10-18 19:00:00,Atletico Madrid,Osasuna,1.398,4.9,8.37,pinnacle
-France - Ligue 1,2025-10-18 19:05:00,Marseille,Le Havre,1.32,5.94,8.85,pinnacle
-France - Ligue 1,2025-10-19 15:15:00,Lorient,Brest,2.66,3.54,2.68,pinnacle
-France - Ligue 1,2025-10-19 13:00:00,Lens,Paris FC,1.892,3.9,4.0,pinnacle
+Italy - Serie A,2025-10-18 18:45:00,Roma,Internazionale,3.38,3.2,2.36,pinnacle
+Spain - La Liga,2025-10-18 19:00:00,Atletico Madrid,Osasuna,1.381,5.05,8.61,pinnacle
+France - Ligue 1,2025-10-18 19:05:00,Marseille,Le Havre,1.33,5.86,8.64,pinnacle
+France - Ligue 1,2025-10-19 15:15:00,Lorient,Brest,2.65,3.54,2.68,pinnacle
+France - Ligue 1,2025-10-19 13:00:00,Lens,Paris FC,1.892,3.91,4.0,pinnacle
 France - Ligue 1,2025-10-19 15:15:00,Rennes,Auxerre,1.806,3.84,4.53,pinnacle
-England - Premier League,2025-10-20 19:00:00,West Ham United,Brentford,2.49,3.5,2.89,pinnacle
-England - Premier League,2025-10-19 13:00:00,Tottenham Hotspur,Aston Villa,2.16,3.7,3.32,pinnacle
-England - Premier League,2025-10-19 15:30:00,Liverpool,Manchester United,1.636,4.21,5.29,pinnacle
-Germany - Bundesliga,2025-10-19 15:30:00,St. Pauli,Hoffenheim,2.46,3.67,2.83,pinnacle
-Germany - Bundesliga,2025-10-19 13:30:00,Freiburg,Eintracht Frankfurt,2.53,3.69,2.73,pinnacle
-Italy - Serie A,2025-10-19 16:00:00,Atalanta,Lazio,1.793,4.1,4.26,pinnacle
+England - Premier League,2025-10-20 19:00:00,West Ham United,Brentford,2.51,3.46,2.9,pinnacle
+England - Premier League,2025-10-19 13:00:00,Tottenham Hotspur,Aston Villa,2.16,3.71,3.32,pinnacle
+England - Premier League,2025-10-19 15:30:00,Liverpool,Manchester United,1.636,4.22,5.31,pinnacle
+Germany - Bundesliga,2025-10-19 15:30:00,St. Pauli,Hoffenheim,2.47,3.66,2.82,pinnacle
+Germany - Bundesliga,2025-10-19 13:30:00,Freiburg,Eintracht Frankfurt,2.55,3.68,2.7,pinnacle
+Italy - Serie A,2025-10-19 16:00:00,Atalanta,Lazio,1.746,4.16,4.48,pinnacle
 Italy - Serie A,2025-10-19 13:00:00,Cagliari,Bologna,3.57,3.33,2.21,pinnacle
-Italy - Serie A,2025-10-19 10:30:00,Como,Juventus,3.1,3.25,2.48,pinnacle
-Italy - Serie A,2025-10-20 18:45:00,Cremonese,Udinese,2.99,3.23,2.57,pinnacle
-Italy - Serie A,2025-10-19 18:45:00,AC Milan,Fiorentina,1.52,4.51,6.29,pinnacle
-Italy - Serie A,2025-10-19 13:00:00,Genoa,Parma,2.12,3.2,3.99,pinnacle
-Spain - La Liga,2025-10-19 12:00:00,Elche,Athletic Bilbao,3.63,3.36,2.17,pinnacle
+Italy - Serie A,2025-10-19 10:30:00,Como,Juventus,3.04,3.27,2.51,pinnacle
+Italy - Serie A,2025-10-20 18:45:00,Cremonese,Udinese,3.08,3.23,2.51,pinnacle
+Italy - Serie A,2025-10-19 18:45:00,AC Milan,Fiorentina,1.54,4.41,6.19,pinnacle
+Italy - Serie A,2025-10-19 13:00:00,Genoa,Parma,2.21,3.1,3.86,pinnacle
+Spain - La Liga,2025-10-19 12:00:00,Elche,Athletic Bilbao,3.69,3.37,2.15,pinnacle
 Spain - La Liga,2025-10-19 14:15:00,Celta Vigo,Real Sociedad,2.17,3.42,3.56,pinnacle
 Spain - La Liga,2025-10-19 16:30:00,Levante,Rayo Vallecano,2.77,3.55,2.56,pinnacle
-Spain - La Liga,2025-10-20 19:00:00,Alaves,Valencia,2.4,3.09,3.43,pinnacle
-Spain - La Liga,2025-10-19 19:00:00,Getafe,Real Madrid,7.35,4.8,1.44,pinnacle
+Spain - La Liga,2025-10-20 19:00:00,Alaves,Valencia,2.4,3.08,3.42,pinnacle
+Spain - La Liga,2025-10-19 19:00:00,Getafe,Real Madrid,7.36,4.79,1.442,pinnacle
 France - Ligue 1,2025-10-19 15:15:00,Toulouse,Metz,1.625,4.08,5.69,pinnacle
-England - Championship,2025-10-18 18:45:00,Leicester City,Portsmouth,1.666,3.85,5.15,pinnacle
-England - Championship,2025-10-18 14:00:00,Charlton Athletic,Sheffield Wednesday,1.645,3.88,5.29,pinnacle
-England - Championship,2025-10-18 11:30:00,Southampton,Swansea City,1.943,3.58,3.88,pinnacle
+England - Championship,2025-10-18 18:45:00,Leicester City,Portsmouth,1.724,3.75,4.83,pinnacle
+England - Championship,2025-10-18 14:00:00,Charlton Athletic,Sheffield Wednesday,1.68,3.74,5.21,pinnacle
+England - Championship,2025-10-18 11:30:00,Southampton,Swansea City,1.98,3.55,3.78,pinnacle
 England - Championship,2025-10-18 11:30:00,Oxford United,Derby County,2.59,2.95,3.08,pinnacle
-England - Championship,2025-10-18 14:00:00,Birmingham City,Hull City,1.74,3.77,4.66,pinnacle
+England - Championship,2025-10-18 14:00:00,Birmingham City,Hull City,1.757,3.74,4.6,pinnacle
 England - Championship,2025-10-18 14:00:00,Coventry City,Blackburn Rovers,1.534,4.15,6.12,pinnacle
-England - Championship,2025-10-18 11:30:00,Queens Park Rangers,Millwall,2.66,3.06,2.89,pinnacle
+England - Championship,2025-10-18 11:30:00,Queens Park Rangers,Millwall,2.68,3.01,2.91,pinnacle
 England - Championship,2025-10-18 14:00:00,Sheffield United,Watford,1.98,3.53,3.81,pinnacle
-England - Championship,2025-10-18 14:00:00,Norwich City,Bristol City,2.47,3.52,2.78,pinnacle
-England - Championship,2025-10-18 14:00:00,West Bromwich Albion,Preston North End,1.819,3.56,4.5,pinnacle
+England - Championship,2025-10-18 14:00:00,Norwich City,Bristol City,2.46,3.57,2.76,pinnacle
+England - Championship,2025-10-18 14:00:00,West Bromwich Albion,Preston North End,1.793,3.6,4.59,pinnacle
 England - Championship,2025-10-17 19:00:00,Middlesbrough,Ipswich Town,2.75,3.27,2.63,pinnacle
 England - Championship,2025-10-18 14:00:00,Stoke City,Wrexham,1.943,3.62,3.82,pinnacle
-Finland - Veikkausliiga,2025-10-18 14:00:00,FC Haka,KTP,2.43,3.62,2.76,pinnacle
-Finland - Veikkausliiga,2025-10-18 14:00:00,IFK Mariehamn,AC Oulu,3.37,3.63,2.09,pinnacle
+Finland - Veikkausliiga,2025-10-18 14:00:00,FC Haka,KTP,2.41,3.65,2.78,pinnacle
+Finland - Veikkausliiga,2025-10-18 14:00:00,IFK Mariehamn,AC Oulu,3.35,3.65,2.09,pinnacle
 Finland - Veikkausliiga,2025-10-18 14:00:00,VPS,Jaro,2.05,3.77,3.37,pinnacle
-Finland - Veikkausliiga,2025-10-16 15:00:00,Ilves,KuPS,2.0,4.09,3.27,pinnacle
+Finland - Veikkausliiga,2025-10-16 15:00:00,Ilves,KuPS,2.05,3.96,3.33,pinnacle
 Finland - Veikkausliiga,2025-10-19 13:00:00,Gnistan,SJK,3.5,4.26,1.877,pinnacle
-Denmark - Superliga,2025-10-20 17:00:00,Sonderjyske,Fredericia,1.751,4.02,4.27,pinnacle
-Denmark - Superliga,2025-10-19 14:00:00,Brondby,AGF,2.37,3.49,2.94,pinnacle
+Denmark - Superliga,2025-10-20 17:00:00,Sonderjyske,Fredericia,1.781,3.97,4.16,pinnacle
+Denmark - Superliga,2025-10-19 14:00:00,Brondby,AGF,2.32,3.51,2.99,pinnacle
 Denmark - Superliga,2025-10-19 12:00:00,FC Nordsjaelland,Randers,2.01,3.7,3.52,pinnacle
-Denmark - Superliga,2025-10-17 17:00:00,Silkeborg,FC Copenhagen,5.43,4.24,1.574,pinnacle
+Denmark - Superliga,2025-10-17 17:00:00,Silkeborg,FC Copenhagen,5.46,4.17,1.578,pinnacle
 Denmark - Superliga,2025-10-19 16:00:00,Midtjylland,Vejle,1.398,5.03,6.97,pinnacle
-Denmark - Superliga,2025-10-19 12:00:00,Viborg,Odense BK,2.04,3.66,3.46,pinnacle
+Denmark - Superliga,2025-10-19 12:00:00,Viborg,Odense BK,2.04,3.68,3.46,pinnacle
 Italy - Serie B,2025-10-18 15:15:00,Juve Stabia,Avellino,2.08,3.19,3.89,pinnacle
 Germany - Bundesliga 2,2025-10-19 11:30:00,Nurnberg,Holstein Kiel,2.53,3.61,2.69,pinnacle
-Germany - Bundesliga 2,2025-10-18 11:00:00,Preussen Munster,Dynamo Dresden,2.3,3.8,2.88,pinnacle
-Germany - Bundesliga 2,2025-10-18 11:00:00,Karlsruher,Kaiserslautern,2.54,3.6,2.68,pinnacle
-Germany - Bundesliga 2,2025-10-18 11:00:00,Paderborn,Arminia Bielefeld,1.8,3.56,4.74,pinnacle
-Germany - Bundesliga 2,2025-10-17 16:30:00,Fortuna Dusseldorf,Eintracht Braunschweig,1.909,3.82,3.84,pinnacle
-Germany - Bundesliga 2,2025-10-19 11:30:00,Darmstadt,FC Magdeburg,1.862,3.62,4.28,pinnacle
-Germany - Bundesliga 2,2025-10-18 18:30:00,Bochum,Hertha BSC,2.42,3.31,3.04,pinnacle
+Germany - Bundesliga 2,2025-10-18 11:00:00,Preussen Munster,Dynamo Dresden,2.3,3.78,2.89,pinnacle
+Germany - Bundesliga 2,2025-10-18 11:00:00,Karlsruher,Kaiserslautern,2.53,3.59,2.69,pinnacle
+Germany - Bundesliga 2,2025-10-18 11:00:00,Paderborn,Arminia Bielefeld,1.813,3.56,4.66,pinnacle
+Germany - Bundesliga 2,2025-10-17 16:30:00,Fortuna Dusseldorf,Eintracht Braunschweig,1.84,3.88,4.06,pinnacle
+Germany - Bundesliga 2,2025-10-19 11:30:00,Darmstadt,FC Magdeburg,1.819,3.66,4.43,pinnacle
+Germany - Bundesliga 2,2025-10-18 18:30:00,Bochum,Hertha BSC,2.52,3.29,2.91,pinnacle
 Germany - Bundesliga 3,2025-10-18 14:30:00,Rot-Weiss Essen,Viktoria Koln,1.917,3.69,3.71,pinnacle
 Germany - Bundesliga 3,2025-10-18 12:00:00,Alemannia Aachen,Ingolstadt,2.26,3.54,2.98,pinnacle
 Germany - Bundesliga 3,2025-10-18 12:00:00,Hansa Rostock,Wehen Wiesbaden,2.08,3.66,3.26,pinnacle
 Germany - Bundesliga 3,2025-10-17 17:00:00,Erzgebirge Aue,SV Waldhof Mannheim 07,2.37,3.53,2.82,pinnacle
 Germany - Bundesliga 3,2025-10-18 12:00:00,Saarbrucken,SC Verl,2.07,4.13,2.96,pinnacle
-Germany - Bundesliga 3,2025-10-18 12:00:00,Stuttgart II,Schweinfurt 05,1.892,3.95,3.55,pinnacle
-Italy - Serie B,2025-10-18 13:00:00,Mantova,Sudtirol,2.89,3.27,2.52,pinnacle
+Germany - Bundesliga 3,2025-10-18 12:00:00,Stuttgart II,Schweinfurt 05,1.862,3.98,3.63,pinnacle
+Italy - Serie B,2025-10-18 13:00:00,Mantova,Sudtirol,2.77,3.28,2.61,pinnacle
 Italy - Serie B,2025-10-18 13:00:00,Frosinone,Monza,2.62,3.24,2.79,pinnacle
-Italy - Serie B,2025-10-18 13:00:00,Reggiana,Bari,2.78,3.09,2.73,pinnacle
-Italy - Serie B,2025-10-17 18:30:00,Virtus Entella,Sampdoria,2.55,2.9,3.21,pinnacle
-Italy - Serie B,2025-10-18 13:00:00,Pescara,Carrarese,3.01,3.14,2.51,pinnacle
-Germany - Bundesliga 2,2025-10-19 11:30:00,Elversberg,Greuther Furth,1.613,4.37,4.98,pinnacle
-Germany - Bundesliga 2,2025-10-17 16:30:00,Hannover 96,Schalke 04,1.877,3.87,3.92,pinnacle
-Germany - Bundesliga 3,2025-10-18 12:00:00,Osnabruck,Hoffenheim II,1.847,4.02,3.66,pinnacle
+Italy - Serie B,2025-10-18 13:00:00,Reggiana,Bari,2.86,2.92,2.8,pinnacle
+Italy - Serie B,2025-10-17 18:30:00,Virtus Entella,Sampdoria,2.58,2.88,3.18,pinnacle
+Italy - Serie B,2025-10-18 13:00:00,Pescara,Carrarese,3.11,3.13,2.45,pinnacle
+Germany - Bundesliga 2,2025-10-19 11:30:00,Elversberg,Greuther Furth,1.574,4.47,5.24,pinnacle
+Germany - Bundesliga 2,2025-10-17 16:30:00,Hannover 96,Schalke 04,1.877,3.88,3.9,pinnacle
+Germany - Bundesliga 3,2025-10-18 12:00:00,Osnabruck,Hoffenheim II,1.869,3.99,3.59,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,FC Seoul,Pohang Steelers,2.14,3.41,3.46,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,Daegu FC,Gangwon FC,3.09,3.62,2.22,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,Daejeon Citizen,Jeju United,1.9,3.68,3.92,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,Anyang,Gimcheon Sangmu,3.17,3.63,2.18,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,Ulsan HD,Gwangju FC,1.925,3.44,4.12,pinnacle
 Korea Republic - K League 1,2025-10-18 05:00:00,Jeonbuk Motors,Suwon FC,1.694,4.21,4.39,pinnacle
-Sweden - Allsvenskan,2025-10-20 17:00:00,Degerfors,Halmstads,1.934,3.56,3.84,pinnacle
-Sweden - Allsvenskan,2025-10-18 15:30:00,Hacken,Sirius,2.11,3.93,3.06,pinnacle
+Sweden - Allsvenskan,2025-10-20 17:00:00,Degerfors,Halmstads,2.03,3.48,3.63,pinnacle
+Sweden - Allsvenskan,2025-10-18 15:30:00,Hacken,Sirius,2.07,3.93,3.12,pinnacle
 Sweden - Allsvenskan,2025-10-19 14:30:00,Varnamo,Brommapojkarna,2.59,3.7,2.51,pinnacle
-Sweden - Allsvenskan,2025-10-19 14:30:00,Elfsborg,Osters,1.84,4.06,3.72,pinnacle
+Sweden - Allsvenskan,2025-10-19 14:30:00,Elfsborg,Osters,1.862,4.06,3.64,pinnacle
 Sweden - Allsvenskan,2025-10-18 13:00:00,Norrkoping,Malmo,4.67,4.02,1.671,pinnacle
 Sweden - Allsvenskan,2025-10-20 17:10:00,IFK Goteborg,Mjallby,2.55,3.47,2.66,pinnacle
 Sweden - Allsvenskan,2025-10-19 12:00:00,GAIS,Djurgardens,2.32,3.27,3.14,pinnacle
-Sweden - Allsvenskan,2025-10-19 12:00:00,Hammarby,AIK,1.641,3.85,5.2,pinnacle
+Sweden - Allsvenskan,2025-10-19 12:00:00,Hammarby,AIK,1.645,3.79,5.26,pinnacle
 Japan - J League,2025-10-18 05:00:00,Kawasaki Frontale,Shimizu S-Pulse,1.68,4.23,4.61,pinnacle
-Japan - J League,2025-10-18 05:00:00,Tokyo Verdy,Albirex Niigata,2.16,3.18,3.73,pinnacle
+Japan - J League,2025-10-18 05:00:00,Tokyo Verdy,Albirex Niigata,2.17,3.19,3.69,pinnacle
 Japan - J League,2025-10-18 05:00:00,Yokohama F. Marinos,Urawa Red Diamonds,3.08,3.52,2.3,pinnacle
-Japan - J League,2025-10-17 10:00:00,Vissel Kobe,Kashima Antlers,2.01,3.37,3.96,pinnacle
+Japan - J League,2025-10-17 10:00:00,Vissel Kobe,Kashima Antlers,2.0,3.38,4.01,pinnacle
 Japan - J League,2025-10-18 05:00:00,Gamba Osaka,Kashiwa Reysol,2.55,3.45,2.76,pinnacle
 Japan - J League,2025-10-18 05:00:00,Yokohama FC,Nagoya Grampus,2.92,2.99,2.73,pinnacle
 Japan - J League,2025-10-19 06:00:00,Shonan Bellmare,Kyoto Sanga,3.84,3.91,1.884,pinnacle
 Japan - J League,2025-10-18 05:00:00,Machida Zelvia,Avispa Fukuoka,1.684,3.78,5.23,pinnacle
-Japan - J League,2025-10-17 10:00:00,Sanfrecce Hiroshima,FC Tokyo,1.537,4.27,6.06,pinnacle
+Japan - J League,2025-10-17 10:00:00,Sanfrecce Hiroshima,FC Tokyo,1.537,4.28,6.04,pinnacle
 Japan - J League,2025-10-18 05:00:00,Fagiano Okayama,Cerezo Osaka,3.23,3.46,2.24,pinnacle
-Scotland - Premiership,2025-10-18 16:45:00,Kilmarnock,Hearts,4.5,3.71,1.781,pinnacle
+Scotland - Premiership,2025-10-18 16:45:00,Kilmarnock,Hearts,4.52,3.66,1.787,pinnacle
 Scotland - Premiership,2025-10-18 14:00:00,Hibernian,Livingston,1.523,4.42,5.78,pinnacle
 Scotland - Premiership,2025-10-18 14:00:00,Rangers,Dundee United,1.395,5.96,5.79,pinnacle
 Portugal - Primeira Liga,2025-10-24 19:15:00,Alverca,Gil Vicente,2.96,3.04,2.62,pinnacle
@@ -203,60 +194,60 @@ Norway - Eliteserien,2025-10-19 15:00:00,KFUM Oslo,Kristiansund,1.671,3.85,5.23,
 Norway - Eliteserien,2025-10-19 15:00:00,Ham-Kam,Valerenga,2.5,3.68,2.69,pinnacle
 Norway - Eliteserien,2025-10-18 12:00:00,Sarpsborg 08,Bodo Glimt,5.41,4.89,1.512,pinnacle
 Norway - Eliteserien,2025-10-19 15:00:00,Molde,Sandefjord,1.826,4.06,3.93,pinnacle
-Scotland - Premiership,2025-10-18 14:00:00,Motherwell,Falkirk,1.98,3.68,3.65,pinnacle
-Scotland - Premiership,2025-10-19 11:00:00,Dundee,Celtic,11.36,6.33,1.225,pinnacle
+Scotland - Premiership,2025-10-18 14:00:00,Motherwell,Falkirk,1.943,3.73,3.7,pinnacle
+Scotland - Premiership,2025-10-19 11:00:00,Dundee,Celtic,11.81,6.48,1.215,pinnacle
 Scotland - Premiership,2025-10-18 14:00:00,St Mirren,Aberdeen,2.44,3.42,2.89,pinnacle
 Norway - Eliteserien,2025-10-18 16:00:00,Brann,Haugesund,1.092,12.09,20.46,pinnacle
-Norway - Eliteserien,2025-10-19 12:30:00,Tromso,Viking,2.44,3.79,2.7,pinnacle
+Norway - Eliteserien,2025-10-19 12:30:00,Tromso,Viking,2.44,3.8,2.68,pinnacle
 Norway - Eliteserien,2025-10-19 17:15:00,Stromsgodset,Fredrikstad,2.34,3.56,2.98,pinnacle
 Norway - Eliteserien,2025-10-18 14:00:00,Bryne,Rosenborg,3.21,3.7,2.16,pinnacle
-Italy - Serie B,2025-10-18 17:30:00,Spezia,Cesena,2.16,3.32,3.49,pinnacle
-USA - Major League Soccer,2025-10-19 01:00:00,Vancouver Whitecaps,FC Dallas,1.537,4.55,5.37,pinnacle
+Italy - Serie B,2025-10-18 17:30:00,Spezia,Cesena,2.06,3.36,3.74,pinnacle
+USA - Major League Soccer,2025-10-19 01:00:00,Vancouver Whitecaps,FC Dallas,1.502,4.66,5.66,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,Atlanta United,D.C. United,1.917,3.96,3.59,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,Nashville SC,Inter Miami,2.3,3.83,2.83,pinnacle
-USA - Major League Soccer,2025-10-19 01:00:00,St Louis City SC,Real Salt Lake,2.41,3.88,2.65,pinnacle
+USA - Major League Soccer,2025-10-19 01:00:00,St Louis City SC,Real Salt Lake,2.41,3.87,2.65,pinnacle
 USA - Major League Soccer,2025-10-19 01:00:00,San Jose Earthquakes,Austin FC,1.84,4.08,3.77,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,Columbus Crew,New York Red Bulls,1.564,4.1,5.77,pinnacle
 USA - Major League Soccer,2025-10-19 01:00:00,Portland Timbers,San Diego FC,2.69,3.64,2.48,pinnacle
-USA - Major League Soccer,2025-10-19 01:00:00,Sporting Kansas City,Houston Dynamo,2.55,3.71,2.57,pinnacle
-USA - Major League Soccer,2025-10-18 22:00:00,New England Revolution,Chicago Fire,2.89,3.85,2.25,pinnacle
+USA - Major League Soccer,2025-10-19 01:00:00,Sporting Kansas City,Houston Dynamo,2.52,3.71,2.61,pinnacle
+USA - Major League Soccer,2025-10-18 22:00:00,New England Revolution,Chicago Fire,2.86,3.85,2.27,pinnacle
 USA - Major League Soccer,2025-10-19 01:00:00,Colorado Rapids,Los Angeles FC,3.18,4.1,2.03,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,Charlotte FC,Philadelphia Union,2.45,3.75,2.67,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,FC Cincinnati,CF Montreal,1.531,4.86,5.06,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,Toronto FC,Orlando City,3.49,4.14,1.909,pinnacle
 USA - Major League Soccer,2025-10-19 01:00:00,Los Angeles Galaxy,Minnesota United,2.59,3.67,2.56,pinnacle
 USA - Major League Soccer,2025-10-18 22:00:00,New York City,Seattle Sounders,2.12,3.67,3.26,pinnacle
-China - Super League,2025-10-18 08:00:00,Shenzhen Peng City,Beijing Guoan,3.81,4.09,1.813,pinnacle
-China - Super League,2025-10-18 11:35:00,Zhejiang,Shandong Taishan,2.56,3.7,2.54,pinnacle
+China - Super League,2025-10-18 08:00:00,Shenzhen Peng City,Beijing Guoan,4.42,4.45,1.636,pinnacle
+China - Super League,2025-10-18 11:35:00,Zhejiang,Shandong Taishan,2.56,3.72,2.53,pinnacle
 China - Super League,2025-10-18 12:00:00,Yunnan Yukun,Tianjin Jinmen Tiger,1.877,3.96,3.68,pinnacle
-China - Super League,2025-10-17 10:00:00,Qingdao Hainiu,Shanghai Port,5.68,4.88,1.467,pinnacle
-China - Super League,2025-10-17 12:00:00,Qingdao West Coast,Shanghai Shenhua,5.96,4.51,1.485,pinnacle
-Netherlands - Eredivisie,2025-10-19 12:30:00,Groningen,Sparta Rotterdam,1.84,3.65,4.26,pinnacle
-Netherlands - Eredivisie,2025-10-18 14:30:00,NEC Nijmegen,FC Twente,2.4,3.74,2.74,pinnacle
-Netherlands - Eredivisie,2025-10-19 14:45:00,Heracles Almelo,Feyenoord,7.52,5.47,1.348,pinnacle
+China - Super League,2025-10-17 10:00:00,Qingdao Hainiu,Shanghai Port,5.33,4.76,1.505,pinnacle
+China - Super League,2025-10-17 12:00:00,Qingdao West Coast,Shanghai Shenhua,6.51,4.49,1.456,pinnacle
+Netherlands - Eredivisie,2025-10-19 12:30:00,Groningen,Sparta Rotterdam,1.869,3.6,4.17,pinnacle
+Netherlands - Eredivisie,2025-10-18 14:30:00,NEC Nijmegen,FC Twente,2.39,3.79,2.73,pinnacle
+Netherlands - Eredivisie,2025-10-19 14:45:00,Heracles Almelo,Feyenoord,7.5,5.44,1.35,pinnacle
 Netherlands - Eredivisie,2025-10-19 12:30:00,Excelsior,Fortuna Sittard,2.25,3.65,3.02,pinnacle
 Netherlands - Eredivisie,2025-10-18 16:45:00,FC Utrecht,Volendam,1.378,5.14,7.26,pinnacle
 Netherlands - Eredivisie,2025-10-19 10:15:00,Telstar,Heerenveen,2.77,3.56,2.45,pinnacle
 Netherlands - Eredivisie,2025-10-18 19:00:00,Ajax,AZ Alkmaar,1.952,3.86,3.55,pinnacle
-Netherlands - Eredivisie,2025-10-18 19:00:00,NAC Breda,PEC Zwolle,2.12,3.62,3.3,pinnacle
-Netherlands - Eredivisie,2025-10-18 16:45:00,PSV,Go Ahead Eagles,1.235,7.87,7.93,pinnacle
-China - Super League,2025-10-17 11:35:00,Chengdu Rongcheng,Meizhou Hakka,1.139,8.53,14.47,pinnacle
-Mexico - Liga MX,2025-10-18 23:00:00,FC Juarez,Pachuca,2.86,3.29,2.53,pinnacle
+Netherlands - Eredivisie,2025-10-18 19:00:00,NAC Breda,PEC Zwolle,2.12,3.62,3.31,pinnacle
+Netherlands - Eredivisie,2025-10-18 16:45:00,PSV,Go Ahead Eagles,1.234,7.88,7.94,pinnacle
+China - Super League,2025-10-17 11:35:00,Chengdu Rongcheng,Meizhou Hakka,1.108,9.58,18.35,pinnacle
+Mexico - Liga MX,2025-10-18 23:00:00,FC Juarez,Pachuca,2.71,3.3,2.65,pinnacle
 Mexico - Liga MX,2025-10-18 23:00:00,Santos Laguna,Club Leon,2.86,3.63,2.35,pinnacle
-Mexico - Liga MX,2025-10-18 01:00:00,Puebla,Club Tijuana,2.76,3.66,2.42,pinnacle
-Mexico - Liga MX,2025-10-18 03:00:00,Atletico San Luis,Atlas,1.833,4.0,3.88,pinnacle
-Mexico - Liga MX,2025-10-19 01:00:00,Monterrey,Pumas UNAM,1.729,3.83,4.66,pinnacle
+Mexico - Liga MX,2025-10-18 01:00:00,Puebla,Club Tijuana,2.95,3.66,2.28,pinnacle
+Mexico - Liga MX,2025-10-18 03:00:00,Atletico San Luis,Atlas,1.892,3.93,3.72,pinnacle
+Mexico - Liga MX,2025-10-19 01:00:00,Monterrey,Pumas UNAM,1.684,3.89,4.9,pinnacle
 Mexico - Liga MX,2025-10-18 03:00:00,Tigres UANL,Necaxa,1.546,4.39,5.52,pinnacle
 Mexico - Liga MX,2025-10-19 01:07:00,Chivas Guadalajara,Mazatlan,1.543,4.34,5.63,pinnacle
 Mexico - Liga MX,2025-10-18 23:00:00,Deportivo Toluca,Queretaro,1.196,7.28,11.34,pinnacle
-Mexico - Liga MX,2025-10-19 03:05:00,Cruz Azul,Club America,2.48,3.61,2.71,pinnacle
-Turkey - Super League,2025-10-19 14:00:00,Gaziantep,Antalyaspor,1.952,3.55,3.89,pinnacle
+Mexico - Liga MX,2025-10-19 03:05:00,Cruz Azul,Club America,2.57,3.54,2.64,pinnacle
+Turkey - Super League,2025-10-19 14:00:00,Gaziantep,Antalyaspor,1.917,3.58,3.98,pinnacle
 Turkey - Super League,2025-10-18 11:30:00,Konyaspor,Kocaelispor,1.934,3.54,3.95,pinnacle
-Turkey - Super League,2025-10-20 17:00:00,Eyupspor,Kasimpasa,2.3,3.37,3.14,pinnacle
-Turkey - Super League,2025-10-18 14:00:00,Besiktas,Genclerbirligi,1.259,6.05,10.25,pinnacle
+Turkey - Super League,2025-10-20 17:00:00,Eyupspor,Kasimpasa,2.36,3.34,3.07,pinnacle
+Turkey - Super League,2025-10-18 14:00:00,Besiktas,Genclerbirligi,1.248,6.08,10.31,pinnacle
 Turkey - Super League,2025-10-19 14:00:00,Alanyaspor,Goztepe,2.91,3.23,2.52,pinnacle
-Turkey - Super League,2025-10-18 14:00:00,Caykur Rizespor,Trabzonspor,2.93,3.52,2.36,pinnacle
-Turkey - Super League,2025-10-19 11:30:00,Kayserispor,Samsunspor,2.99,3.39,2.38,pinnacle
+Turkey - Super League,2025-10-18 14:00:00,Caykur Rizespor,Trabzonspor,2.92,3.55,2.35,pinnacle
+Turkey - Super League,2025-10-19 11:30:00,Kayserispor,Samsunspor,3.05,3.4,2.34,pinnacle
 Turkey - Super League,2025-10-18 17:00:00,Istanbul Basaksehir,Galatasaray,5.25,4.52,1.552,pinnacle
 Turkey - Super League,2025-10-19 17:00:00,Fenerbahce,Karagumruk,1.161,7.98,13.63,pinnacle
 Saudi Arabia - Pro League,2025-10-18 15:15:00,Al-Akhdoud,Al-Hazem,2.08,3.74,3.14,pinnacle
@@ -265,8 +256,8 @@ Saudi Arabia - Pro League,2025-10-17 15:05:00,Al-Fayha,Al-Ittihad,3.7,4.43,1.74,
 Saudi Arabia - Pro League,2025-10-17 18:00:00,Al-Ahli,Al-Shabab,1.487,4.48,5.59,pinnacle
 Saudi Arabia - Pro League,2025-10-17 18:00:00,Al-Ettifaq,Al-Hilal,6.39,5.09,1.383,pinnacle
 England - Premier League,2025-10-25 14:00:00,Newcastle United,Fulham,1.641,3.89,5.3,pinnacle
-England - Premier League,2025-10-26 16:30:00,Everton,Tottenham Hotspur,2.46,3.45,2.84,pinnacle
-England - Premier League,2025-10-25 19:00:00,Brentford,Liverpool,4.41,4.37,1.671,pinnacle
+England - Premier League,2025-10-26 16:30:00,Everton,Tottenham Hotspur,2.43,3.45,2.87,pinnacle
+England - Premier League,2025-10-25 19:00:00,Brentford,Liverpool,4.44,4.4,1.657,pinnacle
 England - Premier League,2025-10-25 14:00:00,Chelsea,Sunderland,1.429,4.66,7.0,pinnacle
 England - Premier League,2025-10-26 14:00:00,Wolverhampton,Burnley,1.934,3.43,4.11,pinnacle
 England - Premier League,2025-10-26 14:00:00,Arsenal,Crystal Palace,1.448,4.46,7.02,pinnacle
@@ -278,13 +269,13 @@ Germany - Bundesliga,2025-10-25 13:30:00,Hoffenheim,Heidenheim,1.602,4.34,4.96,p
 Germany - Bundesliga,2025-10-25 13:30:00,Eintracht Frankfurt,St. Pauli,1.775,3.99,4.17,pinnacle
 Germany - Bundesliga,2025-10-24 18:30:00,Werder Bremen,Union Berlin,2.05,3.66,3.45,pinnacle
 Germany - Bundesliga,2025-10-25 13:30:00,Hamburger SV,Wolfsburg,2.59,3.66,2.56,pinnacle
-Germany - Bundesliga,2025-10-25 16:30:00,Borussia Dortmund,FC Koln,1.546,4.38,5.52,pinnacle
+Germany - Bundesliga,2025-10-25 16:30:00,Borussia Dortmund,FC Koln,1.552,4.46,5.34,pinnacle
 Germany - Bundesliga,2025-10-25 13:30:00,Augsburg,RB Leipzig,3.32,4.02,1.99,pinnacle
 France - Ligue 1,2025-10-26 16:15:00,Rennes,Nice,2.25,3.45,3.16,pinnacle
 France - Ligue 1,2025-10-26 16:15:00,Angers,Lorient,2.71,3.2,2.72,pinnacle
 France - Ligue 1,2025-10-26 16:15:00,Auxerre,Le Havre,2.25,3.43,3.19,pinnacle
 France - Ligue 1,2025-10-26 19:45:00,Lyon,Strasbourg,1.869,3.74,4.01,pinnacle
-France - Ligue 1,2025-10-25 15:00:00,Brest,Paris Saint-Germain,5.67,4.7,1.5,pinnacle
+France - Ligue 1,2025-10-25 15:00:00,Brest,Paris Saint-Germain,6.09,4.82,1.458,pinnacle
 France - Ligue 1,2025-10-25 19:05:00,Lens,Marseille,2.9,3.5,2.38,pinnacle
 France - Ligue 1,2025-10-26 14:00:00,Lille,Metz,1.406,4.79,7.28,pinnacle
 France - Ligue 1,2025-10-24 18:45:00,Paris FC,Nantes,1.657,3.98,4.98,pinnacle
@@ -303,26 +294,26 @@ Italy - Serie A,2025-10-26 17:00:00,Fiorentina,Bologna,2.72,3.2,2.71,pinnacle
 Italy - Serie A,2025-10-26 19:45:00,Lazio,Juventus,3.06,3.24,2.42,pinnacle
 Italy - Serie A,2025-10-25 16:00:00,Napoli,Internazionale,2.66,3.14,2.82,pinnacle
 Spain - La Liga,2025-10-24 19:00:00,Real Sociedad,Sevilla,2.01,3.3,3.98,pinnacle
-Spain - La Liga,2025-10-26 17:30:00,Osasuna,Celta Vigo,2.53,3.23,2.9,pinnacle
+Spain - La Liga,2025-10-26 17:30:00,Osasuna,Celta Vigo,2.46,3.23,3.0,pinnacle
 Spain - La Liga,2025-10-25 19:00:00,Valencia,Villarreal,3.06,3.43,2.32,pinnacle
-Spain - La Liga,2025-10-26 20:00:00,Rayo Vallecano,Alaves,1.952,3.25,4.32,pinnacle
+Spain - La Liga,2025-10-26 20:00:00,Rayo Vallecano,Alaves,2.03,3.14,4.18,pinnacle
 Spain - La Liga,2025-10-26 15:15:00,Real Madrid,Barcelona,2.15,3.74,3.14,pinnacle
 Spain - La Liga,2025-10-25 14:15:00,Espanyol,Elche,2.04,3.35,3.82,pinnacle
 Spain - La Liga,2025-10-25 12:00:00,Girona,Real Oviedo,1.892,3.32,4.47,pinnacle
-Spain - La Liga,2025-10-26 13:00:00,Mallorca,Levante,2.07,3.35,3.72,pinnacle
+Spain - La Liga,2025-10-26 13:00:00,Mallorca,Levante,2.15,3.25,3.6,pinnacle
 Spain - La Liga,2025-10-25 16:30:00,Athletic Bilbao,Getafe,1.699,3.62,5.26,pinnacle
 Spain - La Liga,2025-10-27 20:00:00,Real Betis,Atletico Madrid,3.07,3.71,2.2,pinnacle
-Saudi Arabia - Pro League,2025-10-18 18:00:00,Al-Nassr,Al-Fateh,1.187,5.86,9.07,pinnacle
-France - Ligue 1,2025-10-19 18:45:00,Nantes,Lille,4.37,3.8,1.84,pinnacle
+Saudi Arabia - Pro League,2025-10-18 18:00:00,Al-Nassr,Al-Fateh,1.181,5.97,9.18,pinnacle
+France - Ligue 1,2025-10-19 18:45:00,Nantes,Lille,4.51,3.84,1.806,pinnacle
 Portugal - Primeira Liga,2025-10-25 19:30:00,Benfica,Arouca,1.173,7.66,12.92,pinnacle
 Portugal - Primeira Liga,2025-10-25 19:30:00,Estrela da Amadora,Rio Ave,2.62,3.22,2.8,pinnacle
-China - Super League,2025-10-19 07:30:00,Dalian Yingbo,Wuhan Three Towns,1.877,3.9,3.73,pinnacle
-Germany - Bundesliga 3,2025-10-19 11:30:00,SSV Ulm,Energie Cottbus,2.53,3.62,2.58,pinnacle
-China - Super League,2025-10-19 11:35:00,Henan Songshan Longmen,Changchun Yatai,1.625,4.5,4.49,pinnacle
-Italy - Serie B,2025-10-19 13:00:00,Palermo,Modena,2.23,3.14,3.53,pinnacle
+China - Super League,2025-10-19 07:30:00,Dalian Yingbo,Wuhan Three Towns,1.862,3.95,3.73,pinnacle
+Germany - Bundesliga 3,2025-10-19 11:30:00,SSV Ulm,Energie Cottbus,2.4,3.65,2.7,pinnacle
+China - Super League,2025-10-19 11:35:00,Henan Songshan Longmen,Changchun Yatai,1.657,4.31,4.45,pinnacle
+Italy - Serie B,2025-10-19 13:00:00,Palermo,Modena,2.11,3.15,3.84,pinnacle
 Germany - Bundesliga 3,2025-10-19 14:30:00,1860 Munich,Duisburg,2.19,3.4,3.21,pinnacle
-Saudi Arabia - Pro League,2025-10-19 14:45:00,Al-Khaleej,Al-Riyadh,1.847,3.6,4.0,pinnacle
-Saudi Arabia - Pro League,2025-10-19 15:10:00,Al-Taawoun,Damac FC,1.833,3.6,4.06,pinnacle
+Saudi Arabia - Pro League,2025-10-19 14:45:00,Al-Khaleej,Al-Riyadh,1.813,3.66,4.07,pinnacle
+Saudi Arabia - Pro League,2025-10-19 15:10:00,Al-Taawoun,Damac FC,1.769,3.67,4.3,pinnacle
 Italy - Serie B,2025-10-19 15:15:00,Empoli,Venezia,2.87,3.08,2.66,pinnacle
 Portugal - Primeira Liga,2025-10-26 15:30:00,Estoril,Nacional da Madeira,2.19,3.5,3.24,pinnacle
 Portugal - Primeira Liga,2025-10-26 15:30:00,Famalicao,Vitoria Guimaraes,1.952,3.42,4.06,pinnacle
@@ -331,27 +322,26 @@ Germany - Bundesliga 3,2025-10-19 17:30:00,Havelse,Jahn Regensburg,3.0,3.69,2.19
 Portugal - Primeira Liga,2025-10-26 18:00:00,Tondela,Sporting CP,9.58,6.0,1.262,pinnacle
 Saudi Arabia - Pro League,2025-10-19 18:00:00,Neom,Al-Quadisiya,2.45,3.77,2.54,pinnacle
 Portugal - Primeira Liga,2025-10-26 20:30:00,Braga,Casa Pia,1.403,4.55,8.01,pinnacle
-Costa Rica - Primera Division,2025-10-16 02:00:00,CS Cartagines,Guadalupe,1.552,4.17,5.27,pinnacle
-Costa Rica - Primera Division,2025-10-17 02:00:00,Herediano,Alajuelense,2.42,3.09,3.04,pinnacle
-Costa Rica - Primera Division,2025-10-15 22:30:00,Sporting San Jose FC,Municipal Perez Zeledon,1.847,3.68,3.88,pinnacle
-Costa Rica - Primera Division,2025-10-15 02:00:00,Municipal Liberia,Puntarenas,1.806,3.52,4.63,pinnacle
-Costa Rica - Primera Division,2025-10-16 01:30:00,AD San Carlos,Deportivo Saprissa,4.12,3.78,1.775,pinnacle
-Austria - Bundesliga,2025-10-18 15:00:00,Wolfsberger AC,SV Ried,1.847,3.67,4.19,pinnacle
+Costa Rica - Primera Division,2025-10-16 02:00:00,CS Cartagines,Guadalupe,1.578,4.15,5.52,pinnacle
+Costa Rica - Primera Division,2025-10-17 02:00:00,Herediano,Alajuelense,2.65,2.88,2.94,pinnacle
+Costa Rica - Primera Division,2025-10-15 22:30:00,Sporting San Jose FC,Municipal Perez Zeledon,1.793,3.69,4.46,pinnacle
+Costa Rica - Primera Division,2025-10-16 01:30:00,AD San Carlos,Deportivo Saprissa,4.56,3.93,1.724,pinnacle
+Austria - Bundesliga,2025-10-18 15:00:00,Wolfsberger AC,SV Ried,1.847,3.68,4.18,pinnacle
 Austria - Bundesliga,2025-10-18 15:00:00,Grazer AK,Hartberg,2.61,3.17,2.85,pinnacle
-Austria - Bundesliga,2025-10-19 15:00:00,Rapid Vienna,LASK Linz,1.757,3.99,4.26,pinnacle
-Poland - Ekstraklasa,2025-10-17 18:30:00,Widzew Lodz,Radomiak Radom,1.826,3.82,4.01,pinnacle
-Poland - Ekstraklasa,2025-10-17 16:00:00,Motor Lublin,GKS Katowice,2.29,3.62,2.93,pinnacle
-Poland - Ekstraklasa,2025-10-18 15:30:00,Jagiellonia Bialystok,Arka Gdynia,1.537,4.27,5.61,pinnacle
-Poland - Ekstraklasa,2025-10-19 10:15:00,Piast Gliwice,Lechia Gdansk,2.04,3.48,3.58,pinnacle
-Poland - Ekstraklasa,2025-10-18 18:15:00,Cracovia Krakow,Rakow Czestochowa,3.31,3.19,2.28,pinnacle
+Austria - Bundesliga,2025-10-19 15:00:00,Rapid Vienna,LASK Linz,1.763,3.96,4.26,pinnacle
+Poland - Ekstraklasa,2025-10-17 18:30:00,Widzew Lodz,Radomiak Radom,1.952,3.58,3.77,pinnacle
+Poland - Ekstraklasa,2025-10-17 16:00:00,Motor Lublin,GKS Katowice,2.47,3.57,2.7,pinnacle
+Poland - Ekstraklasa,2025-10-18 15:30:00,Jagiellonia Bialystok,Arka Gdynia,1.641,4.02,4.93,pinnacle
+Poland - Ekstraklasa,2025-10-19 10:15:00,Piast Gliwice,Lechia Gdansk,2.19,3.36,3.33,pinnacle
+Poland - Ekstraklasa,2025-10-18 18:15:00,Cracovia Krakow,Rakow Czestochowa,3.31,3.26,2.24,pinnacle
 Austria - Bundesliga,2025-10-19 12:30:00,BW Linz,Sturm Graz,4.25,3.7,1.826,pinnacle
 Austria - Bundesliga,2025-10-18 15:00:00,WSG Tirol,Austria Vienna,3.82,3.72,1.917,pinnacle
 Austria - Bundesliga,2025-10-19 12:30:00,Salzburg,SCR Altach,1.628,4.29,4.81,pinnacle
 Switzerland - Super League,2025-10-18 16:00:00,Basel,Winterthur,1.257,6.59,8.58,pinnacle
 Switzerland - Super League,2025-10-19 12:00:00,Grasshopper Club Zurich,Sion,2.84,3.33,2.52,pinnacle
 Poland - Ekstraklasa,2025-10-19 12:45:00,Lech Poznan,Pogon Szczecin,1.724,4.11,4.23,pinnacle
-Poland - Ekstraklasa,2025-10-19 15:30:00,Zaglebie Lubin,Legia Warsaw,3.77,3.95,1.847,pinnacle
-Poland - Ekstraklasa,2025-10-18 12:45:00,Korona Kielce,Gornik Zabrze,2.71,3.16,2.71,pinnacle
+Poland - Ekstraklasa,2025-10-19 15:30:00,Zaglebie Lubin,Legia Warsaw,3.79,3.96,1.847,pinnacle
+Poland - Ekstraklasa,2025-10-18 12:45:00,Korona Kielce,Gornik Zabrze,2.66,3.29,2.67,pinnacle
 Belgium - Pro League,2025-10-17 18:45:00,Standard Liege,Royal Antwerp,2.24,3.34,3.28,pinnacle
 Belgium - Pro League,2025-10-18 18:45:00,Union Saint-Gilloise,Charleroi,1.366,4.83,8.44,pinnacle
 Belgium - Pro League,2025-10-18 16:15:00,Oud-Heverlee Leuven,Club Brugge,5.78,4.41,1.523,pinnacle
@@ -361,313 +351,278 @@ Switzerland - Super League,2025-10-19 14:30:00,FC Luzern,Lausanne-Sport,2.37,3.5
 Switzerland - Super League,2025-10-18 16:00:00,Thun,Servette,2.24,3.76,2.96,pinnacle
 Belgium - Pro League,2025-10-19 16:30:00,Sint Truidense,Anderlecht,3.01,3.52,2.31,pinnacle
 Belgium - Pro League,2025-10-19 17:15:00,Zulte Waregem,Gent,2.6,3.59,2.59,pinnacle
-Belgium - Pro League,2025-10-18 14:00:00,RAAL La Louviere,KVC Westerlo,2.73,3.43,2.55,pinnacle
-Belgium - Pro League,2025-10-19 14:00:00,Dender,Mechelen,2.84,3.37,2.49,pinnacle
+Belgium - Pro League,2025-10-18 14:00:00,RAAL La Louviere,KVC Westerlo,2.64,3.43,2.64,pinnacle
+Belgium - Pro League,2025-10-19 14:00:00,Dender,Mechelen,2.85,3.34,2.5,pinnacle
 Belgium - Pro League,2025-10-19 11:30:00,Cercle Brugge,Genk,3.1,3.61,2.22,pinnacle
-Poland - Ekstraklasa,2025-10-20 17:00:00,Wisla Plock,Nieciecza,1.917,3.56,3.92,pinnacle
+Poland - Ekstraklasa,2025-10-20 17:00:00,Wisla Plock,Nieciecza,1.917,3.52,3.95,pinnacle
 Portugal - Primeira Liga,2025-10-27 20:15:00,Moreirense,Porto,9.42,5.18,1.319,pinnacle
-Peru - Liga 1,2025-10-14 23:00:00,FBC Melgar,Alianza Universidad,1.309,5.14,8.46,pinnacle
-Colombia - Primera A,2025-10-15 00:30:00,Atletico Nacional,Deportivo Cali,1.51,4.14,6.56,pinnacle
-Argentina - Liga Pro Reserves,2025-10-14 18:00:00,Instituto,Rosario Central,2.24,2.89,2.9,pinnacle
-England - Southern Premier League,2025-10-14 18:30:00,Wimborne Town,Yate Town,1.925,3.78,3.32,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Royston Town,Leiston,2.09,3.71,2.97,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Bromsgrove Sporting,Stamford,2.02,3.66,3.15,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Walton and Hersham,Havant and Waterlooville,1.9,4.12,3.15,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Bishops Stortford,Spalding United,2.59,3.5,2.42,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Bury Town,St Ives Town,2.55,3.43,2.5,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Alvechurch,Quorn,2.57,3.49,2.44,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Sholing,Gosport Borough,2.1,3.62,3.02,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Halesowen Town,Redditch United,1.84,3.86,3.54,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Broxburn Athletic,Gala Fairydean Rovers,1.68,4.27,3.9,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Hearts II,Berwick Rangers,2.56,3.99,2.26,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Albion Rovers,Bonnyrigg Rose,4.92,4.13,1.561,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Celtic II,Linlithgow Rose,3.75,4.1,1.735,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Bo'ness United,Clydebank,5.41,4.71,1.452,pinnacle
-Scotland - Football League,2025-10-14 18:45:00,Cowdenbeath,Cumbernauld Colts,2.48,3.73,2.42,pinnacle
-England - Isthmian Division 1 South,2025-10-14 18:45:00,Littlehampton,South Park,2.3,3.58,2.57,pinnacle
-England - Isthmian Division 1 South,2025-10-14 18:45:00,Hartley Wintney,Leatherhead,3.04,3.64,2.0,pinnacle
-England - Isthmian Division 1 South,2025-10-14 18:45:00,Binfield,Metropolitan Police,2.71,3.73,2.13,pinnacle
-England - Isthmian Division 1 North,2025-10-14 18:45:00,Mildenhall Town,Wroxham,2.31,3.37,2.66,pinnacle
-England - Isthmian Division 1 North,2025-10-14 18:45:00,Witham Town,Brightlingsea Regent,2.19,3.38,2.84,pinnacle
-England - Isthmian Division 1 North,2025-10-14 18:45:00,Concord Rangers,Heybridge Swifts,1.97,3.5,3.2,pinnacle
-England - Isthmian Division 1 North,2025-10-14 18:45:00,Waltham Abbey,Tilbury,1.564,4.08,4.49,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Basingstoke Town,Chertsey Town,2.19,3.64,2.82,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Uxbridge,Hungerford Town,2.37,3.56,2.63,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Plymouth Parkway,Taunton Town,2.73,3.76,2.21,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Sudbury,Real Bedford,3.5,4.04,1.813,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Stratford Town,Worcester City,2.26,3.85,2.61,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Poole Town,Dorchester Town,2.16,3.61,2.91,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Hanwell Town,Farnham Town,3.08,3.96,1.97,pinnacle
-FIFA - World Cup Qualifiers Africa,2025-10-14 19:00:00,Ivory Coast,Kenya,1.084,9.36,42.3,pinnacle
-Argentina - Liga Pro Reserves,2025-10-14 22:00:00,River Plate,Gimnasia La Plata,1.657,3.66,5.15,pinnacle
-Brazil - Serie A,2025-10-15 22:00:00,Palmeiras,Bragantino,1.349,5.15,8.63,pinnacle
-Brazil - Serie A,2025-10-15 22:30:00,Botafogo FR RJ,Flamengo,4.17,3.23,2.02,pinnacle
-Brazil - Serie B,2025-10-14 22:30:00,Chapecoense,Botafogo SP,1.609,3.96,5.9,pinnacle
-Brazil - Serie B,2025-10-14 22:30:00,Paysandu,Remo,2.69,3.13,2.88,pinnacle
-Brazil - Serie A,2025-10-15 23:00:00,Sport Recife,Ceara,2.45,3.15,3.15,pinnacle
-Brazil - Serie A,2025-10-15 23:00:00,Mirassol,Internacional,2.15,3.38,3.53,pinnacle
-Colombia - Primera A,2025-10-15 23:20:00,Deportivo Pereira,Millonarios,2.4,3.12,3.04,pinnacle
-Brazil - Serie B,2025-10-15 00:30:00,Athletico Paranaense,Avai,1.653,3.63,6.15,pinnacle
-Brazil - Serie A,2025-10-16 00:30:00,Santos,Corinthians,2.33,3.01,3.53,pinnacle
-Brazil - Serie A,2025-10-16 00:30:00,Atletico Mineiro,Cruzeiro,2.99,3.13,2.56,pinnacle
-Brazil - Serie A,2025-10-16 00:30:00,Fortaleza,Vasco da Gama,2.28,3.31,3.28,pinnacle
-Japan - J3 League,2025-10-15 10:00:00,Zweigen Kanazawa,Matsumoto Yamaga,1.671,3.82,4.59,pinnacle
-Belarus - Premier League,2025-10-15 12:30:00,Slutsk,Neman Grodno,5.3,3.51,1.653,pinnacle
-Slovakia - 2. Liga,2025-10-15 13:00:00,Zvolen,Malzenice,1.729,3.8,4.11,pinnacle
-Oman - Pro League,2025-10-15 13:00:00,Oman Club,Ibri,1.628,3.31,5.47,pinnacle
-Honduras - Liga Nacional,2025-10-15 01:30:00,CD Choloma,Lobos UPNFM,3.92,3.49,1.793,pinnacle
-Estonia - Meistriliiga Women,2025-10-15 16:00:00,Viimsi JK,Tabasalu,1.826,3.89,3.18,pinnacle
-Denmark - Division 1,2025-10-16 16:30:00,Esbjerg fB,Hobro,1.98,3.71,3.48,pinnacle
-UEFA - Champions League Women,2025-10-15 16:45:00,Valerenga,Wolfsburg,7.85,4.18,1.395,pinnacle
-Bosnia and Herzegovina - Premier Liga,2025-10-15 16:45:00,Borac Banja Luka,Zrinjski Mostar,1.598,3.67,4.97,pinnacle
-FIFA - World Cup Qualifiers CONCACAF,2025-10-15 02:00:00,El Salvador,Guatemala,2.51,3.02,2.87,pinnacle
-FIFA - World Cup Qualifiers CONCACAF,2025-10-15 00:00:00,Jamaica,Bermuda,1.038,15.01,32.59,pinnacle
-FIFA - World Cup Qualifiers CONCACAF,2025-10-15 01:00:00,Panama,Suriname,1.381,3.55,10.29,pinnacle
-FIFA - World Cup Qualifiers CONCACAF,2025-10-14 23:00:00,Curacao,Trinidad and Tobago,1.671,3.46,5.22,pinnacle
-International - Premier League Cup U21,2025-10-15 18:00:00,Leeds United,Athletic Bilbao,4.45,4.08,1.588,pinnacle
-Argentina - Liga Pro Reserves,2025-10-15 18:00:00,Independiente,Atletico Tucuman,2.32,3.07,3.06,pinnacle
-Argentina - Liga Pro Reserves,2025-10-15 18:00:00,Estudiantes de La Plata,Boca Juniors,2.81,2.98,2.54,pinnacle
-Argentina - Liga Pro Reserves,2025-10-15 18:00:00,Defensa y Justicia,Huracan,3.11,3.05,2.29,pinnacle
-Argentina - Liga Pro Reserves,2025-10-15 18:00:00,Ferro Carril Oeste,Lanus,2.96,3.0,2.42,pinnacle
-Argentina - Liga Pro Reserves,2025-10-15 18:00:00,Banfield,Colon de Santa Fe,1.909,3.2,3.61,pinnacle
-Scotland - Football League,2025-10-15 18:45:00,Stirling University,Civil Service Strollers,2.35,3.94,2.35,pinnacle
-Scotland - Football League,2025-10-15 18:45:00,Gretna 2008,Caledonian Braves,3.43,4.62,1.694,pinnacle
-England - Southern Premier League,2025-10-15 18:45:00,Stourbridge,Harborough Town,3.92,3.69,1.746,pinnacle
-UEFA - Champions League Women,2025-10-15 19:00:00,Oud-Heverlee Leuven,FC Twente,3.9,3.73,1.806,pinnacle
-UEFA - Champions League Women,2025-10-15 19:00:00,Chelsea,Paris FC,1.132,7.33,16.12,pinnacle
-England - League 1,2025-10-16 19:00:00,Huddersfield Town,Bolton Wanderers,2.72,3.44,2.52,pinnacle
-Brazil - Copa Gaucha,2025-10-15 22:00:00,Aimore,Brasil de Pelotas,1.961,3.05,3.56,pinnacle
-Brazil - Serie A,2025-10-16 22:00:00,Gremio,Sao Paulo,2.85,3.16,2.66,pinnacle
-CONCACAF - Champions Cup Women,2025-10-15 22:15:00,Washington Spirit,Monterrey,1.358,4.13,7.13,pinnacle
+Brazil - Serie A,2025-10-15 22:00:00,Palmeiras,Bragantino,1.403,5.01,8.34,pinnacle
+Brazil - Serie A,2025-10-15 22:30:00,Botafogo FR RJ,Flamengo,4.56,3.21,2.01,pinnacle
+Brazil - Serie A,2025-10-15 23:00:00,Sport Recife,Ceara,2.49,3.21,3.17,pinnacle
+Brazil - Serie A,2025-10-15 23:00:00,Mirassol,Internacional,2.25,3.26,3.61,pinnacle
+Colombia - Primera A,2025-10-15 23:20:00,Deportivo Pereira,Millonarios,2.81,3.13,2.67,pinnacle
+Brazil - Serie A,2025-10-16 00:30:00,Santos,Corinthians,2.12,3.18,4.12,pinnacle
+Brazil - Serie A,2025-10-16 00:30:00,Atletico Mineiro,Cruzeiro,3.55,3.09,2.37,pinnacle
+Brazil - Serie A,2025-10-16 00:30:00,Fortaleza,Vasco da Gama,2.35,3.4,3.25,pinnacle
+Denmark - Division 1,2025-10-16 16:30:00,Esbjerg fB,Hobro,1.97,3.85,3.53,pinnacle
+England - League 1,2025-10-16 19:00:00,Huddersfield Town,Bolton Wanderers,2.68,3.43,2.64,pinnacle
+Honduras - Liga Nacional,2025-10-15 21:00:00,Platense FC,CD Victoria,2.05,3.5,3.21,pinnacle
+Brazil - Copa Gaucha,2025-10-15 22:00:00,Aimore,Brasil de Pelotas,2.17,3.07,3.14,pinnacle
+Brazil - Serie A,2025-10-16 22:00:00,Gremio,Sao Paulo,2.87,3.14,2.65,pinnacle
+CONCACAF - Champions Cup Women,2025-10-15 22:15:00,Washington Spirit,Monterrey,1.282,4.52,9.81,pinnacle
 Brazil - Serie A,2025-10-17 00:30:00,Fluminense,Juventude,1.355,4.74,9.78,pinnacle
-Brazil - Serie A,2025-10-17 00:30:00,Vitoria,Bahia,2.9,3.07,2.68,pinnacle
-Mexico - Liga MX Women,2025-10-16 01:00:00,Atlas,Club America,9.56,6.66,1.209,pinnacle
-Peru - Liga 1,2025-10-17 01:00:00,Alianza Lima,Sport Boys,1.279,5.12,10.19,pinnacle
-Colombia - Cup,2025-10-16 01:20:00,America de Cali,Junior de Barranquilla,1.98,3.16,3.9,pinnacle
-Guatemala - Liga Nacional,2025-10-16 02:00:00,Marquense,Antigua GFC,2.86,3.14,2.4,pinnacle
-USA - USL Championship,2025-10-16 02:00:00,Orange County,San Antonio,2.15,3.53,3.14,pinnacle
-Mexico - Liga de Expansión MX,2025-10-16 03:00:00,Jaiba Brava,Mineros de Zacatecas,2.28,3.15,3.23,pinnacle
-Indonesia - Super League,2025-10-16 12:00:00,Dewa United,Madura United,1.543,3.89,5.92,pinnacle
-Slovenia - Prva Liga,2025-10-17 15:30:00,Aluminij,Mura,3.17,3.42,2.18,pinnacle
+Brazil - Serie A,2025-10-17 00:30:00,Vitoria,Bahia,2.87,3.06,2.72,pinnacle
+Mexico - Liga MX Women,2025-10-16 01:00:00,Atlas,Club America,9.47,6.62,1.212,pinnacle
+Peru - Liga 1,2025-10-17 01:00:00,Alianza Lima,Sport Boys,1.346,4.61,8.57,pinnacle
+Colombia - Cup,2025-10-16 01:20:00,America de Cali,Junior de Barranquilla,2.25,3.2,3.11,pinnacle
+Honduras - Liga Nacional,2025-10-16 01:30:00,Marathon,Real Espana,2.19,3.0,3.25,pinnacle
+Guatemala - Liga Nacional,2025-10-16 02:00:00,Marquense,Antigua GFC,2.65,3.17,2.55,pinnacle
+USA - USL Championship,2025-10-16 02:00:00,Orange County,San Antonio,2.1,3.78,3.22,pinnacle
+Mexico - Liga de Expansión MX,2025-10-16 03:00:00,Jaiba Brava,Mineros de Zacatecas,2.02,3.33,3.88,pinnacle
+Indonesia - Super League,2025-10-16 12:00:00,Dewa United,Madura United,1.649,3.85,5.15,pinnacle
+Oman - Pro League,2025-10-16 15:20:00,Al-Khaboora,Al-Nahda,5.49,3.34,1.621,pinnacle
+Slovenia - Prva Liga,2025-10-17 15:30:00,Aluminij,Mura,2.8,3.45,2.38,pinnacle
 Austria - 2. Liga,2025-10-17 16:00:00,Austria Vienna II,SV Stripfing,2.65,3.53,2.47,pinnacle
-Austria - 2. Liga,2025-10-17 16:00:00,Kapfenberger SV,Austria Klagenfurt,3.06,3.64,2.15,pinnacle
+Austria - 2. Liga,2025-10-17 16:00:00,Kapfenberger SV,Austria Klagenfurt,3.09,3.43,2.22,pinnacle
 Croatia - HNL,2025-10-17 16:00:00,Vukovar,Lokomotiva Zagreb,3.43,3.38,2.08,pinnacle
 Cyprus - 1st Division,2025-10-17 16:00:00,Pafos FC,Ethnikos Achna,1.224,6.97,8.26,pinnacle
-Poland - 1st Liga,2025-10-17 16:00:00,Pogon Grodzisk Mazowiecki,Ruch Chorzow,2.49,3.53,2.63,pinnacle
-Denmark - Division 1,2025-10-17 16:30:00,HB Koge,Kolding,5.08,4.24,1.574,pinnacle
+Poland - 1st Liga,2025-10-17 16:00:00,Pogon Grodzisk Mazowiecki,Ruch Chorzow,2.55,3.4,2.64,pinnacle
+Denmark - Division 1,2025-10-17 16:30:00,HB Koge,Kolding,4.6,4.08,1.657,pinnacle
 Netherlands - Eerste Divisie,2025-10-17 16:30:00,RKC Waalwijk,Willem II,2.2,3.62,3.08,pinnacle
-UEFA - Champions League Women,2025-10-16 16:45:00,Atletico Madrid,Manchester United,2.58,3.54,2.45,pinnacle
+UEFA - Champions League Women,2025-10-16 16:45:00,Atletico Madrid,Manchester United,2.74,3.51,2.33,pinnacle
 Denmark - Division 1,2025-10-17 17:00:00,B 93,AaB,3.59,3.87,1.9,pinnacle
-Turkey - 1st League,2025-10-17 17:00:00,Umraniyespor,Sariyer,2.88,3.06,2.55,pinnacle
+Turkey - 1st League,2025-10-17 17:00:00,Umraniyespor,Sariyer,3.0,3.17,2.4,pinnacle
 Bulgaria - First League,2025-10-17 17:00:00,Lokomotiv Plovdiv,Botev Vratsa,1.934,3.13,4.3,pinnacle
 Egypt - Premier League,2025-10-17 17:00:00,Ghazl El Mahallah,Kahraba Ismailia,2.15,2.92,3.95,pinnacle
 South Africa - PSL,2025-10-17 17:30:00,Richards Bay,Orbit College,2.01,2.73,4.92,pinnacle
 France - National,2025-10-17 17:30:00,Rouen,Paris 13 Atletico,1.704,3.49,5.06,pinnacle
-France - National,2025-10-17 17:30:00,Le Puy,Villefranche,2.08,3.26,3.59,pinnacle
-France - National,2025-10-17 17:30:00,Fleury 91,Versailles,2.61,2.86,3.01,pinnacle
+France - National,2025-10-17 17:30:00,Le Puy,Villefranche,1.943,3.31,3.97,pinnacle
+France - National,2025-10-17 17:30:00,Fleury 91,Versailles,2.45,3.15,2.95,pinnacle
 France - National,2025-10-17 17:30:00,Orleans,Caen,2.5,3.14,2.88,pinnacle
 France - National,2025-10-17 17:30:00,Valenciennes,Concarneau,1.952,3.43,3.77,pinnacle
 France - National,2025-10-17 17:30:00,Stade Briochin,Bourg-en-Bresse,2.15,3.04,3.65,pinnacle
 France - National,2025-10-17 17:30:00,Sochaux,Aubagne,1.675,3.63,4.99,pinnacle
 France - National,2025-10-17 17:30:00,Dijon,Quevilly,1.636,3.63,5.37,pinnacle
-France - Ligue 2,2025-10-17 18:00:00,Grenoble,Pau FC,2.97,3.13,2.51,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,Jong Ajax,Jong PSV,2.29,3.94,2.74,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,Roda JC,Den Bosch,1.892,4.13,3.48,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,Jong Utrecht,Maastricht,2.23,3.81,2.89,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,Almere City,Cambuur Leeuwaarden,2.61,3.48,2.6,pinnacle
-Belgium - Challenger Pro League,2025-10-17 18:00:00,Olympic Charleroi,Eupen,4.02,3.9,1.769,pinnacle
-France - Ligue 2,2025-10-17 18:00:00,Boulogne,Guingamp,2.56,3.5,2.64,pinnacle
-France - Ligue 2,2025-10-17 18:00:00,Rodez,Reims,3.24,3.55,2.15,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 18:00:00,Newells Old Boys,Union de Santa Fe,1.662,3.67,4.73,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 18:00:00,Barracas Central,Argentinos Juniors,2.6,3.16,2.6,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 18:00:00,Aldosivi,Independiente Rivadavia,2.35,3.09,2.98,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 18:00:00,Godoy Cruz,San Martin de San Juan,1.925,3.21,3.95,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 18:00:00,San Lorenzo,Deportivo Riestra,1.719,3.46,4.65,pinnacle
+France - Ligue 2,2025-10-17 18:00:00,Grenoble,Pau FC,2.98,2.98,2.6,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,Jong Ajax,Jong PSV,2.29,3.93,2.74,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,Roda JC,Den Bosch,1.862,4.16,3.57,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,Jong Utrecht,Maastricht,2.2,3.77,2.98,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,Almere City,Cambuur Leeuwaarden,2.52,3.76,2.55,pinnacle
+Belgium - Challenger Pro League,2025-10-17 18:00:00,Olympic Charleroi,Eupen,4.02,3.74,1.806,pinnacle
+France - Ligue 2,2025-10-17 18:00:00,Boulogne,Guingamp,2.5,3.23,2.9,pinnacle
+France - Ligue 2,2025-10-17 18:00:00,Rodez,Reims,3.41,3.55,2.08,pinnacle
 France - Ligue 2,2025-10-17 18:00:00,Troyes,Bastia,1.847,3.5,4.32,pinnacle
-France - Ligue 2,2025-10-17 18:00:00,Clermont,Annecy,2.71,3.24,2.66,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,ADO Den Haag,Dordrecht,1.333,5.5,7.59,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,VVV Venlo,Emmen,2.31,3.8,2.79,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,FC Eindhoven,Vitesse Arnhem,2.32,3.94,2.7,pinnacle
-Netherlands - Eerste Divisie,2025-10-17 18:00:00,Helmond Sport,Jong AZ Alkmaar,2.07,3.66,3.32,pinnacle
-Belgium - Challenger Pro League,2025-10-17 18:00:00,Beerschot,Beveren,2.7,3.24,2.59,pinnacle
-Spain - Segunda Division,2025-10-17 18:30:00,FC Andorra,Granada,2.26,3.34,3.26,pinnacle
+France - Ligue 2,2025-10-17 18:00:00,Clermont,Annecy,2.85,3.08,2.64,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,ADO Den Haag,Dordrecht,1.263,6.0,8.99,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,VVV Venlo,Emmen,2.4,3.89,2.62,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,FC Eindhoven,Vitesse Arnhem,2.33,3.83,2.73,pinnacle
+Netherlands - Eerste Divisie,2025-10-17 18:00:00,Helmond Sport,Jong AZ Alkmaar,2.01,3.7,3.45,pinnacle
+Belgium - Challenger Pro League,2025-10-17 18:00:00,Beerschot,Beveren,2.57,3.24,2.73,pinnacle
+Spain - Segunda Division,2025-10-17 18:30:00,FC Andorra,Granada,2.19,3.36,3.38,pinnacle
 Poland - 1st Liga,2025-10-17 18:30:00,Miedz Legnica,Pogon Siedlce,1.675,3.98,4.46,pinnacle
 Austria - 2. Liga,2025-10-17 18:30:00,St Polten,Austria Lustenau,1.943,3.62,3.61,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Ramsgate,Welling United,1.806,4.45,3.25,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Billericay Town,Cheshunt,1.617,4.63,3.99,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Folkestone Invicta,Aveley,1.684,4.05,4.08,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Canvey Island,Brentwood Town,4.43,4.01,1.636,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Hashtag United,Wingate and Finchley,2.06,3.73,3.01,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Cray Valley Paper Mills,Chatham Town,2.73,3.6,2.27,pinnacle
-Ireland - Premier,2025-10-17 18:45:00,Drogheda United,Cork City,1.724,3.72,4.74,pinnacle
-Ireland - Premier,2025-10-17 18:45:00,Waterford,Derry City,4.23,3.63,1.826,pinnacle
+Ireland - Premier,2025-10-17 18:45:00,Drogheda United,Cork City,1.719,3.74,4.74,pinnacle
+Ireland - Premier,2025-10-17 18:45:00,Waterford,Derry City,3.9,3.52,1.934,pinnacle
 Ireland - Premier,2025-10-17 18:45:00,Galway United,Bohemians,2.87,3.3,2.48,pinnacle
 Ireland - Division 1,2025-10-17 18:45:00,Bray Wanderers,Kerry,1.854,3.69,3.86,pinnacle
-Ireland - Division 1,2025-10-17 18:45:00,Finn Harps,University College Dublin,3.45,3.51,2.03,pinnacle
+Ireland - Division 1,2025-10-17 18:45:00,Finn Harps,University College Dublin,3.57,3.55,1.98,pinnacle
 Ireland - Division 1,2025-10-17 18:45:00,Wexford,Treaty United,2.34,3.62,2.76,pinnacle
-Ireland - Division 1,2025-10-17 18:45:00,Athlone Town,Longford Town,2.46,3.62,2.61,pinnacle
-Ireland - Division 1,2025-10-17 18:45:00,Cobh Ramblers,Dundalk,2.82,3.49,2.36,pinnacle
-England - Northern Premier League,2025-10-14 18:45:00,Ashton United,Hebburn Town,1.99,3.67,3.24,pinnacle
-England - Northern Premier League,2025-10-14 18:45:00,Morpeth Town,Cleethorpes Town,2.77,3.63,2.23,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Berkhamsted,Evesham United,2.17,3.76,2.79,pinnacle
-England - Southern Premier League,2025-10-14 18:45:00,Kettering Town,Needham Market,2.01,3.63,3.21,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,Dartford,Whitehawk,1.781,3.99,3.67,pinnacle
-England - Isthmian Premier League,2025-10-14 18:45:00,St Albans City,Potters Bar Town,1.546,4.46,4.66,pinnacle
-Northern Ireland - Premiership,2025-10-17 18:45:00,Portadown,Linfield,6.75,4.55,1.413,pinnacle
+Ireland - Division 1,2025-10-17 18:45:00,Athlone Town,Longford Town,2.4,3.65,2.66,pinnacle
+Ireland - Division 1,2025-10-17 18:45:00,Cobh Ramblers,Dundalk,2.83,3.53,2.33,pinnacle
+Northern Ireland - Premiership,2025-10-17 18:45:00,Portadown,Linfield,6.03,4.28,1.478,pinnacle
 Ireland - Premier,2025-10-17 18:45:00,Shelbourne,Sligo Rovers,1.458,4.53,6.39,pinnacle
 Ireland - Premier,2025-10-17 18:45:00,St Patrick´s Athletic,Shamrock Rovers,2.58,2.94,3.07,pinnacle
-England - Northern Premier League,2025-10-14 18:45:00,Whitby Town,Hednesford Town,3.08,3.54,2.09,pinnacle
-UEFA - Champions League Women,2025-10-16 19:00:00,Paris Saint-Germain,Real Madrid,2.35,3.72,2.43,pinnacle
-UEFA - Champions League Women,2025-10-16 19:00:00,Bayern Munich,Juventus,1.377,4.85,6.89,pinnacle
-UEFA - Champions League Women,2025-10-16 19:00:00,Benfica,Arsenal,12.25,7.52,1.158,pinnacle
-Chile - Primera Division,2025-10-17 21:00:00,Audax Italiano,Union La Calera,1.99,3.39,3.84,pinnacle
-Paraguay - Division Profesional,2025-10-16 21:30:00,General Caballero JLM,Atletico Tembetary,1.833,3.43,4.31,pinnacle
-Argentina - Liga Pro,2025-10-17 22:00:00,Racing Club,Aldosivi,1.598,3.68,6.31,pinnacle
-Colombia - Primera A,2025-10-17 23:00:00,Independiente Medellin,Fortaleza CEIF,1.574,3.65,6.08,pinnacle
+UEFA - Champions League Women,2025-10-16 19:00:00,Paris Saint-Germain,Real Madrid,2.8,3.69,2.1,pinnacle
+UEFA - Champions League Women,2025-10-16 19:00:00,Bayern Munich,Juventus,1.224,5.98,10.28,pinnacle
+UEFA - Champions League Women,2025-10-16 19:00:00,Benfica,Arsenal,12.22,7.58,1.156,pinnacle
+Chile - Primera Division,2025-10-17 21:00:00,Audax Italiano,Union La Calera,1.934,3.45,4.0,pinnacle
+Argentina - Liga Pro Reserves,2025-10-16 21:30:00,Central Cordoba,Racing Club,2.55,3.26,2.59,pinnacle
+Paraguay - Division Profesional,2025-10-16 21:30:00,General Caballero JLM,Atletico Tembetary,1.862,3.43,4.34,pinnacle
+Argentina - Liga Pro,2025-10-17 22:00:00,Racing Club,Aldosivi,1.671,3.55,5.74,pinnacle
+Colombia - Primera A,2025-10-17 23:00:00,Independiente Medellin,Fortaleza CEIF,1.526,3.88,6.18,pinnacle
+Peru - Liga 1,2025-10-17 23:00:00,Alianza Universidad,Asociacion Deportiva Tarma,2.19,3.33,3.11,pinnacle
 Chile - Primera Division,2025-10-17 23:30:00,Deportes Iquique,O'Higgins,3.1,3.49,2.24,pinnacle
-Argentina - Liga Pro,2025-10-18 00:15:00,Argentinos Juniors,Newells Old Boys,1.458,4.15,7.7,pinnacle
-Argentina - Liga Pro,2025-10-18 00:15:00,Lanus,Godoy Cruz,1.99,3.2,4.21,pinnacle
+Colombia - Primera B,2025-10-17 00:00:00,Deportes Quindio,Tigres,1.393,4.37,7.63,pinnacle
+Mexico - Liga MX Women,2025-10-17 00:00:00,Pumas UNAM,FC Juarez,1.854,3.75,3.66,pinnacle
+Argentina - Liga Pro,2025-10-18 00:15:00,Argentinos Juniors,Newells Old Boys,1.46,4.13,7.69,pinnacle
+Argentina - Liga Pro,2025-10-18 00:15:00,Lanus,Godoy Cruz,2.0,3.18,4.21,pinnacle
 Colombia - Primera A,2025-10-18 01:10:00,Union Magdalena,Envigado,2.02,3.11,3.98,pinnacle
 Colombia - Primera A,2025-10-18 01:30:00,Boyaca Chico,Independiente Santa Fe,3.52,3.08,2.18,pinnacle
-Brazil - Copa Sul U20,2025-10-14 20:30:00,Athletico Paranaense,Criciuma,1.763,3.49,3.96,pinnacle
-Argentina - Regional League,2025-10-14 20:00:00,Sarmiento de Zonda,CA Colon Junior,2.74,2.73,2.66,pinnacle
-USA - USL Super League Women,2025-10-14 23:00:00,DC Power,Sporting Jacksonville,3.09,3.33,2.11,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-15 21:00:00,Nueva Santa Rosa,Chimaltenango,1.093,8.74,14.55,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-15 21:00:00,Deportivo Carcha,Sacachispas,3.84,3.92,1.694,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-15 21:00:00,Suchitepequez,Quiche,1.561,3.32,6.14,pinnacle
+Brazil - Copa Santa Catarina,2025-10-15 23:00:00,Chapecoense AF B,Concordia,1.862,3.14,3.89,pinnacle
 Indonesia - Super League,2025-10-17 08:30:00,Persita Tangerang,PSIM Yogyakarta,2.27,3.18,3.22,pinnacle
-Turkey - 1st League,2025-10-18 10:30:00,Vanspor,Pendikspor,2.49,3.26,2.79,pinnacle
+Turkey - 1st League,2025-10-18 10:30:00,Vanspor,Pendikspor,2.51,3.59,2.57,pinnacle
 Turkey - 1st League,2025-10-18 10:30:00,Manisa FK,Erzurumspor,3.48,3.28,2.11,pinnacle
-Sweden - Superettan,2025-10-18 11:00:00,Vasteras,Sundsvall,1.35,4.71,8.54,pinnacle
+Sweden - Superettan,2025-10-18 11:00:00,Vasteras,Sundsvall,1.308,5.08,9.24,pinnacle
 Thailand - League 1,2025-10-18 11:00:00,Nakhon Ratchasima FC,Port FC,4.31,3.91,1.714,pinnacle
 Thailand - League 1,2025-10-18 11:30:00,Ratchaburi,Lamphun Warriors,1.892,3.98,3.46,pinnacle
 England - League 1,2025-10-18 11:30:00,Lincoln City,Stevenage,2.4,3.21,3.06,pinnacle
-England - League 1,2025-10-18 11:30:00,Burton Albion,Peterborough United,2.34,3.64,2.83,pinnacle
-England - League 2,2025-10-18 11:30:00,Cambridge United,Bromley,2.13,3.24,3.54,pinnacle
+England - League 1,2025-10-18 11:30:00,Burton Albion,Peterborough United,2.42,3.68,2.71,pinnacle
+England - League 2,2025-10-18 11:30:00,Cambridge United,Bromley,2.15,3.16,3.56,pinnacle
 England - League 2,2025-10-18 11:30:00,Salford City,Oldham Athletic,1.961,3.6,3.65,pinnacle
 England - National League,2025-10-18 11:30:00,Solihull Moors,Braintree Town,2.11,3.6,3.17,pinnacle
 Indonesia - Super League,2025-10-17 12:00:00,PSBS Biak Numfor,Persib Bandung,8.18,4.8,1.341,pinnacle
 Bulgaria - First League,2025-10-18 12:00:00,Botev Plovdiv,Slavia Sofia,1.813,3.52,4.26,pinnacle
-Hungary - NB 1,2025-10-18 12:00:00,MTK Budapest,Nyiregyhaza Spartacus,1.833,3.88,3.76,pinnacle
+Hungary - NB 1,2025-10-18 12:00:00,MTK Budapest,Nyiregyhaza Spartacus,1.854,3.77,3.77,pinnacle
 Denmark - Division 1,2025-10-18 12:00:00,Middelfart,Horsens,4.24,3.55,1.833,pinnacle
-Denmark - Division 1,2025-10-18 12:00:00,Hillerod Fodbold,Hvidovre,2.03,3.34,3.71,pinnacle
+Denmark - Division 1,2025-10-18 12:00:00,Hillerod Fodbold,Hvidovre,2.13,3.34,3.42,pinnacle
 Thailand - League 1,2025-10-18 12:00:00,Muang Thong United,Bangkok United,2.8,3.71,2.27,pinnacle
 France - Ligue 2,2025-10-18 12:00:00,Stade Lavallois,Red Star,2.78,3.09,2.69,pinnacle
 France - Ligue 2,2025-10-18 12:00:00,Dunkerque,Montpellier,2.11,3.38,3.48,pinnacle
-Thailand - League 1,2025-10-18 12:30:00,BG Pathum United,Ayutthaya United,1.408,4.83,6.32,pinnacle
+Ukraine - Premier League,2025-10-17 12:30:00,SC Poltava,Obolon,3.7,3.1,2.06,pinnacle
+Thailand - League 1,2025-10-18 12:30:00,BG Pathum United,Ayutthaya United,1.675,3.83,4.67,pinnacle
 Austria - 2. Liga,2025-10-18 12:30:00,SW Bregenz,SKU Amstetten,3.79,4.01,1.793,pinnacle
 Austria - 2. Liga,2025-10-18 12:30:00,Floridsdorfer AC,FC Liefering,2.16,3.64,3.04,pinnacle
+Malaysia - FA Cup,2025-10-17 13:00:00,Kelantan United,Sabah,2.71,3.54,2.02,pinnacle
 Czech Republic - First Liga,2025-10-18 13:00:00,Bohemians 1905,Viktoria Plzen,3.62,3.48,2.01,pinnacle
-Czech Republic - First Liga,2025-10-18 13:00:00,Pardubice,Mlada Boleslav,2.37,3.47,2.85,pinnacle
+Czech Republic - First Liga,2025-10-18 13:00:00,Pardubice,Mlada Boleslav,2.29,3.51,2.95,pinnacle
 Czech Republic - First Liga,2025-10-18 13:00:00,MFK Karvina,Sigma Olomouc,2.6,2.94,2.99,pinnacle
 Czech Republic - First Liga,2025-10-18 13:00:00,Teplice,Slovan Liberec,3.17,3.31,2.26,pinnacle
-Sweden - Superettan,2025-10-18 13:00:00,Kalmar,Oddevold,1.465,4.35,6.37,pinnacle
-Sweden - Superettan,2025-10-18 13:00:00,Ostersunds FK,Brage,1.934,3.73,3.59,pinnacle
+Sweden - Superettan,2025-10-18 13:00:00,Kalmar,Oddevold,1.473,4.31,6.32,pinnacle
+Sweden - Superettan,2025-10-18 13:00:00,Ostersunds FK,Brage,1.97,3.57,3.63,pinnacle
 Sweden - Superettan,2025-10-18 13:00:00,Varbergs BoIS,Sandvikens IF,1.961,3.99,3.3,pinnacle
-Slovenia - Prva Liga,2025-10-18 13:00:00,Domzale,Radomlje,2.63,3.65,2.43,pinnacle
-Argentina - Regional League,2025-10-14 20:00:00,Club Lopez Pelaez,Trinidad,2.14,3.26,3.02,pinnacle
-South Africa - PSL,2025-10-21 17:30:00,Orlando Pirates,Polokwane City,1.454,3.79,8.08,pinnacle
+Slovenia - Prva Liga,2025-10-18 13:00:00,Domzale,Radomlje,2.75,3.71,2.31,pinnacle
+South Africa - PSL,2025-10-22 17:30:00,Orlando Pirates,Polokwane City,1.427,3.86,8.66,pinnacle
 Slovakia - Super Liga,2025-10-18 13:30:00,Ruzomberok,Komarno,1.917,3.84,3.48,pinnacle
 Slovakia - Super Liga,2025-10-18 13:30:00,Tatran Presov,Podbrezova,2.39,3.41,2.82,pinnacle
-Slovakia - Super Liga,2025-10-18 13:30:00,Trencin,Skalica,2.15,3.37,3.3,pinnacle
-South Africa - PSL,2025-10-18 13:30:00,AmaZulu,Durban City,2.44,2.93,3.19,pinnacle
-Croatia - HNL,2025-10-18 13:30:00,Slaven Belupo,HNK Rijeka,3.32,3.32,2.16,pinnacle
-Egypt - Premier League,2025-10-17 14:00:00,Wadi Degla,Modern Sport,2.62,2.69,3.27,pinnacle
-England - League 1,2025-10-18 14:00:00,Doncaster Rovers,Northampton Town,1.84,3.62,4.19,pinnacle
-England - League 1,2025-10-18 14:00:00,Bradford City,Barnsley,2.18,3.67,3.08,pinnacle
+Slovakia - Super Liga,2025-10-18 13:30:00,Trencin,Skalica,2.06,3.41,3.46,pinnacle
+South Africa - PSL,2025-10-18 13:30:00,AmaZulu,Durban City,2.47,2.85,3.23,pinnacle
+Croatia - HNL,2025-10-18 13:30:00,Slaven Belupo,HNK Rijeka,3.37,3.13,2.22,pinnacle
+Egypt - Premier League,2025-10-17 14:00:00,Wadi Degla,Modern Sport,2.56,2.8,3.21,pinnacle
+England - League 1,2025-10-18 14:00:00,Doncaster Rovers,Northampton Town,1.806,3.68,4.28,pinnacle
+England - League 1,2025-10-18 14:00:00,Bradford City,Barnsley,2.06,3.71,3.33,pinnacle
 England - League 1,2025-10-18 14:00:00,Wigan Athletic,Port Vale,2.5,3.29,2.85,pinnacle
-England - League 1,2025-10-18 14:00:00,Rotherham United,Leyton Orient,2.87,3.41,2.42,pinnacle
-England - League 1,2025-10-18 14:00:00,Stockport County,Exeter City,1.471,4.61,5.99,pinnacle
+England - League 1,2025-10-18 14:00:00,Rotherham United,Leyton Orient,3.1,3.46,2.25,pinnacle
+England - League 1,2025-10-18 14:00:00,Stockport County,Exeter City,1.431,4.79,6.44,pinnacle
 England - League 1,2025-10-18 14:00:00,Cardiff City,Reading,1.561,4.34,5.21,pinnacle
 England - League 1,2025-10-18 14:00:00,Luton Town,Mansfield Town,1.613,4.04,5.13,pinnacle
 England - League 1,2025-10-18 14:00:00,Plymouth Argyle,AFC Wimbledon,2.06,3.34,3.67,pinnacle
-England - League 1,2025-10-18 14:00:00,Blackpool,Wycombe Wanderers,2.82,3.27,2.54,pinnacle
+England - League 1,2025-10-18 14:00:00,Blackpool,Wycombe Wanderers,2.93,3.23,2.48,pinnacle
 England - League 2,2025-10-18 14:00:00,Chesterfield,Fleetwood Town,1.763,3.77,4.32,pinnacle
-England - League 2,2025-10-18 14:00:00,MK Dons,Crewe Alexandra,1.862,3.74,3.86,pinnacle
+England - League 2,2025-10-18 14:00:00,MK Dons,Crewe Alexandra,1.884,3.56,3.96,pinnacle
 England - League 2,2025-10-18 14:00:00,Shrewsbury Town,Crawley Town,2.23,3.44,3.11,pinnacle
 England - League 2,2025-10-18 14:00:00,Bristol Rovers,Tranmere Rovers,1.84,3.63,4.08,pinnacle
-England - League 2,2025-10-18 14:00:00,Newport County,Cheltenham Town,2.46,3.38,2.79,pinnacle
+England - League 2,2025-10-18 14:00:00,Newport County,Cheltenham Town,2.26,3.46,3.03,pinnacle
 England - League 2,2025-10-18 14:00:00,Grimsby Town,Gillingham,2.0,3.69,3.42,pinnacle
 England - League 2,2025-10-18 14:00:00,Walsall,Barrow,1.819,3.45,4.46,pinnacle
-England - League 2,2025-10-18 14:00:00,Barnet,Notts County,2.13,3.48,3.28,pinnacle
-England - League 2,2025-10-18 14:00:00,Accrington Stanley,Swindon Town,3.55,3.55,2.0,pinnacle
+England - League 2,2025-10-18 14:00:00,Barnet,Notts County,1.99,3.53,3.62,pinnacle
+England - League 2,2025-10-18 14:00:00,Accrington Stanley,Swindon Town,3.53,3.69,1.97,pinnacle
 Northern Ireland - Premiership,2025-10-18 14:00:00,Coleraine,Dungannon Swifts,1.352,5.31,6.76,pinnacle
 Northern Ireland - Premiership,2025-10-18 14:00:00,Glentoran,Ballymena United,1.571,4.01,5.34,pinnacle
 Northern Ireland - Premiership,2025-10-18 14:00:00,Cliftonville,Larne,2.57,3.32,2.67,pinnacle
-Northern Ireland - Premiership,2025-10-18 14:00:00,Bangor,Crusaders,2.93,3.66,2.21,pinnacle
-Northern Ireland - Premiership,2025-10-18 14:00:00,Glenavon,Carrick Rangers,2.81,3.55,2.34,pinnacle
-Belgium - Challenger Pro League,2025-10-18 14:00:00,Jong Genk,Francs Borains,2.94,3.68,2.2,pinnacle
-Greece - Super League,2025-10-18 14:00:00,Larissa,Olympiakos,10.02,5.36,1.287,pinnacle
+Northern Ireland - Premiership,2025-10-18 14:00:00,Bangor,Crusaders,2.75,3.64,2.34,pinnacle
+Northern Ireland - Premiership,2025-10-18 14:00:00,Glenavon,Carrick Rangers,2.86,3.55,2.3,pinnacle
+Belgium - Challenger Pro League,2025-10-18 14:00:00,Jong Genk,Francs Borains,3.06,3.72,2.12,pinnacle
+Greece - Super League,2025-10-18 14:00:00,Larissa,Olympiakos,10.01,5.38,1.286,pinnacle
 England - League 2,2025-10-18 14:00:00,Colchester United,Harrogate Town,1.694,3.83,4.63,pinnacle
-England - National League,2025-10-18 14:00:00,Aldershot Town,Tamworth,2.51,3.56,2.58,pinnacle
+England - National League,2025-10-18 14:00:00,Aldershot Town,Tamworth,2.71,3.63,2.37,pinnacle
 England - National League,2025-10-18 14:00:00,York City,Wealdstone,1.364,5.06,6.87,pinnacle
 England - National League,2025-10-18 14:00:00,Brackley Town,Gateshead,1.763,3.96,3.99,pinnacle
-England - National League,2025-10-18 14:00:00,Boston United,Scunthorpe United,3.41,3.64,2.0,pinnacle
-England - National League,2025-10-18 14:00:00,Truro City,Halifax Town,2.9,3.42,2.33,pinnacle
-England - National League,2025-10-18 14:00:00,Rochdale,Yeovil Town,1.492,4.24,5.93,pinnacle
+England - National League,2025-10-18 14:00:00,Boston United,Scunthorpe United,3.13,3.53,2.15,pinnacle
+England - National League,2025-10-18 14:00:00,Truro City,Halifax Town,3.08,3.45,2.21,pinnacle
+England - National League,2025-10-18 14:00:00,Rochdale,Yeovil Town,1.48,4.28,6.03,pinnacle
 England - National League,2025-10-18 14:00:00,Boreham Wood,Eastleigh,1.609,3.9,5.12,pinnacle
 England - National League,2025-10-18 14:00:00,Altrincham,Woking,2.0,3.52,3.54,pinnacle
-England - National League,2025-10-18 14:00:00,Morecambe,Southend United,6.04,4.68,1.436,pinnacle
-Spain - Segunda Division,2025-10-18 14:15:00,Ceuta,Mirandes,1.934,3.27,4.38,pinnacle
-Hungary - NB 1,2025-10-18 14:15:00,Paksi,Debreceni VSC,1.714,4.18,4.02,pinnacle
-Qatar - Stars League,2025-10-17 14:30:00,Umm Salal,Al Sadd,5.57,5.62,1.392,pinnacle
-Bulgaria - First League,2025-10-18 14:30:00,Ludogorets Razgrad,Spartak Varna,1.102,8.84,19.83,pinnacle
+England - National League,2025-10-18 14:00:00,Morecambe,Southend United,4.8,4.19,1.595,pinnacle
+Spain - Segunda Division,2025-10-18 14:15:00,Ceuta,Mirandes,1.877,3.32,4.57,pinnacle
+Hungary - NB 1,2025-10-18 14:15:00,Paksi,Debreceni VSC,1.714,4.17,4.01,pinnacle
+Qatar - Stars League,2025-10-17 14:30:00,Umm Salal,Al Sadd,5.58,5.66,1.389,pinnacle
+Bulgaria - First League,2025-10-18 14:30:00,Ludogorets Razgrad,Spartak Varna,1.102,8.79,19.76,pinnacle
 Netherlands - Eerste Divisie,2025-10-18 14:30:00,De Graafschap,TOP Oss,1.358,5.5,6.85,pinnacle
+Uzbekistan - Super League,2025-10-16 14:30:00,Nasaf,Kokand 1912,1.266,5.23,10.6,pinnacle
+Slovakia - 2. Liga,2025-10-17 16:00:00,Dukla Banska Bystrica,Petrzalka,1.403,4.73,6.2,pinnacle
 Poland - 1st Liga,2025-10-19 10:00:00,Polonia Bytom,Odra Opole,1.649,3.72,5.05,pinnacle
 Sweden - Superettan,2025-10-18 15:00:00,Falkenbergs,Orgryte,3.16,3.89,2.05,pinnacle
-Qatar - Stars League,2025-10-18 14:30:00,Al-Shamal,Al Wakrah,2.38,3.6,2.72,pinnacle
-Qatar - Stars League,2025-10-18 16:30:00,Al Arabi Doha,Al Ahli Doha,2.01,3.81,3.25,pinnacle
-South Africa - PSL,2025-10-18 15:30:00,Sekhukhune United,Mamelodi Sundowns,5.15,3.24,1.757,pinnacle
+Qatar - Stars League,2025-10-18 14:30:00,Al-Shamal,Al Wakrah,2.29,3.62,2.83,pinnacle
+Czech Republic - FNL,2025-10-17 15:30:00,Opava,Usti nad Labem,1.84,3.77,3.69,pinnacle
+Czech Republic - FNL,2025-10-17 15:30:00,Vysocina Jihlava,Ceske Budejovice,2.04,3.68,3.17,pinnacle
+Qatar - Stars League,2025-10-18 16:30:00,Al Arabi Doha,Al Ahli Doha,2.11,3.72,3.08,pinnacle
+South Africa - PSL,2025-10-18 15:30:00,Sekhukhune United,Mamelodi Sundowns,6.16,3.4,1.621,pinnacle
 South Africa - PSL,2025-10-18 15:30:00,Magesi,TS Galaxy,2.83,2.65,3.0,pinnacle
-Czech Republic - First Liga,2025-10-18 16:00:00,Slavia Prague,Zlin,1.164,7.37,12.92,pinnacle
-Turkey - 1st League,2025-10-18 16:00:00,Hatayspor,Corum Belediyespor,5.88,4.57,1.456,pinnacle
+Czech Republic - FNL,2025-10-17 16:00:00,Pribram,Artis Brno,3.62,4.0,1.813,pinnacle
+Czech Republic - FNL,2025-10-17 16:00:00,Prostejov,Sparta Prague II,1.97,3.6,3.41,pinnacle
+Slovakia - 2. Liga,2025-10-17 16:00:00,Zlate Moravce,Puchov,1.393,4.71,6.46,pinnacle
+Lithuania - A Lyga,2025-10-17 16:00:00,Kauno Zalgiris,FA Siauliai,1.487,4.14,6.09,pinnacle
+Czech Republic - First Liga,2025-10-18 16:00:00,Slavia Prague,Zlin,1.153,7.7,13.38,pinnacle
+Turkey - 1st League,2025-10-18 16:00:00,Hatayspor,Corum Belediyespor,6.12,4.67,1.432,pinnacle
 Slovakia - Super Liga,2025-10-18 16:00:00,Spartak Trnava,Slovan Bratislava,2.48,3.65,2.57,pinnacle
-Croatia - HNL,2025-10-18 16:00:00,Dinamo Zagreb,Osijek,1.325,4.95,8.35,pinnacle
+Croatia - HNL,2025-10-18 16:00:00,Dinamo Zagreb,Osijek,1.301,5.13,8.91,pinnacle
 Cyprus - 1st Division,2025-10-18 16:00:00,Anorthosis Famagusta,Akritas Chlorakas,1.625,3.92,4.94,pinnacle
 Cyprus - 1st Division,2025-10-18 16:00:00,Apollon Limassol,Omonia Aradippou,1.431,4.05,7.7,pinnacle
-Cyprus - 1st Division,2025-10-18 16:00:00,Enosis Neon Paralimni,AEK Larnaca,8.9,4.62,1.338,pinnacle
+Cyprus - 1st Division,2025-10-18 16:00:00,Enosis Neon Paralimni,AEK Larnaca,9.9,4.84,1.302,pinnacle
+Finland - Kakkonen,2025-10-16 15:30:00,TPV,Ilves II,3.45,4.41,1.757,pinnacle
 Greece - Super League,2025-10-19 16:30:00,Aris Thessaloniki,Panathinaikos,3.17,3.26,2.31,pinnacle
 Greece - Super League,2025-10-19 14:30:00,Volos,Panserraikos,1.689,3.8,4.88,pinnacle
-Greece - Super League,2025-10-19 18:00:00,AEK Athens,PAOK,2.44,2.92,3.3,pinnacle
+Greece - Super League,2025-10-19 18:00:00,AEK Athens,PAOK,2.47,2.97,3.19,pinnacle
 Greece - Super League,2025-10-18 16:30:00,Atromitos,Levadiakos,2.48,3.27,2.9,pinnacle
 Greece - Super League,2025-10-18 17:00:00,Panetolikos,OFI Crete,3.05,3.17,2.43,pinnacle
 Greece - Super League,2025-10-19 13:00:00,Asteras Tripolis,AE Kifisia,1.99,3.39,3.84,pinnacle
 France - Ligue 2,2025-10-18 18:00:00,Saint-Etienne,Le Mans,1.537,4.22,5.71,pinnacle
 France - Ligue 2,2025-10-20 18:45:00,Nancy,Amiens,1.719,3.69,4.81,pinnacle
-Chile - Primera Division,2025-10-19 20:00:00,Union Espanola,Huachipato,1.961,3.59,3.7,pinnacle
-Chile - Primera Division,2025-10-19 15:30:00,Coquimbo Unido,Colo Colo,2.41,3.33,2.94,pinnacle
+Chile - Primera Division,2025-10-19 15:30:00,Coquimbo Unido,Colo Colo,2.42,3.32,2.94,pinnacle
 Chile - Primera Division,2025-10-19 18:00:00,Everton Vina del Mar,Universidad Catolica,2.46,3.28,2.91,pinnacle
 Chile - Primera Division,2025-10-18 20:30:00,Deportes Limache,Cobresal,2.24,3.8,2.88,pinnacle
 Spain - Segunda Division,2025-10-18 16:30:00,Real Zaragoza,Cultural Leonesa,1.746,3.66,4.81,pinnacle
 England - National League,2025-10-18 16:30:00,Sutton United,Hartlepool United,2.63,3.43,2.54,pinnacle
 England - National League,2025-10-18 16:30:00,Carlisle United,Forest Green Rovers,2.49,3.4,2.7,pinnacle
-Norway - 1st Division,2025-10-17 17:00:00,Lillestrom SK,Lyn,1.411,4.45,7.34,pinnacle
+Norway - 1st Division,2025-10-17 17:00:00,Lillestrom SK,Lyn,1.406,4.49,7.36,pinnacle
+Sweden - Division 1 Sodra,2025-10-17 17:00:00,IFK Skovde,Trollhattan,4.19,4.11,1.675,pinnacle
+Sweden - Division 1 Sodra,2025-10-17 17:00:00,Lunds,Angelholms,2.31,3.45,2.8,pinnacle
+Denmark - 2nd Division,2025-10-17 17:00:00,Skive,Vendsyssel,2.91,3.36,2.26,pinnacle
+Denmark - 2nd Division,2025-10-17 17:00:00,Roskilde,Fremad Amager,1.427,4.45,6.27,pinnacle
+Denmark - 2nd Division,2025-10-17 17:00:00,Naestved,Akademisk Boldklub,3.42,3.64,1.934,pinnacle
 Egypt - Premier League,2025-10-17 17:00:00,Al Mokawloon Al Arab,ENPPI,2.49,2.72,3.43,pinnacle
-Switzerland - Challenge League,2025-10-17 17:30:00,Rapperswil-Jona,Stade Nyonnais,1.675,4.03,4.42,pinnacle
+Switzerland - Challenge League,2025-10-17 17:30:00,Rapperswil-Jona,Stade Nyonnais,1.645,4.07,4.55,pinnacle
 Poland - 1st Liga,2025-10-18 17:30:00,Stal Rzeszow,LKS Lodz,2.97,3.62,2.2,pinnacle
 Poland - 1st Liga,2025-10-18 17:30:00,GKS Tychy,Wieczysta Krakow,3.36,3.63,2.02,pinnacle
 Poland - 1st Liga,2025-10-18 17:30:00,Chrobry Glogow,Polonia Warsaw,2.68,3.55,2.43,pinnacle
+England - League Cup Women,2025-10-16 18:00:00,Durham,Liverpool,6.46,4.5,1.384,pinnacle
 Austria - 2. Liga,2025-10-18 18:00:00,Admira Wacker,Austria Salzburg,1.523,4.41,5.25,pinnacle
 Austria - 2. Liga,2025-10-18 18:00:00,Sturm Graz II,First Vienna,3.35,3.55,2.05,pinnacle
-South Africa - PSL,2025-10-18 18:00:00,Stellenbosch,Golden Arrows,1.757,3.16,5.37,pinnacle
+South Africa - PSL,2025-10-18 18:00:00,Stellenbosch,Golden Arrows,1.699,3.19,5.88,pinnacle
 Belgium - Challenger Pro League,2025-10-18 18:00:00,RWDM Brussels,Club NXT,1.492,4.52,5.46,pinnacle
-Belgium - Challenger Pro League,2025-10-18 18:00:00,Gent II,KV Kortrijk,4.72,3.93,1.649,pinnacle
-Belgium - Challenger Pro League,2025-10-18 18:00:00,RSCA Futures,Lommel,3.98,3.82,1.793,pinnacle
-Peru - Liga 1,2025-10-18 18:00:00,Los Chankas,Juan Pablo II College,1.813,3.44,4.25,pinnacle
-Switzerland - Challenge League,2025-10-17 18:15:00,Etoile Carouge,Neuchatel Xamax,3.52,3.5,2.01,pinnacle
+Belgium - Challenger Pro League,2025-10-18 18:00:00,Gent II,KV Kortrijk,5.06,4.12,1.581,pinnacle
+Belgium - Challenger Pro League,2025-10-18 18:00:00,RSCA Futures,Lommel,3.98,3.75,1.813,pinnacle
+Peru - Liga 1,2025-10-18 18:00:00,Los Chankas,Juan Pablo II College,1.724,3.54,4.61,pinnacle
+Switzerland - Challenge League,2025-10-17 18:15:00,Etoile Carouge,Neuchatel Xamax,3.63,3.53,1.961,pinnacle
 Switzerland - Challenge League,2025-10-17 18:15:00,Stade Lausanne Ouchy,Aarau,2.54,3.37,2.67,pinnacle
-Slovenia - Prva Liga,2025-10-18 18:15:00,Celje,Olimpija Ljubljana,1.653,3.73,5.02,pinnacle
-Hungary - NB 1,2025-10-18 18:30:00,Gyori ETO,Diosgyori VTK,1.515,4.52,5.16,pinnacle
-Scotland - Championship,2025-10-17 18:45:00,Dunfermline Athletic,Raith Rovers,2.96,2.94,2.58,pinnacle
-Argentina - Liga Pro,2025-10-18 18:45:00,Independiente Rivadavia,Banfield,1.9,3.37,4.37,pinnacle
-Spain - Segunda Division,2025-10-18 19:00:00,Real Sociedad II,Huesca,2.97,2.79,2.83,pinnacle
-Peru - Liga 1,2025-10-18 20:15:00,Comerciantes Unidos,Alianza Atletico,2.21,2.92,3.54,pinnacle
-Paraguay - Division Profesional,2025-10-17 20:30:00,Sportivo Luqueno,Sportivo Trinidense,2.92,3.29,2.39,pinnacle
-Argentina - Liga Pro,2025-10-18 21:00:00,Boca Juniors,Belgrano,1.769,2.97,5.37,pinnacle
+Slovenia - Prva Liga,2025-10-18 18:15:00,Celje,Olimpija Ljubljana,1.645,3.77,5.03,pinnacle
+Italy - Serie C Group A,2025-10-17 18:30:00,Novara,Arzignano Valchiampo,2.07,3.05,3.74,pinnacle
+Italy - Serie C Group A,2025-10-17 18:30:00,Alcione,Internazionale U23,3.31,2.94,2.29,pinnacle
+Italy - Serie C Group B,2025-10-17 18:30:00,Torres,Forli,2.3,2.93,3.32,pinnacle
+Hungary - NB 1,2025-10-18 18:30:00,Gyori ETO,Diosgyori VTK,1.51,4.56,5.18,pinnacle
+Scotland - Championship,2025-10-17 18:45:00,Dunfermline Athletic,Raith Rovers,3.02,2.82,2.63,pinnacle
+Argentina - Liga Pro,2025-10-18 18:45:00,Independiente Rivadavia,Banfield,1.9,3.36,4.4,pinnacle
+Spain - Segunda Division,2025-10-18 19:00:00,Real Sociedad II,Huesca,3.13,2.87,2.62,pinnacle
+Colombia - Primera A,2025-10-18 19:00:00,Deportivo Pasto,Atletico Nacional,5.87,3.54,1.613,pinnacle
+Spain - Primera RFEF Group 2,2025-10-17 19:15:00,FC Cartagena,Algeciras,2.07,3.4,3.33,pinnacle
+Peru - Liga 1,2025-10-18 20:15:00,Comerciantes Unidos,Alianza Atletico,2.15,2.94,3.67,pinnacle
+Paraguay - Division Profesional,2025-10-17 20:30:00,Sportivo Luqueno,Sportivo Trinidense,2.97,3.34,2.33,pinnacle
+Argentina - Liga Pro,2025-10-18 21:00:00,Boca Juniors,Belgrano,1.793,2.98,6.2,pinnacle
 Colombia - Primera A,2025-10-18 21:10:00,Aguilas Doradas,Alianza FC,2.12,3.18,3.56,pinnacle
+Bolivia - Primera Division,2025-10-17 21:30:00,Real Tomayapo,Guabira,2.13,3.17,2.89,pinnacle
+Venezuela - Primera Division,2025-10-17 21:30:00,Academia Puerto Cabello,Deportivo La Guaira,3.53,2.93,2.08,pinnacle
 USA - USL Championship,2025-10-17 22:00:00,Lexington SC,Sacramento Republic,2.5,3.2,2.84,pinnacle
 Brazil - Serie B,2025-10-17 23:00:00,Amazonas,Gremio Novorizontino,3.65,2.95,2.26,pinnacle
 Uruguay - Primera Division,2025-10-17 23:00:00,Boston River,Danubio,2.29,3.18,3.29,pinnacle
-Ecuador - Serie A,2025-10-17 23:00:00,Orense,Independiente del Valle,3.08,3.16,2.36,pinnacle
-Peru - Liga 1,2025-10-18 23:00:00,Cienciano,Cusco,2.52,3.08,2.61,pinnacle
+Ecuador - Serie A,2025-10-17 23:00:00,Orense,Independiente del Valle,3.13,3.01,2.42,pinnacle
+Peru - Liga 1,2025-10-18 23:00:00,Cienciano,Cusco,2.39,3.08,2.77,pinnacle
+Ecuador - Serie B,2025-10-15 23:00:00,Leones del Norte,San Antonio de Cotacachi,1.502,3.7,7.47,pinnacle
 Mexico - Liga de Expansión MX,2025-10-18 01:00:00,Correcaminos UAT,Dorados,1.99,3.66,3.43,pinnacle
 Mexico - Liga de Expansión MX,2025-10-18 01:00:00,Tepatitlan,Cancun,1.99,3.36,3.71,pinnacle
 Argentina - Liga Pro,2025-10-19 01:15:00,Talleres de Cordoba,River Plate,3.12,3.11,2.46,pinnacle
 Ecuador - Serie A,2025-10-18 01:15:00,LDU Quito,Barcelona SC,1.632,3.74,5.18,pinnacle
-USA - National Womens Soccer League,2025-10-18 02:00:00,Seattle Reign,Utah Royals,2.22,3.62,2.79,pinnacle
-USA - National Womens Soccer League,2025-10-18 02:00:00,Bay FC,North Carolina Courage,2.57,3.18,2.63,pinnacle
+Colombia - Primera A,2025-10-19 01:30:00,Deportivo Cali,America de Cali,3.14,2.97,2.44,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-16 02:00:00,AFF Guatemala,Santa Lucia Cotzumalguapa,1.9,2.85,4.12,pinnacle
+USA - National Womens Soccer League,2025-10-18 02:00:00,Seattle Reign,Utah Royals,2.08,3.66,3.02,pinnacle
+USA - National Womens Soccer League,2025-10-18 02:00:00,Bay FC,North Carolina Courage,2.74,3.18,2.47,pinnacle
 Mexico - Liga de Expansión MX,2025-10-18 02:00:00,Leones Negros UDeG,Alebrijes de Oaxaca,1.378,4.77,7.11,pinnacle
 Russia - First League,2025-10-18 05:00:00,SKA-Khabarovsk,Sokol Saratov,1.952,3.3,4.03,pinnacle
 Japan - J2 League,2025-10-18 05:00:00,Omiya Ardija,Fujieda MYFC,1.884,3.82,3.75,pinnacle
@@ -677,48 +632,41 @@ Korea Republic - K League 2,2025-10-19 05:00:00,Chungnam Asan,Gimpo,2.19,3.32,3.
 Korea Republic - K League 2,2025-10-19 05:00:00,Gyeongnam,Seongnam FC,3.44,3.36,2.11,pinnacle
 Korea Republic - K League 2,2025-10-19 05:00:00,Ansan Greeners,Incheon United,5.87,4.12,1.526,pinnacle
 Korea Republic - K League 2,2025-10-19 05:00:00,Seoul E-Land,Busan IPark,2.75,3.18,2.62,pinnacle
-England - Premier League Cup U21,2025-10-15 18:00:00,West Bromwich Albion,Exeter City,1.714,4.91,3.28,pinnacle
-FIFA - World Cup Qualifiers Africa,2025-10-14 19:00:00,Senegal,Mauritania,1.15,6.23,35.39,pinnacle
-FIFA - World Cup Qualifiers Africa,2025-10-14 19:00:00,DR Congo,Sudan,1.245,5.52,13.17,pinnacle
-FIFA - World Cup Qualifiers Africa,2025-10-14 19:00:00,Gabon,Burundi,1.294,5.0,11.25,pinnacle
 Korea Republic - K League 2,2025-10-19 07:30:00,Chungbuk Cheongju,Jeonnam Dragons,4.23,3.85,1.757,pinnacle
-Korea Republic - K League 2,2025-10-19 07:30:00,Hwaseong,Suwon Bluewings,5.35,3.69,1.641,pinnacle
+Korea Republic - K League 2,2025-10-19 07:30:00,Hwaseong,Suwon Bluewings,5.35,3.67,1.645,pinnacle
 Korea Republic - K League 2,2025-10-19 07:30:00,Bucheon FC 1995,Cheonan City,1.781,3.94,4.0,pinnacle
 Japan - J2 League,2025-10-18 08:00:00,V-Varen Nagasaki,Ventforet Kofu,1.564,4.15,5.49,pinnacle
 Japan - J2 League,2025-10-18 08:00:00,Jubilo Iwata,Tokushima Vortis,2.42,3.28,2.97,pinnacle
 Indonesia - Super League,2025-10-18 08:30:00,Borneo Samarinda,Persik Kediri,1.578,3.65,6.0,pinnacle
 Austria - 2. Liga,2025-10-19 08:30:00,Hertha Wels,Rapid Vienna II,2.25,3.81,2.78,pinnacle
-Czech Republic - 3. Liga MSFL,2025-10-15 13:30:00,Vitkovice,Sigma Olomouc II,3.12,4.07,1.877,pinnacle
-Slovakia - Cup,2025-10-15 15:00:00,Nitra,Namestovo,1.869,3.51,3.07,pinnacle
-Slovakia - Cup,2025-10-15 12:30:00,FTC Filakovo,Slavia TU Kosice,2.72,3.3,2.24,pinnacle
-Egypt - 2nd Division A,2025-10-16 12:30:00,Aswan,Asyut Petroleum,2.45,2.6,3.43,pinnacle
-Egypt - 2nd Division A,2025-10-16 17:00:00,Telecom Egypt,Tersana,2.68,2.71,2.94,pinnacle
-Egypt - 2nd Division A,2025-10-16 12:30:00,El Qanah,El-Entag El-Harby,1.917,3.08,4.18,pinnacle
-Egypt - 2nd Division A,2025-10-16 15:00:00,FC Masar,El Sekka El Hadid,2.28,2.64,3.72,pinnacle
-Uruguay - Cup,2025-10-16 00:00:00,Defensor Sporting,Penarol,4.7,2.69,2.0,pinnacle
-Egypt - 2nd Division A,2025-10-16 12:30:00,El Daklyeh,Abu Qair Semad,3.85,2.76,2.16,pinnacle
+Egypt - 2nd Division A,2025-10-16 12:30:00,Aswan,Asyut Petroleum,2.49,2.52,3.5,pinnacle
+Egypt - 2nd Division A,2025-10-16 17:00:00,Telecom Egypt,Tersana,2.9,2.75,2.66,pinnacle
+Egypt - 2nd Division A,2025-10-16 12:30:00,El Qanah,El-Entag El-Harby,1.68,3.23,5.55,pinnacle
+Egypt - 2nd Division A,2025-10-16 15:00:00,FC Masar,El Sekka El Hadid,2.33,2.56,3.78,pinnacle
+Uruguay - Cup,2025-10-16 00:00:00,Defensor Sporting,Penarol,5.37,2.85,1.826,pinnacle
+Egypt - 2nd Division A,2025-10-16 12:30:00,El Daklyeh,Abu Qair Semad,4.16,2.36,2.38,pinnacle
 Turkey - 1st League,2025-10-19 10:30:00,Keciorengucu,Sivasspor,2.27,3.3,3.1,pinnacle
 Sweden - Superettan,2025-10-19 11:00:00,Utsiktens,Trelleborgs,2.43,3.34,2.86,pinnacle
-Thailand - League 1,2025-10-19 11:00:00,Rayong FC,Prachuap,2.64,3.37,2.56,pinnacle
+Thailand - League 1,2025-10-19 11:00:00,Rayong FC,Prachuap,2.61,3.43,2.56,pinnacle
 Czech Republic - First Liga,2025-10-19 11:00:00,Banik Ostrava,Hradec Kralove,2.15,3.46,3.25,pinnacle
 Hungary - NB 1,2025-10-19 11:15:00,Kazincbarcikai,Kisvarda,3.16,3.47,2.17,pinnacle
-Thailand - League 1,2025-10-19 11:30:00,Chonburi,Chiangrai United,1.826,3.6,4.09,pinnacle
-Indonesia - Super League,2025-10-18 12:00:00,Persebaya Surabaya,Persija Jakarta,2.27,3.58,2.89,pinnacle
-Norway - 1st Division,2025-10-18 12:00:00,Skeid,Stabaek,3.52,4.01,1.884,pinnacle
-Finland - Ykkosliiga,2025-10-18 12:00:00,SJK Akatemia,PK-35,2.94,3.94,2.11,pinnacle
+Thailand - League 1,2025-10-19 11:30:00,Chonburi,Chiangrai United,1.9,3.52,3.89,pinnacle
+Indonesia - Super League,2025-10-18 12:00:00,Persebaya Surabaya,Persija Jakarta,2.36,3.4,2.88,pinnacle
+Norway - 1st Division,2025-10-18 12:00:00,Skeid,Stabaek,4.29,4.29,1.666,pinnacle
+Finland - Ykkosliiga,2025-10-18 12:00:00,SJK Akatemia,PK-35,2.93,4.06,2.08,pinnacle
 Finland - Ykkosliiga,2025-10-18 12:00:00,TPS,FC Lahti,2.99,3.69,2.17,pinnacle
-Finland - Ykkosliiga,2025-10-18 12:00:00,KaPa,SalPa,1.751,4.22,3.81,pinnacle
+Finland - Ykkosliiga,2025-10-18 12:00:00,KaPa,SalPa,1.729,4.36,3.8,pinnacle
 Finland - Ykkosliiga,2025-10-18 12:00:00,JaPS,JIPPO,4.0,4.1,1.729,pinnacle
 Finland - Ykkosliiga,2025-10-18 12:00:00,EIF,HJK Klubi 04,1.591,4.53,4.46,pinnacle
 Spain - Segunda Division,2025-10-19 12:00:00,Leganes,Malaga,1.925,3.29,4.38,pinnacle
-Thailand - League 1,2025-10-19 12:00:00,Kanchanaburi,Uthai Thani,1.943,3.58,3.65,pinnacle
+Thailand - League 1,2025-10-19 12:00:00,Kanchanaburi,Uthai Thani,1.819,3.78,3.9,pinnacle
 Bulgaria - First League,2025-10-19 12:00:00,Dobrudzha Dobrich,CSKA Sofia,8.33,4.71,1.344,pinnacle
-Poland - 1st Liga,2025-10-19 12:30:00,Slask Wroclaw,Stal Mielec,1.568,4.23,5.0,pinnacle
+Poland - 1st Liga,2025-10-19 12:30:00,Slask Wroclaw,Stal Mielec,1.581,4.16,4.99,pinnacle
 Sweden - Superettan,2025-10-19 13:00:00,Landskrona,Umea,1.68,3.95,4.59,pinnacle
 Sweden - Superettan,2025-10-19 13:00:00,Helsingborgs,Orebro SK,2.09,3.92,3.04,pinnacle
-Denmark - Division 1,2025-10-19 13:00:00,Lyngby,Aarhus Fremad,1.934,3.63,3.69,pinnacle
+Denmark - Division 1,2025-10-19 13:00:00,Lyngby,Aarhus Fremad,1.961,3.69,3.56,pinnacle
 Turkey - 1st League,2025-10-19 13:00:00,Serik Belediyespor,Amed Sportif Faliyetler,4.38,4.0,1.684,pinnacle
-Turkey - 1st League,2025-10-19 13:00:00,Igdir Belediyespor,Boluspor,1.628,4.4,4.31,pinnacle
+Turkey - 1st League,2025-10-19 13:00:00,Igdir Belediyespor,Boluspor,1.641,4.38,4.26,pinnacle
 Slovakia - Super Liga,2025-10-19 13:30:00,FC Kosice,Zemplin Michalovce,2.02,3.89,3.18,pinnacle
 South Africa - PSL,2025-10-19 13:30:00,Marumo Gallants,Chippa United,2.08,2.75,4.5,pinnacle
 Czech Republic - First Liga,2025-10-19 13:30:00,Slovacko,Sparta Prague,7.99,4.94,1.347,pinnacle
@@ -727,76 +675,79 @@ Norway - 1st Division,2025-10-18 14:00:00,Egersunds,Raufoss,1.714,3.98,4.33,pinn
 Norway - 1st Division,2025-10-18 14:00:00,Odd BK,Ranheim,2.28,3.64,2.88,pinnacle
 Norway - 1st Division,2025-10-18 14:00:00,Sogndal,Start,3.03,3.61,2.2,pinnacle
 Norway - 1st Division,2025-10-18 14:00:00,Mjondalen,Aalesunds,4.83,4.54,1.561,pinnacle
-Norway - 1st Division,2025-10-18 14:00:00,Hodd,Asane Fotball,2.36,3.42,2.9,pinnacle
+Norway - 1st Division,2025-10-18 14:00:00,Hodd,Asane Fotball,2.25,3.25,3.25,pinnacle
 Scotland - Championship,2025-10-18 14:00:00,Arbroath,St Johnstone,5.47,4.13,1.54,pinnacle
 Scotland - Championship,2025-10-18 14:00:00,Partick Thistle,Ross County,1.769,3.82,4.1,pinnacle
-Norway - 1st Division,2025-10-18 14:00:00,Moss,Kongsvinger,3.07,3.96,2.07,pinnacle
+Norway - 1st Division,2025-10-18 14:00:00,Moss,Kongsvinger,3.36,4.18,1.892,pinnacle
 Scotland - Championship,2025-10-18 14:00:00,Queens Park,Airdrieonians,2.21,3.45,3.09,pinnacle
 Scotland - Championship,2025-10-18 14:00:00,Ayr United,Greenock Morton,1.793,3.46,4.45,pinnacle
-Belgium - Challenger Pro League,2025-10-19 14:00:00,Lierse Kempenzonen,RFC Liege,2.59,3.64,2.47,pinnacle
+Belgium - Challenger Pro League,2025-10-19 14:00:00,Lierse Kempenzonen,RFC Liege,2.47,3.64,2.58,pinnacle
 Egypt - Premier League,2025-10-18 14:00:00,El Gounah,National Bank of Egypt,4.38,2.9,2.05,pinnacle
-Belgium - Challenger Pro League,2025-10-19 14:00:00,Patro Eisden Maasmechelen,RFC Seraing,1.543,4.06,5.53,pinnacle
+Belgium - Challenger Pro League,2025-10-19 14:00:00,Patro Eisden Maasmechelen,RFC Seraing,1.526,4.18,5.56,pinnacle
 Croatia - HNL,2025-10-19 14:00:00,Istra 1961,Hajduk Split,3.73,3.16,2.07,pinnacle
-Spain - Segunda Division,2025-10-19 14:15:00,Castellon,Albacete,1.775,3.94,4.22,pinnacle
-Spain - Segunda Division,2025-10-19 14:15:00,Real Valladolid,Sporting Gijon,1.917,3.31,4.39,pinnacle
+Spain - Segunda Division,2025-10-19 14:15:00,Castellon,Albacete,1.746,3.98,4.34,pinnacle
+Spain - Segunda Division,2025-10-19 14:15:00,Real Valladolid,Sporting Gijon,1.917,3.3,4.37,pinnacle
 Bulgaria - First League,2025-10-19 14:30:00,Cherno More,Levski Sofia,3.72,2.86,2.23,pinnacle
-Cyprus - 1st Division,2025-10-19 15:00:00,Ypsonas,Omonia Nicosia,7.24,4.94,1.359,pinnacle
+Canada - Northern Super League Women,2025-10-15 21:30:00,Halifax Tides,Ottawa Rapid FC,3.91,3.47,1.775,pinnacle
+Poland - 2nd Liga,2025-10-17 17:45:00,Unia Skierniewice,GKS Jastrzebie,1.306,5.13,8.1,pinnacle
+Poland - 2nd Liga,2025-10-17 16:00:00,Warta Poznan,Hutnik Krakow,1.884,3.76,3.46,pinnacle
+Cyprus - 1st Division,2025-10-19 15:00:00,Ypsonas,Omonia Nicosia,6.96,4.85,1.377,pinnacle
 South Africa - PSL,2025-10-22 17:30:00,Kaizer Chiefs,Siwelele,1.735,3.24,5.36,pinnacle
 Slovenia - Prva Liga,2025-10-19 15:30:00,Bravo,Primorje,1.558,4.4,4.88,pinnacle
 Poland - 1st Liga,2025-10-19 15:30:00,Gornik Leczna,Znicz Pruszkow,2.27,3.59,2.88,pinnacle
-Turkey - 1st League,2025-10-19 16:00:00,Esenler Erokspor,Bodrumspor,3.06,3.35,2.27,pinnacle
-Slovakia - Super Liga,2025-10-19 16:00:00,DAC 1904,Zilina,1.625,3.7,5.34,pinnacle
-Cyprus - 1st Division,2025-10-19 16:00:00,APOEL Nicosia,Olympiakos Nicosia,1.245,5.5,11.12,pinnacle
-Cyprus - 1st Division,2025-10-19 16:00:00,Aris Limassol,AEL Limassol,1.239,5.79,9.78,pinnacle
-Hungary - NB 1,2025-10-19 16:00:00,Ujpest,Ferencvaros,4.07,3.93,1.751,pinnacle
-Israel - Premier League,2025-10-18 16:15:00,Hapoel Petah Tikva,Hapoel Jerusalem,1.819,3.97,3.73,pinnacle
-Israel - Premier League,2025-10-18 16:15:00,Bnei Sakhnin,Ironi Tiberias,2.56,3.08,2.85,pinnacle
-Croatia - HNL,2025-10-19 16:15:00,HNK Gorica,Varazdin,2.74,2.95,2.78,pinnacle
+Turkey - 1st League,2025-10-19 16:00:00,Esenler Erokspor,Bodrumspor,3.05,3.38,2.26,pinnacle
+Slovakia - Super Liga,2025-10-19 16:00:00,DAC 1904,Zilina,1.543,3.88,5.94,pinnacle
+Cyprus - 1st Division,2025-10-19 16:00:00,APOEL Nicosia,Olympiakos Nicosia,1.217,5.59,12.49,pinnacle
+Cyprus - 1st Division,2025-10-19 16:00:00,Aris Limassol,AEL Limassol,1.228,5.93,10.17,pinnacle
+Hungary - NB 1,2025-10-19 16:00:00,Ujpest,Ferencvaros,4.0,3.91,1.769,pinnacle
+Israel - Premier League,2025-10-18 16:15:00,Hapoel Petah Tikva,Hapoel Jerusalem,1.9,3.89,3.49,pinnacle
+Israel - Premier League,2025-10-18 16:15:00,Bnei Sakhnin,Ironi Tiberias,2.43,3.12,3.0,pinnacle
+Croatia - HNL,2025-10-19 16:15:00,HNK Gorica,Varazdin,2.72,2.98,2.76,pinnacle
 Israel - Premier League,2025-10-18 16:30:00,Maccabi Bnei Reineh,Hapoel Haifa,2.78,3.43,2.41,pinnacle
 Israel - Premier League,2025-10-18 16:30:00,Hapoel Kiryat Shmona,Hapoel Beer Sheva,7.88,5.18,1.322,pinnacle
-Spain - Segunda Division,2025-10-19 16:30:00,Racing Santander,Deportivo La Coruna,2.5,3.07,3.09,pinnacle
-USA - National Womens Soccer League,2025-10-18 16:30:00,Washington Spirit,Orlando Pride,2.19,3.4,2.99,pinnacle
-Spain - Segunda Division,2025-10-19 16:30:00,Cordoba,Almeria,2.78,3.45,2.5,pinnacle
+Spain - Segunda Division,2025-10-19 16:30:00,Racing Santander,Deportivo La Coruna,2.47,3.18,3.04,pinnacle
+USA - National Womens Soccer League,2025-10-18 16:30:00,Washington Spirit,Orlando Pride,2.38,3.2,2.85,pinnacle
+Spain - Segunda Division,2025-10-19 16:30:00,Cordoba,Almeria,2.74,3.35,2.6,pinnacle
 Czech Republic - First Liga,2025-10-19 16:30:00,Jablonec,Dukla Prague,1.448,4.52,6.34,pinnacle
-Israel - Premier League,2025-10-18 17:00:00,Maccabi Haifa,Maccabi Netanya,1.534,4.37,5.15,pinnacle
-Egypt - Premier League,2025-10-18 17:00:00,Ismaily,Haras El Hodood,2.82,2.74,2.95,pinnacle
-Bulgaria - First League,2025-10-19 17:00:00,Lokomotiv Sofia,CSKA 1948,3.96,3.08,2.04,pinnacle
-Argentina - Liga Pro,2025-10-19 18:00:00,Estudiantes de La Plata,Gimnasia La Plata,1.555,3.96,6.23,pinnacle
-Argentina - Liga Pro,2025-10-19 18:00:00,Sarmiento de Junin,Velez Sarsfield,3.36,2.84,2.51,pinnacle
+Israel - Premier League,2025-10-18 17:00:00,Maccabi Haifa,Maccabi Netanya,1.48,4.51,5.63,pinnacle
+Egypt - Premier League,2025-10-18 17:00:00,Ismaily,Haras El Hodood,2.78,2.75,2.97,pinnacle
+Bulgaria - First League,2025-10-19 17:00:00,Lokomotiv Sofia,CSKA 1948,3.92,3.1,2.04,pinnacle
+Argentina - Liga Pro,2025-10-19 18:00:00,Estudiantes de La Plata,Gimnasia La Plata,1.598,3.76,6.08,pinnacle
+Argentina - Liga Pro,2025-10-19 18:00:00,Sarmiento de Junin,Velez Sarsfield,3.52,2.86,2.41,pinnacle
 Slovenia - Prva Liga,2025-10-19 18:15:00,Koper,Maribor,2.53,3.37,2.68,pinnacle
 Uruguay - Primera Division,2025-10-18 18:30:00,Montevideo City Torque,Cerro,1.617,3.88,5.41,pinnacle
 Brazil - Serie B,2025-10-18 19:00:00,Atletico Goianiense,Vila Nova,1.813,3.23,5.03,pinnacle
-Spain - Segunda Division,2025-10-19 19:00:00,Las Palmas,Eibar,1.97,2.9,4.99,pinnacle
+Spain - Segunda Division,2025-10-19 19:00:00,Las Palmas,Eibar,1.99,2.91,4.87,pinnacle
 Colombia - Primera A,2025-10-19 19:00:00,La Equidad,Deportes Tolima,4.21,3.13,1.952,pinnacle
-Iceland - Premier League,2025-10-18 19:15:00,Breidablik,Vikingur Reykjavik,1.826,4.09,3.6,pinnacle
-Argentina - Liga Pro,2025-10-19 20:00:00,Huracan,Central Cordoba,1.98,2.99,4.7,pinnacle
-Brazil - Cup,2025-10-19 20:00:00,Vasco da Gama,Fluminense,2.72,3.07,2.77,pinnacle
-Brazil - Cup,2025-10-19 20:00:00,Cruzeiro,Corinthians,1.826,3.38,4.61,pinnacle
-Peru - Liga 1,2025-10-19 20:00:00,Atletico Grau,UTC de Cajamarca,1.406,4.5,6.93,pinnacle
-Paraguay - Division Profesional,2025-10-18 20:30:00,Libertad Asuncion,Sportivo Ameliano,1.641,3.77,5.05,pinnacle
-Ecuador - Serie A,2025-10-18 20:30:00,Mushuc Runa,Vinotinto Ecuador,1.97,3.46,3.69,pinnacle
-Argentina - Liga Pro,2025-10-19 21:00:00,San Martin de San Juan,Independiente,3.61,2.83,2.39,pinnacle
-Argentina - Liga Pro,2025-10-19 21:00:00,Rosario Central,Platense,1.793,3.27,5.27,pinnacle
+Iceland - Premier League,2025-10-18 19:15:00,Breidablik,Vikingur Reykjavik,1.793,4.01,3.8,pinnacle
+Peru - Liga 1,2025-10-19 20:00:00,Atletico Grau,UTC de Cajamarca,1.408,4.47,6.95,pinnacle
+Paraguay - Division Profesional,2025-10-18 20:30:00,Libertad Asuncion,Sportivo Ameliano,1.645,3.75,5.05,pinnacle
+Ecuador - Serie A,2025-10-18 20:30:00,Mushuc Runa,Vinotinto Ecuador,1.769,3.66,4.31,pinnacle
+Argentina - Liga Pro,2025-10-19 21:00:00,San Martin de San Juan,Independiente,3.48,2.78,2.48,pinnacle
+Argentina - Liga Pro,2025-10-19 21:00:00,Rosario Central,Platense,1.763,2.62,5.31,pinnacle
 Colombia - Primera A,2025-10-19 21:10:00,Llaneros,Once Caldas,2.69,3.09,2.7,pinnacle
 Uruguay - Primera Division,2025-10-18 21:30:00,Nacional de Football,Miramar Misiones,1.257,5.88,9.62,pinnacle
-Brazil - Serie B,2025-10-18 21:30:00,America Mineiro,CRB,2.11,3.14,3.79,pinnacle
+Brazil - Serie B,2025-10-18 21:30:00,America Mineiro,CRB,2.1,3.15,3.81,pinnacle
 USA - USL Championship,2025-10-18 22:00:00,Charleston Battery,Detroit City,1.584,4.08,5.07,pinnacle
+Chile - Primera B,2025-10-17 21:00:00,Santiago Morning,Cobreloa,2.98,3.43,2.19,pinnacle
+Chile - Primera B,2025-10-17 18:30:00,Deportes Recoleta,CSD Rangers,2.57,2.86,2.89,pinnacle
 Paraguay - Division Profesional,2025-10-17 23:00:00,2 de Mayo,Nacional Asuncion,2.85,3.01,2.62,pinnacle
 USA - USL Championship,2025-10-18 23:00:00,Indy Eleven,Loudoun United,2.23,3.58,2.95,pinnacle
 USA - USL Championship,2025-10-19 02:00:00,Monterey Bay,Pittsburgh Riverhounds,3.35,3.32,2.14,pinnacle
 USA - USL Championship,2025-10-18 23:30:00,Tampa Bay Rowdies,Hartford Athletic,2.29,3.41,2.98,pinnacle
-USA - USL Championship,2025-10-18 22:00:00,New Mexico United,Oakland Roots,1.934,3.97,3.35,pinnacle
-USA - USL Championship,2025-10-19 00:00:00,Colorado Springs Switchbacks,Las Vegas Lights,1.602,3.97,5.08,pinnacle
-USA - USL Championship,2025-10-19 01:00:00,El Paso Locomotive,FC Tulsa,2.1,3.55,3.23,pinnacle
-Peru - Liga 1,2025-10-19 22:30:00,Deportivo Garcilaso,Sporting Cristal,2.22,3.38,2.79,pinnacle
+USA - USL Championship,2025-10-18 22:00:00,New Mexico United,Oakland Roots,1.909,3.99,3.4,pinnacle
+USA - USL Championship,2025-10-19 00:00:00,Colorado Springs Switchbacks,Las Vegas Lights,1.526,4.22,5.49,pinnacle
+USA - USL Championship,2025-10-19 01:00:00,El Paso Locomotive,FC Tulsa,2.05,3.56,3.35,pinnacle
+Peru - Liga 1,2025-10-19 22:30:00,Deportivo Garcilaso,Sporting Cristal,2.17,3.33,2.91,pinnacle
 USA - USL Championship,2025-10-18 23:00:00,North Carolina,Rhode Island,2.36,3.34,2.92,pinnacle
 Ecuador - Serie A,2025-10-18 23:00:00,Delfin,Macara,2.37,2.99,3.24,pinnacle
 Paraguay - Division Profesional,2025-10-18 23:00:00,Club Guarani,Deportivo Recoleta,1.617,3.87,5.09,pinnacle
-USA - National Womens Soccer League,2025-10-18 23:30:00,Houston Dash,Kansas City Current,7.73,4.82,1.338,pinnacle
+Brazil - Serie B,2025-10-18 23:30:00,Remo,Athletic Club,1.813,3.36,4.76,pinnacle
+USA - National Womens Soccer League,2025-10-18 23:30:00,Houston Dash,Kansas City Current,8.19,4.7,1.335,pinnacle
 Mexico - Liga de Expansión MX,2025-10-19 00:00:00,Irapuato,Atletico Morelia,1.917,3.66,3.66,pinnacle
 Mexico - Liga de Expansión MX,2025-10-19 00:00:00,Atlante,Venados,1.502,4.26,5.74,pinnacle
-CONMEBOL - Copa Libertadores Femenina,2025-10-15 23:00:00,Corinthians,Ferroviaria SP,1.427,4.43,6.3,pinnacle
-USA - National Womens Soccer League,2025-10-19 02:00:00,San Diego Wave,Chicago Red Stars,1.483,4.31,5.58,pinnacle
+CONMEBOL - Copa Libertadores Femenina,2025-10-15 23:00:00,Corinthians,Ferroviaria SP,1.418,4.15,6.55,pinnacle
+USA - National Womens Soccer League,2025-10-19 02:00:00,San Diego Wave,Chicago Red Stars,1.444,4.4,6.04,pinnacle
 Japan - J2 League,2025-10-19 03:55:00,Kataller Toyama,Consadole Sapporo,3.36,3.47,2.12,pinnacle
 Japan - J2 League,2025-10-19 04:00:00,Imabari,Renofa Yamaguchi,2.06,3.41,3.61,pinnacle
 Chile - Primera Division,2025-10-18 23:00:00,Deportes La Serena,Nublense,2.8,3.37,2.49,pinnacle
@@ -804,101 +755,98 @@ Japan - J2 League,2025-10-19 05:00:00,Oita Trinita,Vegalta Sendai,3.56,3.21,2.16
 Japan - J2 League,2025-10-19 05:00:00,Montedio Yamagata,Roasso Kumamoto,2.22,3.51,3.13,pinnacle
 Russia - First League,2025-10-19 07:00:00,Yenisey Krasnoyarsk,Spartak Kostroma,2.94,3.16,2.48,pinnacle
 Japan - J2 League,2025-10-19 07:00:00,Mito HollyHock,JEF United Chiba,2.43,3.22,3.01,pinnacle
-Indonesia - Super League,2025-10-19 08:30:00,PSM Makassar,Arema FC,2.25,3.41,3.05,pinnacle
+Indonesia - Super League,2025-10-19 08:30:00,PSM Makassar,Arema FC,2.51,3.35,2.71,pinnacle
 Russia - First League,2025-10-19 09:00:00,Chelyabinsk,Arsenal Tula,2.39,3.1,3.13,pinnacle
-England - EFL Trophy,2025-10-15 18:45:00,Mansfield Town,Newcastle United U21,1.223,6.09,10.03,pinnacle
-Slovenia - League Women,2025-10-15 13:00:00,MB Tabor,Gazon,4.04,4.36,1.555,pinnacle
+UAE - U21 Cup,2025-10-16 13:05:00,Sharjah,Shabab Al-Ahli,4.03,3.88,1.628,pinnacle
+Uruguay - Cup,2025-10-17 00:00:00,Racing Club de Montevideo,Plaza Colonia,2.06,3.19,3.5,pinnacle
 Switzerland - Challenge League,2025-10-19 12:00:00,Yverdon-Sport,Bellinzona,1.39,4.32,7.99,pinnacle
 Switzerland - Challenge League,2025-10-19 12:00:00,FC Wil,FC Vaduz,2.86,3.58,2.29,pinnacle
-Indonesia - Super League,2025-10-19 12:00:00,Persijap Jepara,Bali United,3.17,3.29,2.24,pinnacle
-FIFA - World Cup U20,2025-10-15 23:00:00,Argentina,Colombia,1.819,2.9,4.77,pinnacle
-Iceland - Premier League,2025-10-19 14:00:00,Afturelding,Vestri,1.689,3.99,4.35,pinnacle
+Indonesia - Super League,2025-10-19 12:00:00,Persijap Jepara,Bali United,2.84,3.29,2.44,pinnacle
+FIFA - World Cup U20,2025-10-15 23:00:00,Argentina,Colombia,1.628,3.52,6.01,pinnacle
+Iceland - Premier League,2025-10-19 14:00:00,Afturelding,Vestri,1.757,3.99,3.99,pinnacle
 Uruguay - Primera Division,2025-10-19 13:30:00,River Plate Montevideo,Cerro Largo,2.88,3.11,2.59,pinnacle
 Russia - First League,2025-10-19 14:00:00,FC Kamaz,Rodina Moscow,3.69,2.95,2.22,pinnacle
 Egypt - Premier League,2025-10-19 14:00:00,ZED,Petrojet,2.52,2.82,3.24,pinnacle
-Iceland - Premier League,2025-10-19 14:00:00,KA Akureyri,IA Akranes,1.684,4.18,4.19,pinnacle
-Iceland - Premier League,2025-10-19 14:00:00,KR Reykjavik,IBV,2.0,3.88,3.22,pinnacle
+Iceland - Premier League,2025-10-19 14:00:00,KA Akureyri,IA Akranes,1.769,4.06,3.85,pinnacle
+Iceland - Premier League,2025-10-19 14:00:00,KR Reykjavik,IBV,1.877,3.79,3.66,pinnacle
 Bulgaria - First League,2025-10-20 14:30:00,Arda,Septemvri,1.367,4.47,8.29,pinnacle
-Honduras - Reserve League,2025-10-14 21:30:00,Olancho,Real Espana,1.961,3.55,3.2,pinnacle
-Honduras - Reserve League,2025-10-14 20:00:00,Club Deportivo Platense,Juticalpa,2.3,3.38,2.67,pinnacle
-Honduras - Reserve League,2025-10-14 21:00:00,Marathon,CD Victoria,1.39,4.58,5.94,pinnacle
-Honduras - Reserve League,2025-10-14 21:00:00,Olimpia II,CD Choloma,1.167,6.78,9.71,pinnacle
-England - FA Cup Qualification,2025-10-14 18:45:00,Sutton United,Farnham Town,1.338,5.62,6.24,pinnacle
-England - FA Cup Qualification,2025-10-14 18:45:00,St Albans City,Banbury United,2.04,3.63,3.14,pinnacle
 Egypt - Premier League,2025-10-19 17:00:00,Ceramica Cleopatra,Talaea El Gaish,1.719,3.16,5.9,pinnacle
-Bulgaria - First League,2025-10-20 17:00:00,Beroe,Montana,1.833,3.34,4.45,pinnacle
-Poland - 1st Liga,2025-10-20 17:00:00,Puszcza Niepolomice,Wisla Krakow,5.96,4.3,1.483,pinnacle
-Turkey - 1st League,2025-10-20 17:00:00,Istanbulspor,Bandirmaspor,2.52,3.56,2.58,pinnacle
+Bulgaria - First League,2025-10-20 17:00:00,Beroe,Montana,1.943,3.28,4.01,pinnacle
+Poland - 1st Liga,2025-10-20 17:00:00,Puszcza Niepolomice,Wisla Krakow,5.35,4.18,1.543,pinnacle
+Turkey - 1st League,2025-10-20 17:00:00,Istanbulspor,Bandirmaspor,2.58,3.6,2.5,pinnacle
 Israel - Premier League,2025-10-19 17:30:00,Hapoel Tel Aviv,Maccabi Tel Aviv,4.82,4.1,1.606,pinnacle
-England - FA Cup Qualification,2025-10-14 18:45:00,Brackley Town,Woking,2.11,3.28,3.26,pinnacle
 Ecuador - Serie A,2025-10-19 18:00:00,Manta,Tecnico Universitario,2.2,3.19,3.36,pinnacle
 Uruguay - Primera Division,2025-10-19 18:30:00,CA Progreso,Defensor Sporting,3.08,3.18,2.41,pinnacle
 Spain - Segunda Division,2025-10-20 18:30:00,Cadiz,Burgos,2.18,2.97,3.91,pinnacle
+Brazil - Serie B,2025-10-19 19:00:00,Avai,Criciuma,2.1,3.26,3.66,pinnacle
 Brazil - Serie B,2025-10-19 19:00:00,Operario Ferroviario,Volta Redonda,1.709,3.41,5.47,pinnacle
 USA - National Womens Soccer League,2025-10-19 19:00:00,NJ/NY Gotham FC,Racing Louisville,1.558,4.01,5.13,pinnacle
-Iceland - Premier League,2025-10-19 19:15:00,Valur Reykjavik,FH Hafnarfjordur,1.793,4.02,3.8,pinnacle
-Paraguay - Division Profesional,2025-10-19 20:30:00,Cerro Porteno,Olimpia Asuncion,2.44,3.23,2.89,pinnacle
-Ecuador - Serie A,2025-10-19 20:30:00,Aucas,Emelec,1.74,3.64,4.51,pinnacle
-USA - USL Championship,2025-10-19 21:00:00,Birmingham Legion,Miami FC,1.961,3.75,3.44,pinnacle
+Iceland - Premier League,2025-10-19 19:15:00,Valur Reykjavik,FH Hafnarfjordur,1.763,4.09,3.87,pinnacle
+Paraguay - Division Profesional,2025-10-19 20:30:00,Cerro Porteno,Olimpia Asuncion,2.28,3.23,3.14,pinnacle
+Ecuador - Serie A,2025-10-19 20:30:00,Aucas,Emelec,1.689,3.78,4.63,pinnacle
+USA - USL Championship,2025-10-19 21:00:00,Birmingham Legion,Miami FC,1.892,3.88,3.53,pinnacle
 USA - National Womens Soccer League,2025-10-19 21:00:00,Angel City,Portland Thorns,2.44,3.28,2.71,pinnacle
 Uruguay - Primera Division,2025-10-19 21:30:00,Penarol,Montevideo Wanderers,1.29,5.19,10.46,pinnacle
-Uruguay - Primera Division,2025-10-19 22:00:00,Plaza Colonia,Liverpool Montevideo,3.66,3.44,2.03,pinnacle
-Argentina - Liga Pro,2025-10-20 22:00:00,Deportivo Riestra,Instituto,2.41,2.78,3.63,pinnacle
-Argentina - Liga Pro,2025-10-20 22:00:00,CA Tigre,Barracas Central,1.934,3.07,4.8,pinnacle
-Ecuador - Serie A,2025-10-19 23:00:00,Libertad Loja,Universidad Catolica del Ecuador,2.97,3.42,2.29,pinnacle
-Romania - Liga 1,2025-10-16 17:30:00,Csikszereda,CFR Cluj,5.1,4.08,1.595,pinnacle
-Argentina - Liga Pro,2025-10-21 00:15:00,Atletico Tucuman,San Lorenzo,2.5,2.79,3.44,pinnacle
+Brazil - Serie B,2025-10-19 21:30:00,Botafogo SP,Cuiaba,3.07,3.01,2.52,pinnacle
+Brazil - Serie B,2025-10-19 21:30:00,Coritiba,Athletico Paranaense,2.4,3.03,3.24,pinnacle
+Uruguay - Primera Division,2025-10-19 22:00:00,Plaza Colonia,Liverpool Montevideo,3.67,3.38,2.05,pinnacle
+Argentina - Liga Pro,2025-10-20 22:00:00,Deportivo Riestra,Instituto,2.55,2.72,3.44,pinnacle
+Argentina - Liga Pro,2025-10-20 22:00:00,CA Tigre,Barracas Central,2.0,2.99,4.62,pinnacle
+Ecuador - Serie A,2025-10-19 23:00:00,Libertad Loja,Universidad Catolica del Ecuador,2.99,3.34,2.31,pinnacle
+Brazil - Serie B,2025-10-19 23:30:00,Goias,Chapecoense,1.781,3.4,4.93,pinnacle
+Romania - Liga 1,2025-10-16 17:30:00,Csikszereda,CFR Cluj,5.08,4.1,1.625,pinnacle
+Argentina - Liga Pro,2025-10-21 00:15:00,Atletico Tucuman,San Lorenzo,2.63,2.79,3.22,pinnacle
 Peru - Liga 1,2025-10-21 01:15:00,Universitario de Deportes,Ayacucho,1.116,8.3,17.51,pinnacle
-FIFA - World Cup U20,2025-10-15 20:00:00,Morocco,France,3.28,3.2,2.17,pinnacle
-Honduras - Reserve League,2025-10-14 21:00:00,Genesis FC,Lobos UPNFM,2.24,3.47,2.69,pinnacle
-England - FA Cup Qualification,2025-10-14 18:45:00,Harborough Town,Altrincham,2.89,3.92,2.07,pinnacle
-England - FA Cup Qualification,2025-10-14 18:45:00,Truro City,Totton,1.934,3.47,3.56,pinnacle
+Russia - Cup Regions Path,2025-10-16 14:30:00,Fakel Voronezh,Ural Yekaterinburg,2.56,2.86,2.65,pinnacle
+Russia - Cup Regions Path,2025-10-16 14:30:00,Torpedo Moscow,Veles Moscow,1.465,3.98,5.37,pinnacle
+Russia - Cup Regions Path,2025-10-16 17:00:00,Chernomorets Novorossiysk,Kuban Holding Pavlovskaya,1.403,4.31,5.7,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-15 21:00:00,CSD Ipala,San Benito,1.526,3.73,5.49,pinnacle
+Nicaragua - Primera Division,2025-10-16 00:00:00,Managua,Real Madriz,1.221,5.87,8.76,pinnacle
 Indonesia - Super League,2025-10-20 08:30:00,Semen Padang,Bhayangkara,2.61,3.19,2.72,pinnacle
-CONMEBOL - Copa Libertadores Femenina,2025-10-15 19:00:00,Colo Colo,Deportivo Cali,1.952,3.31,3.68,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Long Eaton United,Boldmere St. Michaels,1.462,4.76,4.7,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Bury FC,Wythenshawe Town,1.194,6.18,9.07,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Witton Albion,Avro,3.12,3.6,1.97,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Sutton Coldfield Town,Rugby Town,1.892,4.17,2.97,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Bootle,Atherton Collieries,2.07,3.58,2.94,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Kidsgrove Athletic,Sporting Khalsa,2.75,3.83,2.08,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Mossley,Runcorn Linnets,2.55,3.12,2.55,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Anstey Nomads,Belper Town,1.719,3.94,3.7,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Pontefract Collieries,Bishop Auckland,2.07,3.64,2.89,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Silsden,Bradford Park Avenue,3.9,3.81,1.704,pinnacle
-International - Friendlies,2025-10-15 00:00:00,Colombia,Canada,1.862,3.6,4.2,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Hallam,Grimsby Borough,2.25,3.5,2.66,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,North Ferriby,Ossett United,1.694,3.5,4.37,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Lincoln United,Bridlington Town,2.79,3.95,2.03,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:45:00,Falmouth Town,Exmouth Town,3.72,2.64,2.19,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:45:00,Bishops Cleeve,Swindon Supermarine,1.537,4.33,4.47,pinnacle
-Indonesia - Super League,2025-10-20 12:00:00,Persis Solo,Malut United,2.93,3.22,2.42,pinnacle
-Argentina - Regional League,2025-10-14 20:00:00,Defensores de Puerto Vilelas,Tiro Futbol Club,1.497,3.82,5.68,pinnacle
-Argentina - Regional League,2025-10-14 20:00:00,Estudiantes de Resistencia,Sarmiento de Resistencia II,1.543,3.54,5.75,pinnacle
+Indonesia - Super League,2025-10-20 12:00:00,Persis Solo,Malut United,2.6,3.25,2.68,pinnacle
+Germany - Bundesliga Women,2025-10-16 16:00:00,Koln,Bayer Leverkusen,3.96,3.66,1.787,pinnacle
 Russia - First League,2025-10-20 14:00:00,Volga Ulyanovsk,Ufa,2.22,3.22,3.35,pinnacle
-Egypt - Premier League,2025-10-21 14:00:00,Pyramids FC,Pharco FC,1.289,4.88,11.37,pinnacle
+Egypt - Premier League,2025-10-21 14:00:00,Pyramids FC,Pharco FC,1.285,4.9,11.46,pinnacle
 Portugal - Liga 2,2025-10-19 10:00:00,Porto II,Maritimo,3.12,3.34,2.3,pinnacle
 Portugal - Liga 2,2025-10-19 14:30:00,Penafiel,Feirense,2.67,3.1,2.8,pinnacle
 Russia - First League,2025-10-20 15:00:00,FC Chayka,Ural Yekaterinburg,6.51,4.41,1.452,pinnacle
 Russia - First League,2025-10-20 15:30:00,Chernomorets Novorossiysk,Neftekhimik Nizhnekamsk,1.961,3.36,3.92,pinnacle
-Russia - First League,2025-10-20 16:30:00,Fakel Voronezh,Rotor Volgograd,2.23,2.81,3.9,pinnacle
-Russia - First League,2025-10-20 16:30:00,Torpedo Moscow,Shinnik Yaroslavl,1.8,3.49,4.5,pinnacle
-Israel - Premier League,2025-10-20 17:00:00,Beitar Jerusalem,FC Ashdod,1.438,4.72,5.95,pinnacle
-Uruguay - Primera Division,2025-10-20 19:00:00,Racing Club de Montevideo,Juventud,2.18,3.29,3.42,pinnacle
-Iceland - Premier League,2025-10-20 19:15:00,Fram Reykjavik,Stjarnan,3.03,4.07,2.03,pinnacle
+Russia - First League,2025-10-20 16:30:00,Fakel Voronezh,Rotor Volgograd,2.31,2.71,3.85,pinnacle
+Russia - First League,2025-10-20 16:30:00,Torpedo Moscow,Shinnik Yaroslavl,1.719,3.5,5.03,pinnacle
+Israel - Premier League,2025-10-20 17:00:00,Beitar Jerusalem,FC Ashdod,1.512,4.49,5.26,pinnacle
+Uruguay - Primera Division,2025-10-20 19:00:00,Racing Club de Montevideo,Juventud,2.34,3.24,3.12,pinnacle
+Iceland - Premier League,2025-10-20 19:15:00,Fram Reykjavik,Stjarnan,3.16,4.14,1.961,pinnacle
+Brazil - Serie B,2025-10-20 22:00:00,Ferroviaria SP,Paysandu,2.1,3.2,3.75,pinnacle
 Argentina - Liga Pro,2025-10-21 22:15:00,Union Santa Fe,Defensa y Justicia,2.14,3.04,3.95,pinnacle
-Romania - Liga 1,2025-10-17 17:30:00,Farul Constanta,Arges Pitesti,2.02,3.33,3.77,pinnacle
-Ecuador - Serie A,2025-10-21 00:00:00,El Nacional,Deportivo Cuenca,2.79,3.14,2.57,pinnacle
-Netherlands - U21 Divisie,2025-10-14 18:15:00,Amsterdamsche FC,Emmen,2.57,3.87,2.19,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:30:00,Brixham,Frome Town,3.56,3.6,1.826,pinnacle
-England - Isthmian Division 1 South,2025-10-14 18:45:00,Hastings United,Sittingbourne,3.33,3.71,1.862,pinnacle
-England - Isthmian Division 1 North,2025-10-14 18:45:00,Bowers and Pitsea,Stanway Rovers,1.813,3.77,3.47,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Dunston,Blyth Spartans,1.574,4.21,4.26,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Basford United,Mickleover,2.23,3.48,2.71,pinnacle
-England - Northern League Division 1,2025-10-14 18:45:00,Clitheroe,Stalybridge Celtic,2.55,3.47,2.36,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:45:00,Bristol Manor Farm,Shaftesbury,3.19,4.03,1.833,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:45:00,Winchester City,Melksham Town,1.346,4.96,6.2,pinnacle
-Romania - Liga 1,2025-10-17 23:00:00,UTA Arad,Otelul Galati,2.29,3.25,3.16,pinnacle
-England - Southern Football League Division 1,2025-10-14 18:45:00,Barton Rovers,Thame United,1.892,3.9,3.13,pinnacle
-Ecuador - Serie B,2025-10-15 20:00:00,Imbabura,Vargas Torres,1.934,3.09,4.1,pinnacle
-Scotland - Football League,2025-10-15 18:45:00,East Stirlingshire,Tranent,4.43,4.21,1.571,pinnacle
-Romania - Liga 1,2025-10-18 12:00:00,Universitatea Cluj,Botosani,2.11,3.21,3.61,pinnacle
+Romania - Liga 1,2025-10-17 17:30:00,Farul Constanta,Arges Pitesti,2.04,3.25,3.79,pinnacle
+Ecuador - Serie A,2025-10-21 00:00:00,El Nacional,Deportivo Cuenca,3.07,3.09,2.41,pinnacle
+Jordan - Cup,2025-10-17 16:00:00,Sama Al Sarhan,Kfarsoum,1.454,4.2,5.76,pinnacle
+Jordan - Cup,2025-10-17 16:00:00,Shabab Al Ordon,Sahl Houran,1.375,4.49,6.68,pinnacle
+Ecuador - Serie B,2025-10-16 20:00:00,Atletico Vinotinto,Chacaritas,1.293,4.7,10.39,pinnacle
+Ecuador - Serie B,2025-10-16 20:00:00,Independiente Juniors,Gualaceo,2.38,2.98,2.81,pinnacle
+Egypt - Premier League,2025-10-22 14:00:00,Al Ahly,Al Ittihad Al Sakandary,1.312,4.59,11.23,pinnacle
+Russia - Cup,2025-10-21 15:00:00,Dynamo Makhachkala,Spartak Moscow,4.8,3.63,1.735,pinnacle
+Egypt - Premier League,2025-10-22 17:00:00,Al Masry,Smouha,2.09,2.79,4.47,pinnacle
+Russia - Cup,2025-10-21 17:30:00,CSKA Moscow,Akron Togliatti,1.362,5.16,7.38,pinnacle
+Romania - Liga 1,2025-10-18 12:00:00,Universitatea Cluj,Botosani,2.17,3.19,3.48,pinnacle
+Brazil - Copa Santa Catarina,2025-10-15 23:00:00,Santa Catarina,Brusque,4.97,3.55,1.588,pinnacle
+Romania - Liga 1,2025-10-18 14:30:00,Universitatea Craiova,Unirea Slobozia,1.406,4.49,7.4,pinnacle
+CONCACAF - Champions Cup Women,2025-10-16 00:15:00,Orlando Pride,Pachuca,1.68,4.06,3.6,pinnacle
+Argentina - Liga Pro,2025-10-22 22:30:00,Huracan,Central Cordoba,1.943,2.86,5.33,pinnacle
+Romania - Liga 1,2025-10-18 17:30:00,Metaloglobus Bucuresti,FCSB,7.54,4.67,1.383,pinnacle
+Romania - Liga 1,2025-10-19 14:30:00,UTA Arad,Otelul Galati,2.39,3.16,3.06,pinnacle
+Romania - Liga 1,2025-10-19 17:30:00,Dinamo Bucuresti,Rapid Bucuresti,2.37,3.29,2.99,pinnacle
+Australia - Championship,2025-10-19 05:30:00,Bayswater City,MetroStars,2.92,3.64,2.13,pinnacle
+Australia - Championship,2025-10-17 08:30:00,APIA Leichhardt,Sydney United,1.574,4.09,5.04,pinnacle
+Australia - Championship,2025-10-18 02:00:00,Marconi Stallions,South Hobart,1.131,8.3,14.04,pinnacle
+Australia - Championship,2025-10-18 04:00:00,Wollongong Wolves,Heidelberg United,3.74,3.53,1.892,pinnacle
+Australia - Championship,2025-10-19 05:30:00,NWS Spirit,Avondale,2.99,3.44,2.21,pinnacle
+Australia - Championship,2025-10-19 02:00:00,Canberra Croatia,Preston Lions,3.92,5.17,1.588,pinnacle
+Australia - Championship,2025-10-19 02:00:00,Sydney Olympic,Broadmeadow Magic,1.578,4.97,4.11,pinnacle
+Australia - Championship,2025-10-19 05:30:00,South Melbourne,Moreton City Excelsior,1.68,4.19,3.99,pinnacle
+England - Premier League Cup U21,2025-10-16 18:00:00,Birmingham City,Reading,2.95,3.91,2.02,pinnacle
+Denmark - 2nd Division,2025-10-17 17:00:00,Helsingor,Ishoj,2.33,3.4,2.77,pinnacle
+Panama - Liga Prom,2025-10-16 01:00:00,La Familia,Universidad Latina,13.15,4.53,1.215,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-15 21:00:00,Deportivo Nueva Concepcion,Coatepeque,1.636,3.48,4.83,pinnacle
+Guatemala - Primera Division de Ascenso,2025-10-16 01:00:00,Deportivo Gomerano,Deportivo San Pedro,1.595,3.7,4.5,pinnacle
+Mexico - Copa Promesas MX,2025-10-15 21:30:00,Zacatepec FC,Queretaro U19,1.751,3.69,3.79,pinnacle

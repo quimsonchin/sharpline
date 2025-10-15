@@ -1,1 +1,1 @@
-league,moj_league,home,away,handicap,pin_home_spread_odds,pin_away_spread_odds,pin_home_prob_nv,pin_away_prob_nv,moj_home_spread_odds,moj_away_spread_odds,ev_home,ev_away,ev_home_per_100,ev_away_per_100,match_quality,notes,delta_home,delta_away
+league,moj_league,home,away,pin_handicap,moj_handicap,pin_home_spread_odds,pin_away_spread_odds,pin_home_prob_nv,pin_away_prob_nv,moj_home_spread_odds,moj_away_spread_odds,ev_home,ev_away,ev_home_per_100,ev_away_per_100,match_quality,notes,delta_home,delta_away

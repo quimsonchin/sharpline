@@ -13,26 +13,147 @@ from typing import Optional, List, Dict
 import pandas as pd
 from selenium import webdriver
 from selenium.webdriver.common.by import By
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException, NoSuchElementException
-from webdriver_manager.chrome import ChromeDriverManager
+
+try:
+    from .utils import (
+        create_driver,
+        ensure_absolute_url,
+        load_cache,
+        parse_match_count,
+        persist_cookies,
+        prime_cookies,
+        save_cache,
+    )
+except ImportError:  # pragma: no cover - direct script execution
+    import sys
+    from pathlib import Path
+
+    sys.path.append(str(Path(__file__).resolve().parent))
+    from utils import (
+        create_driver,
+        ensure_absolute_url,
+        load_cache,
+        parse_match_count,
+        persist_cookies,
+        prime_cookies,
+        save_cache,
+    )
 
 
 # Base URL for hockey betting
 HOCKEY_BASE_URL = "https://miseojeu.lotoquebec.com/en/betting-offer/hockey"
+HOCKEY_BASE_DOMAIN = "https://miseojeu.lotoquebec.com"
 
-# League URL mappings (will be auto-discovered on first run)
-LEAGUE_URLS = {}
+# League URL mappings (cached to avoid repeated discovery)
+LEAGUE_CACHE_NAME = "hockey_leagues"
+COOKIE_CACHE_KEY = "hockey"
+LEAGUE_URLS = load_cache(LEAGUE_CACHE_NAME, max_age_hours=12) or {}
 
 # Directory for saving hockey data
 HOCKEY_DATA_DIR = Path(__file__).parent.parent.parent / "sports_data" / "hockey"
 HOCKEY_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
+COLLECT_MATCHES_JS = """
+const results = [];
 
-def discover_hockey_leagues(headless: bool = True) -> dict:
+const DISALLOWED = ['double chance', 'goal spread', 'first half', 'first period', 'total goals', 'moneyline with spread', 'with goal spread', 'total points'];
+
+const findMatchWinnerContainers = () => {
+    const containers = [];
+    const expandBlocks = document.querySelectorAll('div.expand');
+    expandBlocks.forEach((block) => {
+        const titleEl = block.querySelector('h3');
+        if (!titleEl) {
+            return;
+        }
+        const title = titleEl.textContent ? titleEl.textContent.toLowerCase() : '';
+        if (!title.includes('match winner')) {
+            return;
+        }
+        if (title.includes('3 way')) {
+            return;
+        }
+        if (DISALLOWED.some((term) => title.includes(term))) {
+            return;
+        }
+
+        let sibling = block.nextElementSibling;
+        while (sibling) {
+            if (sibling.hasAttribute('expandableid') || sibling.hasAttribute('expandid')) {
+                containers.push(sibling);
+                break;
+            }
+            sibling = sibling.nextElementSibling;
+        }
+    });
+    return containers;
+};
+
+const sections = findMatchWinnerContainers();
+sections.forEach((section) => {
+    const homeCells = section.querySelectorAll('td.gabarit1colonne1.selectable');
+
+    const readCell = (cell) => {
+        if (!cell) return { name: '', odds: '' };
+        const span = cell.querySelector('span.souligne');
+        const lines = span
+            ? span.textContent
+                  .split('\\n')
+                  .map((text) => text.trim())
+                  .filter(Boolean)
+            : [];
+        let name = cell.getAttribute('descactivite') || '';
+        if (!name && lines.length > 0) {
+            name = lines[0];
+        }
+        const odds = lines.length > 1 ? lines[1] : '';
+        return { name, odds };
+    };
+
+    homeCells.forEach((homeCell) => {
+        const row = homeCell.closest('tr');
+        if (!row) {
+            return;
+        }
+        const awayCell = row.querySelector('td.gabarit1colonne2.selectable');
+        if (!awayCell) {
+            return;
+        }
+
+        const homeInfo = readCell(homeCell);
+        const awayInfo = readCell(awayCell);
+
+        const timeCell = row.querySelector('td.colonneHeureAvecIcones');
+        const record = {
+            home: homeInfo.name || '',
+            away: awayInfo.name || '',
+            homeOdds: homeInfo.odds || '',
+            awayOdds: awayInfo.odds || '',
+            timeText: timeCell ? timeCell.textContent.trim() : '',
+        };
+
+        let cursor = row.previousElementSibling;
+        while (cursor) {
+            const dateDiv = cursor.querySelector('.titreDate');
+            if (dateDiv) {
+                record.dateText = dateDiv.textContent.trim();
+                break;
+            }
+            cursor = cursor.previousElementSibling;
+        }
+
+        results.push(record);
+    });
+});
+
+return results;
+"""
+
+
+def discover_hockey_leagues(headless: bool = True, force_refresh: bool = False) -> dict:
     """
     Scan MoJ website to discover all available hockey leagues
     
@@ -42,6 +163,11 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
     Returns:
         Dictionary mapping league names to URLs
     """
+    global LEAGUE_URLS
+
+    if not force_refresh and LEAGUE_URLS:
+        return LEAGUE_URLS.copy()
+
     driver = None
     try:
         print(f"\n{'='*60}")
@@ -49,6 +175,7 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
         print(f"{'='*60}")
         
         driver = create_driver(headless=headless)
+        prime_cookies(driver, HOCKEY_BASE_URL, COOKIE_CACHE_KEY)
         
         print(f"\n[INFO] Loading: {HOCKEY_BASE_URL}")
         driver.get(HOCKEY_BASE_URL)
@@ -146,7 +273,15 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
                 try:
                     # Get the first link which should have the league name
                     link = parent.find_element(By.TAG_NAME, "a")
-                    href = link.get_attribute("href")
+                    raw_href = link.get_attribute("href") or ""
+                    href = ensure_absolute_url(HOCKEY_BASE_DOMAIN, raw_href)
+                    if not href:
+                        continue
+
+                    link_text = (link.text or "").strip()
+                    match_count = parse_match_count(link_text)
+                    if match_count is not None and match_count <= 0:
+                        continue
                     
                     # Get the name from span
                     span = link.find_element(By.TAG_NAME, "span")
@@ -168,10 +303,6 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
                             parent_span = parent_link.find_element(By.TAG_NAME, "span")
                             league_name = parent_span.text.strip().split("(")[0].strip()
                             
-                            # Make sure href is absolute URL
-                            if not href.startswith("http"):
-                                href = f"https://miseojeu.lotoquebec.com/{href}"
-                            
                             if league_name and league_name not in discovered_leagues:
                                 discovered_leagues[league_name] = href
                                 print(f"[FOUND] {league_name}")
@@ -181,10 +312,6 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
                     
                     # Case 2: Direct matches link (league name is in the same element)
                     elif href and "matches" in href.lower() and name and name != "Matches":
-                        # Make sure href is absolute URL
-                        if not href.startswith("http"):
-                            href = f"https://miseojeu.lotoquebec.com/{href}"
-                        
                         if name not in discovered_leagues:
                             discovered_leagues[name] = href
                             print(f"[FOUND] {name}")
@@ -200,8 +327,12 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
                 all_links = driver.find_elements(By.CSS_SELECTOR, "a[href*='/hockey/'][href*='/matches']")
                 for link in all_links:
                     try:
-                        href = link.get_attribute("href")
-                        text = link.text.strip()
+                        raw_href = link.get_attribute("href") or ""
+                        href = ensure_absolute_url(HOCKEY_BASE_DOMAIN, raw_href)
+                        text = (link.text or "").strip()
+                        match_count = parse_match_count(text)
+                        if match_count is not None and match_count <= 0:
+                            continue
                         
                         if href and text and len(text) > 3:
                             # Clean up name
@@ -218,11 +349,14 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
         
         if discovered_leagues:
             print(f"\n[SUCCESS] Discovered {len(discovered_leagues)} leagues")
+            LEAGUE_URLS = dict(discovered_leagues)
+            save_cache(LEAGUE_CACHE_NAME, LEAGUE_URLS)
         else:
             print("\n[INFO] No leagues auto-discovered, using default list")
-            discovered_leagues = LEAGUE_URLS.copy()
+            if not LEAGUE_URLS:
+                LEAGUE_URLS = {}
         
-        return discovered_leagues
+        return LEAGUE_URLS.copy()
         
     except Exception as e:
         print(f"[ERROR] Failed to discover leagues: {e}")
@@ -230,67 +364,8 @@ def discover_hockey_leagues(headless: bool = True) -> dict:
         
     finally:
         if driver:
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
-
-
-def create_driver(headless: bool = True) -> webdriver.Chrome:
-    """
-    Create and configure a Chrome WebDriver
-    
-    Args:
-        headless: Run browser in background (no visible window)
-    
-    Returns:
-        Configured Chrome WebDriver
-    """
-    options = Options()
-    
-    if headless:
-        options.add_argument('--headless=new')  # Use new headless mode
-    
-    # Performance and stability options
-    options.add_argument('--no-sandbox')
-    options.add_argument('--disable-dev-shm-usage')
-    options.add_argument('--disable-gpu')
-    options.add_argument('--disable-extensions')
-    options.add_argument('--disable-infobars')
-    options.add_argument('--disable-blink-features=AutomationControlled')  # Hide automation
-    
-    # Set window size (smaller window)
-    options.add_argument('--window-size=1024,768')
-    
-    # User agent to look more like a real browser
-    options.add_argument('user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
-    
-    # Additional options to avoid detection
-    options.add_experimental_option("excludeSwitches", ["enable-automation"])
-    options.add_experimental_option('useAutomationExtension', False)
-    options.add_argument('--disable-blink-features=AutomationControlled')
-    
-    # Suppress logging
-    options.add_argument('--log-level=3')
-    
-    # Set page load strategy to 'eager' - don't wait for all images/stylesheets
-    options.page_load_strategy = 'eager'
-    
-    # Create driver with automatic ChromeDriver management
-    service = Service(ChromeDriverManager().install())
-    driver = webdriver.Chrome(service=service, options=options)
-    
-    # Remove webdriver property to avoid detection
-    driver.execute_cdp_cmd('Page.addScriptToEvaluateOnNewDocument', {
-        'source': '''
-            Object.defineProperty(navigator, 'webdriver', {
-                get: () => undefined
-            })
-        '''
-    })
-    
-    # Set timeouts
-    driver.set_page_load_timeout(30)
-    driver.implicitly_wait(3)  # Reduced from 10s - use explicit waits for critical elements
-    
-    return driver
 
 
 def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str) -> List[Dict]:
@@ -319,13 +394,84 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
     except:
         pass  # No cookie popup or already accepted
     
+    # Ensure "Match winner - 2 way" section is expanded
+    try:
+        print("[INFO] Ensuring 'Match winner - 2 way' section is expanded...")
+        
+        # Try multiple methods to find and expand the Match Winner section
+        expanded = False
+        
+        # Method 1: Look for expand/collapse button with specific name
+        expand_buttons = driver.find_elements(By.CSS_SELECTOR, "img[name='Match winner - 2 way']")
+        if expand_buttons:
+            for btn in expand_buttons:
+                try:
+                    # Check if it's currently closed (arrow pointing right)
+                    if "ferme" in btn.get_attribute("src") or "closed" in btn.get_attribute("src"):
+                        btn.click()
+                        print("[INFO] Expanded 'Match winner - 2 way' section via button")
+                        time.sleep(1)
+                        expanded = True
+                        break
+                    else:
+                        print("[INFO] 'Match winner - 2 way' section already expanded")
+                        expanded = True
+                        break
+                except Exception as e:
+                    print(f"[WARNING] Could not click expand button: {e}")
+        
+        # Method 2: Try alternative: click by h3 text
+        if not expanded:
+            try:
+                h3_elements = driver.find_elements(By.TAG_NAME, "h3")
+                for h3 in h3_elements:
+                    if "Match winner - 2 way" in h3.text or "Match winner" in h3.text:
+                        h3.click()
+                        print("[INFO] Clicked Match winner section via h3")
+                        time.sleep(1)
+                        expanded = True
+                        break
+            except:
+                pass
+        
+        # Method 3: Look for any expandable section and try to expand it
+        if not expanded:
+            for expandable_id in ['1001', '1002', '1003', '1004']:
+                try:
+                    # Try both expandableid and expandid attributes
+                    section = None
+                    try:
+                        section = driver.find_element(By.CSS_SELECTOR, f"div[expandableid='{expandable_id}']")
+                    except:
+                        try:
+                            section = driver.find_element(By.CSS_SELECTOR, f"div[expandid='{expandable_id}']")
+                        except:
+                            continue
+                    
+                    if section:
+                        # Look for expand button within this section
+                        expand_btn = section.find_element(By.CSS_SELECTOR, "img")
+                        if expand_btn:
+                            expand_btn.click()
+                            print(f"[INFO] Expanded section with expandableid/expandid='{expandable_id}'")
+                            time.sleep(1)
+                            expanded = True
+                            break
+                except:
+                    continue
+        
+        if not expanded:
+            print("[INFO] No expandable sections found or already expanded")
+    except Exception as e:
+        print(f"[WARNING] Error handling 'Match winner - 2 way' section: {e}")
+    
     # Optimized scrolling: single scroll to trigger lazy loading
     try:
         # Scroll to bottom to trigger lazy loading
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
         # Wait for content to be present (smart wait instead of fixed sleep)
         WebDriverWait(driver, 8).until(
-            EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable"))
+            EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable"))
         )
     except TimeoutException:
         print(f"[WARNING] Timeout waiting for match elements after scroll")
@@ -346,22 +492,90 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
         # Wait for odds elements to be present AND have text content
         try:
             WebDriverWait(driver, 15).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable span.souligne"))
+                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable span.souligne"))
             )
             # No additional sleep needed - WebDriverWait already ensures elements are present
         except TimeoutException:
             print("[WARNING] Timeout waiting for match elements")
             return matches
         
-        # Look for TEAM 1 cells (gabarit1colonne1) - Hockey uses 2-way moneyline
-        # This specifically targets 2-way (Team 1 / Team 2) betting markets only
-        home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
-        print(f"[INFO] Found {len(home_cells)} potential 2-way moneyline bets")
+        # Fast path: extract rows via single JS execution
+        raw_rows = []
+        try:
+            raw_rows = driver.execute_script(COLLECT_MATCHES_JS)
+        except Exception as exc:
+            print(f"[DEBUG] JS extraction failed: {exc}")
+
+        if raw_rows:
+            for record in raw_rows:
+                match_data = {"league": league_name}
+
+                home_name = (record.get("home") or "").strip()
+                away_name = (record.get("away") or "").strip()
+                combined_label = f"{home_name} {away_name}".lower()
+                if " or " in combined_label or " ou " in combined_label or "goal" in combined_label or "but" in combined_label:
+                    continue
+
+                if home_name:
+                    match_data["home"] = home_name
+                if away_name:
+                    match_data["away"] = away_name
+
+                home_odds = parse_odds(record.get("homeOdds"))
+                away_odds = parse_odds(record.get("awayOdds"))
+                if home_odds is not None:
+                    match_data["home_odds"] = home_odds
+                if away_odds is not None:
+                    match_data["away_odds"] = away_odds
+
+                date_text = record.get("dateText")
+                time_text = record.get("timeText")
+                if date_text and time_text:
+                    try:
+                        datetime_str = f"{date_text} {time_text.split('\\n')[0]}"
+                        match_data["match_datetime_utc"] = pd.to_datetime(datetime_str, errors="coerce")
+                    except Exception:
+                        pass
+
+                if "home_odds" in match_data and "away_odds" in match_data:
+                    matches.append(match_data)
+
+            if matches:
+                print(f"[SUCCESS] Extracted {len(matches)} matches from {league_name}")
+                return matches
+
+        # Look for cells within the "Match winner - 2 way" expandable section
+        # Try multiple possible expandableid values
+        match_winner_section = None
+        for expandable_id in ['1001', '1002', '1003', '1004']:
+            try:
+                # Try both expandableid and expandid attributes
+                try:
+                    match_winner_section = driver.find_element(By.CSS_SELECTOR, f"div[expandableid='{expandable_id}']")
+                    print(f"[INFO] Found Match Winner section with expandableid='{expandable_id}'")
+                    break
+                except:
+                    try:
+                        match_winner_section = driver.find_element(By.CSS_SELECTOR, f"div[expandid='{expandable_id}']")
+                        print(f"[INFO] Found Match Winner section with expandid='{expandable_id}'")
+                        break
+                    except:
+                        continue
+            except:
+                continue
         
+        if match_winner_section:
+            home_cells = match_winner_section.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
+            print(f"[INFO] Found {len(home_cells)} potential 2-way moneyline bets in Match Winner section")
+        else:
+            print("[WARNING] Could not find Match Winner section, using fallback method")
+            home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
+            print(f"[INFO] Found {len(home_cells)} potential 2-way moneyline bets (fallback)")
+
         if not home_cells:
             print("[WARNING] No match data found on page")
             return matches
-        
+
         # For each team 1 cell, find its team 2 sibling (2-way market)
         for idx, home_cell in enumerate(home_cells, 1):
             try:
@@ -486,6 +700,13 @@ def extract_from_cells_2way(home_cell, away_cell, league_name: str, idx: int) ->
         except:
             pass
         
+        # Skip alternate markets that aren't straight moneyline (e.g., double chance, goal spreads)
+        home_label = str(match_data.get("home", "")).lower()
+        away_label = str(match_data.get("away", "")).lower()
+        combined_label = f"{home_label} {away_label}"
+        if any(term in combined_label for term in (" or ", " ou ", "goal", "but")):
+            return None
+
         # 2-way market - no draw
         match_data["draw_odds"] = None
         
@@ -838,7 +1059,7 @@ def normalize_to_dataframe(matches: List[Dict]) -> pd.DataFrame:
     # Drop rows with no odds data
     df = df.dropna(subset=["home_odds"], how="all")
     
-    # Remove duplicate matches - keep only standard 3-way moneyline (1X2)
+    # Remove duplicate matches - keep only standard moneyline (OT included)
     df = deduplicate_matches(df)
     
     return df
@@ -846,19 +1067,7 @@ def normalize_to_dataframe(matches: List[Dict]) -> pd.DataFrame:
 
 def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
     """
-    Remove duplicate matches and keep only standard 3-way moneyline (1X2) bets.
-    
-    MoJ often shows the same match with different bet types (e.g., "To Qualify", "Double Chance").
-    We filter these out by:
-    1. Identifying duplicates by home/away team names
-    2. Preferring matches with reasonable draw odds (2.5-6.0 range)
-    3. If multiple standard matches exist, keep the first one
-    
-    Args:
-        df: DataFrame with match data
-    
-    Returns:
-        Deduplicated DataFrame
+    Remove duplicate matches and keep only standard 2-way moneyline bets.
     """
     if df.empty:
         return df
@@ -868,27 +1077,32 @@ def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
     
     # Score each row based on how "standard" the odds look
     def score_odds(row):
-        """Higher score = more likely to be standard 1X2 moneyline"""
+        """Higher score = more likely to be the straight 2-way moneyline"""
         score = 0
         try:
             draw = float(row['draw_odds']) if pd.notna(row['draw_odds']) else None
             home = float(row['home_odds']) if pd.notna(row['home_odds']) else None
             away = float(row['away_odds']) if pd.notna(row['away_odds']) else None
             
-            # Standard 3-way moneyline usually has draw odds between 2.5 and 6.0
-            if draw and 2.5 <= draw <= 6.0:
+            if home and away:
                 score += 10
-            elif draw and draw < 2.5:  # Suspiciously low draw odds (likely not standard 1X2)
-                score -= 5
             
-            # All three odds should be present for standard 1X2
-            if home and draw and away:
+            # Prefer rows without draw odds (standard 2-way hockey market includes OT)
+            if draw is None or pd.isna(row['draw_odds']):
                 score += 5
+            else:
+                score += min(draw, 10.0)
+                if draw < 2.2:
+                    score -= 5
             
-            # Odds should be reasonable (not extreme)
-            if home and 1.2 <= home <= 15.0:
+            if home and 1.0 <= home <= 25.0:
                 score += 1
-            if away and 1.2 <= away <= 15.0:
+            if away and 1.0 <= away <= 25.0:
+                score += 1
+            
+            if home and home < 1.25:
+                score += 1
+            if away and away < 1.25:
                 score += 1
                 
         except (ValueError, TypeError):
@@ -898,10 +1112,11 @@ def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
     
     df['odds_score'] = df.apply(score_odds, axis=1)
     
-    # Keep only the row with highest score for each match_id
-    df = df.sort_values('odds_score', ascending=False).drop_duplicates(subset='match_id', keep='first')
+    df = (
+        df.sort_values(['odds_score', 'home_odds'], ascending=[False, True])
+        .drop_duplicates(subset='match_id', keep='first')
+    )
     
-    # Drop temporary columns
     df = df.drop(columns=['match_id', 'odds_score'])
     
     duplicates_removed = len(df) - len(df)
@@ -911,7 +1126,7 @@ def deduplicate_matches(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def load_hockey_league(league_name: str, tz_local: str = "America/Toronto", headless: bool = False) -> pd.DataFrame:
+def load_hockey_league(league_name: str, tz_local: str = "America/Toronto", headless: bool = True) -> pd.DataFrame:
     """
     Main function to load odds for a hockey league using Selenium
     Public API used by compare_driver_hockey.py
@@ -919,7 +1134,7 @@ def load_hockey_league(league_name: str, tz_local: str = "America/Toronto", head
     Args:
         league_name: Name of the league (must be in LEAGUE_URLS)
         tz_local: Timezone (unused, kept for compatibility with compare_driver)
-        headless: Run browser in background (Note: MoJ blocks headless browsers, so default is False)
+        headless: Run browser in background (MoJ-compatible headless by default)
     
     Returns:
         DataFrame with odds data
@@ -952,6 +1167,7 @@ def load_hockey_league(league_name: str, tz_local: str = "America/Toronto", head
         # Create driver
         print("[INFO] Starting Chrome browser...")
         driver = create_driver(headless=headless)
+        prime_cookies(driver, HOCKEY_BASE_URL, COOKIE_CACHE_KEY)
         
         # Scrape odds
         league_url = LEAGUE_URLS[league_name]
@@ -976,16 +1192,17 @@ def load_hockey_league(league_name: str, tz_local: str = "America/Toronto", head
     finally:
         if driver:
             print("[INFO] Closing browser...")
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
 
 
-def load_all_hockey_leagues(headless: bool = False) -> pd.DataFrame:
+def load_all_hockey_leagues(headless: bool = True) -> pd.DataFrame:
     """
     Load odds from ALL available hockey leagues and save to ONE CSV file
     Uses ONE browser instance for all leagues (much faster)
     
     Args:
-        headless: Run browser in background (Note: MoJ blocks headless browsers, so default is False)
+        headless: Run browser in background (MoJ-compatible headless by default)
     
     Returns:
         DataFrame with odds from all leagues combined
@@ -1008,14 +1225,19 @@ def load_all_hockey_leagues(headless: bool = False) -> pd.DataFrame:
     all_matches = []
     leagues_with_data = 0
     driver = None
-    
+    fresh_leagues = {}
+    removed_leagues = []
+    original_order = list(LEAGUE_URLS.items())
+    result_df = pd.DataFrame()
+
     try:
         # Create ONE browser instance for all leagues
         print("[INFO] Starting browser (reusing for all leagues)...")
         driver = create_driver(headless=headless)
+        prime_cookies(driver, HOCKEY_BASE_URL, COOKIE_CACHE_KEY)
         
-        for idx, (league_name, league_url) in enumerate(LEAGUE_URLS.items(), 1):
-            print(f"\n[{idx}/{len(LEAGUE_URLS)}] Processing: {league_name}")
+        for idx, (league_name, league_url) in enumerate(original_order, 1):
+            print(f"\n[{idx}/{len(original_order)}] Processing: {league_name}")
             
             try:
                 # Scrape using the shared driver
@@ -1028,14 +1250,18 @@ def load_all_hockey_leagues(headless: bool = False) -> pd.DataFrame:
                     if not df.empty:
                         all_matches.append(df)
                         leagues_with_data += 1
+                        fresh_leagues[league_name] = league_url
                         print(f"[SUCCESS] Got {len(df)} matches from {league_name}")
                     else:
                         print(f"[SKIP] No data from {league_name}")
+                        removed_leagues.append(league_name)
                 else:
                     print(f"[SKIP] No matches from {league_name}")
+                    removed_leagues.append(league_name)
                     
             except Exception as e:
                 print(f"[ERROR] Failed to fetch {league_name}: {e}")
+                fresh_leagues.setdefault(league_name, league_url)
                 continue
         
         if all_matches:
@@ -1056,15 +1282,28 @@ def load_all_hockey_leagues(headless: bool = False) -> pd.DataFrame:
             timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
             print(f"[SCRAPED AT] {timestamp}")
             
-            return combined_df
+            result_df = combined_df
         else:
             print("\n[ERROR] No data from any league")
-            return pd.DataFrame()
+            result_df = pd.DataFrame()
             
     finally:
         if driver:
             print("\n[INFO] Closing browser...")
+            persist_cookies(driver, COOKIE_CACHE_KEY)
             driver.quit()
+
+    if fresh_leagues:
+        LEAGUE_URLS = dict(fresh_leagues)
+    else:
+        LEAGUE_URLS = {}
+
+    if removed_leagues:
+        removed_str = ", ".join(sorted(set(removed_leagues)))
+        print(f"\n[INFO] Removing leagues with no matches: {removed_str}")
+
+    save_cache(LEAGUE_CACHE_NAME, LEAGUE_URLS)
+    return result_df
 
 
 if __name__ == "__main__":
@@ -1072,7 +1311,7 @@ if __name__ == "__main__":
     
     if len(sys.argv) > 1 and sys.argv[1] == "--discover":
         # Discover available leagues
-        leagues = discover_hockey_leagues(headless=False)
+        leagues = discover_hockey_leagues(headless=True)
         print("\n" + "="*60)
         print("DISCOVERED LEAGUES")
         print("="*60)
@@ -1083,7 +1322,7 @@ if __name__ == "__main__":
     
     elif len(sys.argv) > 1 and sys.argv[1] == "--all":
         # Scrape all available leagues
-        df = load_all_hockey_leagues(headless=False)
+        df = load_all_hockey_leagues(headless=True)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all leagues")
@@ -1103,7 +1342,7 @@ if __name__ == "__main__":
         print()
         
         # Automatically scrape all leagues
-        df = load_all_hockey_leagues(headless=False)
+        df = load_all_hockey_leagues(headless=True)
         
         if not df.empty:
             print(f"\n[TOTAL] Fetched {len(df)} matches from all leagues")

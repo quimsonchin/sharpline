@@ -1,153 +1,171 @@
 league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds,source
-Europe - Champions Hockey League,2025-10-14 17:00:00,Lulea,HC Bolzano-Bozen Foxes,1.235,,3.96,pinnacle
-Europe - Champions Hockey League,2025-10-14 17:00:00,Storhamar Hockey,Fischtown Pinguins,2.41,,1.574,pinnacle
-Europe - Alps Hockey League,2025-10-14 17:30:00,Jesenice,Hockey Unterland Cavaliers,1.208,,3.8,pinnacle
-Czech Republic - 1. Liga,2025-10-15 08:00:00,HC Frydek Mistek,HC Banik Sokolov,1.617,,2.32,pinnacle
-Russia - Vysshaya hokkeinaya Liga,2025-10-15 14:30:00,Kristall Saratov,CSK VVS Samara,2.92,,1.403,pinnacle
-Russia - Junior Hockey League (MHL),2025-10-15 14:30:00,Ladya Togliatti,Akm-Novomoskovsk,1.2,,4.35,pinnacle
-Finland - Mestis,2025-10-15 15:30:00,Pyry,Roki,3.05,,1.323,pinnacle
-Finland - Mestis,2025-10-15 15:30:00,JoKP,KeuPa,1.346,,2.95,pinnacle
-Czech Republic - Extraliga,2025-10-15 15:30:00,HC Vitkovice,HC Litvinov,1.4,,2.93,pinnacle
-Czech Republic - 1. Liga,2025-10-15 15:30:00,PSG Berani Zlin,Horacka Trebic,1.689,,2.19,pinnacle
-Czech Republic - 1. Liga,2025-10-15 15:30:00,Pirati Chomutov,HC Slavia Prague,2.0,,1.826,pinnacle
-Czech Republic - 1. Liga,2025-10-15 15:30:00,HC Zubr Prerov,HC Dukla Jihlava,1.769,,2.07,pinnacle
-Czech Republic - 1. Liga,2025-10-15 14:30:00,Vhk Vsetin,HC Pardubice B,1.247,,3.85,pinnacle
-Slovakia - 1. Liga,2025-10-15 15:30:00,HK 36 Skalica,HC TEBS Bratislava,1.369,,2.85,pinnacle
-Czech Republic - 1. Liga,2025-10-15 16:00:00,Tabor,HC Stadion Litomerice,2.12,,1.735,pinnacle
-Sweden - SDHL Women,2025-10-15 16:00:00,Brynas IF,SDE Hockey,1.628,,2.18,pinnacle
-Slovakia - 1. Liga,2025-10-15 16:00:00,HK Levice,HC Topolcany,1.471,,2.52,pinnacle
-Slovakia - 1. Liga,2025-10-15 16:00:00,HC 19 Humenne,95 Povazska Bystrica,1.409,,2.71,pinnacle
-Slovakia - 1. Liga,2025-10-15 16:00:00,HK Spartak Dubnica,HK Nove Zamky,1.256,,3.43,pinnacle
-Slovakia - 1. Liga,2025-10-15 16:00:00,HC Detva,MHC Mountfield Martin,2.03,,1.735,pinnacle
-Europe - Champions Hockey League,2025-10-15 16:00:00,Gorniczy Klub Sportowy Tychy,Lukko,2.93,,1.4,pinnacle
-Europe - Champions Hockey League,2025-10-15 17:45:00,HC Lausanne,Mountfield HK,1.617,,2.32,pinnacle
-Europe - Champions Hockey League,2025-10-15 18:20:00,EC Red Bull Salzburg,Eisbaren Berlin,1.925,,1.892,pinnacle
-Russia - Vysshaya hokkeinaya Liga,2025-10-16 08:00:00,Magnitka Magnitogorsk,Sokol Krasnoyarsk,1.406,,2.91,pinnacle
+Sweden - SDHL Women,2025-10-15 16:00:00,Brynas IF,SDE Hockey,1.471,,2.52,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-15 16:00:00,Red Machine,Sakhalinskie Akuly,3.23,,1.336,pinnacle
+Europe - Champions Hockey League,2025-10-15 17:45:00,HC Lausanne,Mountfield HK,1.534,,2.5,pinnacle
+Europe - Champions Hockey League,2025-10-15 18:20:00,EC Red Bull Salzburg,Eisbaren Berlin,1.68,,2.2,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-16 08:00:00,Magnitka Magnitogorsk,Sokol Krasnoyarsk,1.393,,2.96,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-16 09:00:00,HC Taifun,Amurskie Tigry Khabarovsk,1.757,,2.09,pinnacle
-Russia - Vysshaya hokkeinaya Liga,2025-10-16 13:30:00,Chelmet Chelyabinsk,HC Norilsk,1.617,,2.32,pinnacle
-Russia - Vysshaya hokkeinaya Liga,2025-10-16 13:30:00,Yuzhny Ural Orsk,Metallurg Novokuznetsk,2.68,,1.471,pinnacle
-Czech Republic - Extraliga,2025-10-16 15:30:00,HC Plzen,HC Olomouc,1.485,,2.64,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-16 13:30:00,Chelmet Chelyabinsk,HC Norilsk,1.602,,2.35,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-16 13:30:00,Yuzhny Ural Orsk,Metallurg Novokuznetsk,2.73,,1.454,pinnacle
+Czech Republic - Extraliga,2025-10-16 15:30:00,HC Plzen,HC Olomouc,1.588,,2.38,pinnacle
 Russia - Vysshaya hokkeinaya Liga,2025-10-16 15:30:00,HC Khimik Voskresensk,HC Tambov,1.352,,3.16,pinnacle
 Russia - Vysshaya hokkeinaya Liga,2025-10-16 15:30:00,Zvezda Moscow,HC Rostov,1.429,,2.82,pinnacle
-Sweden - SHL,2025-10-16 17:00:00,Timra IK,Skelleftea AIK,2.29,,1.609,pinnacle
+Sweden - SHL,2025-10-16 17:00:00,Timra IK,Skelleftea AIK,2.31,,1.595,pinnacle
 Sweden - SHL,2025-10-16 17:00:00,Farjestads BK,Lulea,1.543,,2.42,pinnacle
-Sweden - SHL,2025-10-16 17:00:00,Brynas IF,Leksands IF,1.307,,3.29,pinnacle
-Sweden - SHL,2025-10-16 17:00:00,Malmo IF,Rogle BK,2.49,,1.515,pinnacle
+Sweden - SHL,2025-10-16 17:00:00,Brynas IF,Leksands IF,1.318,,3.23,pinnacle
+Sweden - SHL,2025-10-16 17:00:00,Malmo IF,Rogle BK,2.57,,1.487,pinnacle
 Sweden - SHL,2025-10-16 17:00:00,HV 71,Djurgardens IF,1.662,,2.19,pinnacle
 Sweden - SHL,2025-10-16 17:00:00,HC Orebro,Linkopings HC,1.793,,2.0,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 11:00:00,HPK,Pelicans,2.64,,1.431,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 13:30:00,Stalnye Lisy,Belye Medvedi,1.606,,2.34,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 14:00:00,KalPa,KooKoo,1.54,,2.35,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 14:00:00,TPS,Jokerit,1.819,,1.917,pinnacle
-Finland - Suomi Sarja U20,2025-10-17 14:00:00,JYP,Karpat,2.08,,1.699,pinnacle
+Finland - Suomi Sarja U20,2025-10-17 14:00:00,JYP,Karpat,1.961,,1.781,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-17 14:30:00,Kristall Saratov,HC Bars Kazan,2.39,,1.581,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 14:40:00,RoKi,HIFK,2.83,,1.375,pinnacle
-Finland - Suomi Sarja U20,2025-10-17 15:00:00,Jukurit,Sport Vaasa,1.746,,2.01,pinnacle
+Finland - Suomi Sarja U20,2025-10-17 15:00:00,Jukurit,Sport Vaasa,1.675,,2.11,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 15:00:00,Assat,Tappara,1.471,,2.52,pinnacle
-Finland - Mestis,2025-10-17 15:30:00,Tuto,Hermes,1.39,,2.77,pinnacle
+Finland - Mestis,2025-10-17 15:30:00,JoKP,IPK,1.862,,1.877,pinnacle
+Finland - Mestis,2025-10-17 15:30:00,Kiekko-Vantaa,Roki,1.421,,2.66,pinnacle
+Finland - Mestis,2025-10-17 15:30:00,Tuto,Hermes,1.775,,1.97,pinnacle
+Finland - Mestis,2025-10-17 15:30:00,KeuPa,Jokerit,3.61,,1.232,pinnacle
 Czech Republic - Extraliga,2025-10-17 15:30:00,Ceske Budejovice,Mountfield HK,1.632,,2.29,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 15:30:00,Ilves,Kiekko-Espoo,2.16,,1.641,pinnacle
 Finland - Suomi Sarja U20,2025-10-17 15:30:00,Lukko,SaiPa,1.485,,2.48,pinnacle
-Finland - SM Liiga,2025-10-17 15:30:00,Ilves,TPS,1.485,,2.57,pinnacle
+Slovakia - 1. Liga,2025-10-17 15:30:00,HK Gladiators Trnava,HC 19 Humenne,5.03,,1.115,pinnacle
+Finland - SM Liiga,2025-10-17 15:30:00,Ilves,TPS,1.45,,2.68,pinnacle
 Finland - SM Liiga,2025-10-17 15:30:00,Kookoo,Lukko,2.04,,1.763,pinnacle
-Finland - SM Liiga,2025-10-17 15:30:00,Vaasan Sport,Assat,1.819,,1.97,pinnacle
+Finland - SM Liiga,2025-10-17 15:30:00,Vaasan Sport,Assat,1.892,,1.892,pinnacle
 Finland - SM Liiga,2025-10-17 15:30:00,Pelicans,Mikkelin Jukurit,1.515,,2.5,pinnacle
 Finland - SM Liiga,2025-10-17 15:30:00,Oulun Karpat,HPK,1.552,,2.41,pinnacle
 Czech Republic - Extraliga,2025-10-17 16:00:00,HC Dynamo Pardubice,Bili Tygri Liberec,1.332,,3.26,pinnacle
 Czech Republic - Extraliga,2025-10-17 16:00:00,HC Kometa Brno,BK Mlada Boleslav,1.485,,2.64,pinnacle
+Czech Republic - Extraliga,2025-10-17 16:00:00,Energie Karlovy Vary,HC Litvinov,1.371,,3.06,pinnacle
+Czech Republic - Extraliga,2025-10-17 16:00:00,HC Rytiri Kladno,HC Vitkovice,1.787,,2.05,pinnacle
 Sweden - SDHL Women,2025-10-17 16:00:00,Lulea HF/MSSK,Farjestads BK,1.135,,4.68,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-17 16:00:00,Dizel Penza,CSK VVS Samara,1.401,,2.93,pinnacle
 Russia - Vysshaya hokkeinaya Liga,2025-10-17 16:00:00,Olympia,HK Dinamo St. Petersburg,3.08,,1.367,pinnacle
+Slovakia - 1. Liga,2025-10-17 16:00:00,HK Nove Zamky,HK MSK Ziar nad Hronom,2.93,,1.35,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 16:00:00,JHC Atlant Moscow Oblast,Akm-Junior,1.854,,1.97,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-17 16:00:00,Red Machine,Kapitan Stupino,4.14,,1.218,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 16:00:00,MHK Krylia Sovetov,Dinamo Shinnik Bobruysk,2.73,,1.456,pinnacle
-Hungary - Erste Liga,2025-10-17 16:30:00,Dunaujvarosi Acelbikak,DVTK Jegesmedvek,2.63,,1.432,pinnacle
+Hungary - Erste Liga,2025-10-17 16:30:00,Dunaujvarosi Acelbikak,DVTK Jegesmedvek,3.05,,1.324,pinnacle
 Sweden - SDHL Women,2025-10-17 17:00:00,Skelleftea AIK,Linkopings HC,2.48,,1.485,pinnacle
 Sweden - SDHL Women,2025-10-17 17:00:00,Djurgardens IF,HV 71,1.263,,3.38,pinnacle
-Austria - EHL,2025-10-17 17:15:00,EC VSV,Moser Medical Graz 99ers,1.854,,1.97,pinnacle
-Austria - EHL,2025-10-17 17:15:00,UPC Vienna Capitals,EC KAC,2.42,,1.568,pinnacle
-Austria - EHL,2025-10-17 17:15:00,HK Olimpija Ljubljana,EC Red Bull Salzburg,1.961,,1.862,pinnacle
-Austria - EHL,2025-10-17 17:15:00,HC TWK Innsbruck,SAPA Fehervar AV19,2.74,,1.452,pinnacle
+Sweden - SDHL Women,2025-10-17 17:00:00,SDE Hockey,Frolunda HC,2.85,,1.369,pinnacle
+Austria - EHL,2025-10-17 17:15:00,EC VSV,Moser Medical Graz 99ers,1.909,,1.909,pinnacle
+Austria - EHL,2025-10-17 17:15:00,UPC Vienna Capitals,EC KAC,2.62,,1.492,pinnacle
+Austria - EHL,2025-10-17 17:15:00,HK Olimpija Ljubljana,EC Red Bull Salzburg,2.39,,1.581,pinnacle
+Austria - EHL,2025-10-17 17:15:00,HC TWK Innsbruck,SAPA Fehervar AV19,2.9,,1.409,pinnacle
 Austria - EHL,2025-10-17 17:30:00,BEMER Pioneers Vorarlberg,HC Val Pusteria,2.85,,1.421,pinnacle
-Switzerland - Nationalliga A,2025-10-17 17:45:00,HC Ajoie,EHC Kloten,2.11,,1.74,pinnacle
-Europe - Alps Hockey League,2025-10-16 18:00:00,Hockey Unterland Cavaliers,Renon/Ritten Sport Renault Trucks,2.53,,1.469,pinnacle
-Europe - Champions Hockey League,2025-10-14 16:30:00,Sparta Prague,Grenoble,1.44,,2.78,pinnacle
-Europe - Champions Hockey League,2025-10-14 17:00:00,Frolunda HC,SC Bern,1.326,,3.29,pinnacle
-Germany - DEL 2,2025-10-14 17:30:00,Dusseldorfer EG,Ravensburg Towerstars,1.476,,2.51,pinnacle
-Europe - Champions Hockey League,2025-10-14 18:00:00,Belfast Giants,Brynas IF,4.31,,1.204,pinnacle
-NHL,2025-10-14 23:05:00,New York Rangers,Edmonton Oilers,2.23,,1.735,pinnacle
-NHL,2025-10-14 23:05:00,Montreal Canadiens,Seattle Kraken,1.675,,2.33,pinnacle
-NHL,2025-10-14 23:05:00,Toronto Maple Leafs,Nashville Predators,1.571,,2.57,pinnacle
-NHL,2025-10-14 23:05:00,Washington Capitals,Tampa Bay Lightning,1.917,,1.99,pinnacle
-Canada - Ontario Hockey League,2025-10-14 23:00:00,Kitchener Rangers,Guelph Storm,1.352,,3.15,pinnacle
-NHL,2025-10-15 01:05:00,Calgary Flames,Vegas Golden Knights,2.48,,1.606,pinnacle
-Canada - Western Hockey League,2025-10-15 01:00:00,Medicine Hat Tigers,Spokane Chiefs,1.564,,2.43,pinnacle
-NHL,2025-10-15 01:35:00,Dallas Stars,Minnesota Wild,1.529,,2.69,pinnacle
-NHL,2025-10-15 02:05:00,San Jose Sharks,Carolina Hurricanes,3.21,,1.396,pinnacle
-NHL,2025-10-15 02:35:00,Anaheim Ducks,Pittsburgh Penguins,1.729,,2.23,pinnacle
+Switzerland - Nationalliga A,2025-10-17 17:45:00,HC Ajoie,EHC Kloten,2.28,,1.636,pinnacle
+France - Ligue Magnus,2025-10-17 18:30:00,Marseille,Chamonix,1.353,,2.92,pinnacle
+Europe - Alps Hockey League,2025-10-16 18:00:00,Hockey Unterland Cavaliers,Renon/Ritten Sport Renault Trucks,2.86,,1.367,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Grand Rapids Griffins,Manitoba Moose,1.847,,1.97,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Laval Rocket,Abbotsford Canucks,1.884,,1.934,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Cleveland Monsters,Lehigh Valley Phantoms,1.892,,1.925,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Charlotte Checkers,Iowa Wild,1.564,,2.43,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Utica Comets,Rochester Americans,2.33,,1.613,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Hartford Wolf Pack,Wilkes-Barre/Scranton Penguins,2.08,,1.763,pinnacle
+USA - American Hockey League,2025-10-18 00:00:00,Rockford Icehogs,Texas Stars,2.17,,1.704,pinnacle
+USA - American Hockey League,2025-10-18 02:00:00,Ontario Reign,Henderson Silver Knights,1.662,,2.23,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-18 10:00:00,Loko-76 Yaroslavl,Sakhalinskie Akuly,1.257,,3.77,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-18 10:00:00,MHC Spartak,Omskie Yastreby,1.775,,2.06,pinnacle
+Czech Republic - 1. Liga,2025-10-18 15:00:00,HC Pardubice B,HC RT Torax Poruba,2.78,,1.442,pinnacle
+Czech Republic - 1. Liga,2025-10-18 15:00:00,HC Banik Sokolov,HC Zubr Prerov,1.961,,1.862,pinnacle
+Sweden - SDHL Women,2025-10-18 15:00:00,MODO Hockey,Brynas IF,2.01,,1.746,pinnacle
+USA - American Hockey League,2025-10-18 23:00:00,Hershey Bears,Springfield Thunderbirds,1.625,,2.3,pinnacle
+USA - American Hockey League,2025-10-18 23:00:00,Belleville Senators,Toronto Marlies,2.46,,1.552,pinnacle
+USA - American Hockey League,2025-10-19 01:00:00,Coachella Valley Firebirds,Colorado Eagles,2.21,,1.675,pinnacle
+USA - American Hockey League,2025-10-19 02:00:00,Bakersfield Condors,San Jose Barracuda,1.934,,1.884,pinnacle
 Hungary - Erste Liga,2025-10-17 16:30:00,DEAC,Fehervar Hockey Academy 19,1.257,,3.43,pinnacle
-Russia - Kontinental Hockey League,2025-10-15 09:15:00,Amur Khabarovsk,HC Spartak Moscow,2.5,,1.534,pinnacle
-Russia - Kontinental Hockey League,2025-10-15 09:30:00,Admiral Vladivostok,HC Lada Togliatti,1.483,,2.65,pinnacle
-Russia - Kontinental Hockey League,2025-10-15 16:00:00,Severstal Cherepovets,Avtomobilist Yekaterinburg,1.869,,1.952,pinnacle
-Russia - Kontinental Hockey League,2025-10-15 16:00:00,Lokomotiv Yaroslavl,CSKA Moscow,1.588,,2.38,pinnacle
-Russia - Kontinental Hockey League,2025-10-15 16:30:00,SKA Saint Petersburg,Neftekhimik Nizhnekamsk,1.358,,3.12,pinnacle
-Europe - Champions Hockey League,2025-10-15 15:30:00,Kalpa,EC KAC,1.22,,4.12,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,IF Bjorkloven,Almtuna IS,1.117,,5.0,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Vimmerby HC,Sodertalje SK,2.82,,1.377,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,MODO Hockey,Mora IK,1.418,,2.68,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Nybro Vikings IF,BIK Karlskoga,2.2,,1.617,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Ostersunds IK,IK Oskarshamn,2.64,,1.429,pinnacle
+Russia - Kontinental Hockey League,2025-10-15 16:30:00,SKA Saint Petersburg,Neftekhimik Nizhnekamsk,1.353,,3.15,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-19 12:00:00,Rubin Tyumen,Zauralye Kurgan,1.564,,2.43,pinnacle
+Hungary - Erste Liga,2025-10-19 15:30:00,HSC Csikszereda,ASC Corona Brasov,1.584,,2.26,pinnacle
+Latvia - Latvian Hockey League,2025-10-15 16:15:00,HC Kyiv Capitals,HK Prizma,1.1,,5.38,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,IF Bjorkloven,Almtuna IS,1.085,,5.78,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Vimmerby HC,Sodertalje SK,2.69,,1.413,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,MODO Hockey,Mora IK,1.317,,3.08,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Nybro Vikings IF,BIK Karlskoga,2.34,,1.546,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Ostersunds IK,IK Oskarshamn,2.48,,1.485,pinnacle
 Sweden - HockeyEttan,2025-10-15 17:00:00,Hudiksvalls HC,Enkopings SK HK,1.015,,10.91,pinnacle
-Sweden - HockeyEttan,2025-10-15 17:00:00,Halmstad HF,HC Dalen,1.602,,2.23,pinnacle
-Norway - 1st Division,2025-10-15 17:00:00,Ringerike IHK Hoenefoss,Gjovik Mammuts,1.431,,2.64,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,Halmstad HF,HC Dalen,1.657,,2.14,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,Kungalvs,Mjolby HC,2.38,,1.526,pinnacle
+Norway - 1st Division,2025-10-15 17:00:00,Ringerike IHK Hoenefoss,Gjovik Mammuts,1.571,,2.29,pinnacle
 Sweden - HockeyEttan,2025-10-15 17:00:00,IF Vallentuna,Surahammar IF,1.574,,2.28,pinnacle
-Norway - 1st Division,2025-10-15 17:00:00,Ski Ishockey Elite,Manglerud Star,2.27,,1.581,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,AIK IF Stockholm,IF Troja-Ljungby,1.225,,3.66,pinnacle
-Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Kalmar HC,Vasteras IK,1.478,,2.5,pinnacle
-Sweden - HockeyEttan,2025-10-15 17:00:00,Karlskrona HK,Vasterviks IK,1.16,,4.31,pinnacle
+Norway - 1st Division,2025-10-15 17:00:00,Ski Ishockey Elite,Manglerud Star,2.97,,1.341,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,AIK IF Stockholm,IF Troja-Ljungby,1.19,,3.97,pinnacle
+Sweden - Hockey Allsvenskan,2025-10-15 17:00:00,Kalmar HC,Vasteras IK,1.296,,3.19,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,Karlskrona HK,Vasterviks IK,1.129,,4.78,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,HC Vita Hasten,Hanvikens SK,1.68,,2.1,pinnacle
 Sweden - HockeyEttan,2025-10-15 17:00:00,Nykopings SK,Huddinge IK,2.6,,1.442,pinnacle
-Sweden - HockeyEttan,2025-10-15 17:00:00,Tyringe SoS,Morrum Gois IK,2.24,,1.595,pinnacle
-Europe - Champions Hockey League,2025-10-15 17:30:00,ERC Ingolstadt,Odense Bulldogs,1.156,,5.01,pinnacle
-Europe - Champions Hockey League,2025-10-15 17:45:00,EV Zug,HC Kometa Brno,1.337,,3.23,pinnacle
-England - Elite League,2025-10-15 18:30:00,Fife Flyers,Nottingham Panthers,8.58,,1.031,pinnacle
-England - Elite League,2025-10-15 18:30:00,Glasgow Clan,Sheffield Steelers,2.84,,1.373,pinnacle
-Canada - Quebec Major Junior Hockey League,2025-10-15 22:00:00,Halifax Mooseheads,Victoriaville Tigres,1.52,,2.54,pinnacle
-Canada - Quebec Major Junior Hockey League,2025-10-15 22:00:00,Moncton Wildcats,Val-D'Or Foreurs,1.304,,3.42,pinnacle
-Canada - Ontario Hockey League,2025-10-15 23:00:00,Owen Sound Attack,Barrie Colts,1.645,,2.26,pinnacle
-NHL,2025-10-15 23:05:00,Detroit Red Wings,Florida Panthers,2.24,,1.714,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,Grastorps IK,Grums IK,1.297,,3.18,pinnacle
+Sweden - HockeyEttan,2025-10-15 17:00:00,Tyringe SoS,Morrum Gois IK,2.03,,1.735,pinnacle
+Europe - Champions Hockey League,2025-10-15 17:30:00,ERC Ingolstadt,Odense Bulldogs,1.2,,4.35,pinnacle
+Europe - Champions Hockey League,2025-10-15 17:45:00,EV Zug,HC Kometa Brno,1.11,,6.1,pinnacle
+England - Elite League,2025-10-15 18:30:00,Fife Flyers,Nottingham Panthers,8.11,,1.036,pinnacle
+England - Elite League,2025-10-15 18:30:00,Glasgow Clan,Sheffield Steelers,2.77,,1.39,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-15 22:00:00,Halifax Mooseheads,Victoriaville Tigres,1.671,,2.22,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-15 22:00:00,Moncton Wildcats,Val-D'Or Foreurs,1.335,,3.24,pinnacle
+USA - American Hockey League,2025-10-19 23:00:00,Tucson Roadrunners,Calgary Wranglers,2.0,,1.819,pinnacle
+Canada - Ontario Hockey League,2025-10-15 23:00:00,Owen Sound Attack,Barrie Colts,1.49,,2.62,pinnacle
+NHL,2025-10-15 23:05:00,Detroit Red Wings,Florida Panthers,2.3,,1.694,pinnacle
+NHL,2025-10-15 23:05:00,Buffalo Sabres,Ottawa Senators,2.01,,1.892,pinnacle
 Canada - Ontario Hockey League,2025-10-15 23:07:00,Sault Sainte Marie Greyhounds,Saginaw Spirit,1.869,,1.952,pinnacle
-Canada - Western Hockey League,2025-10-16 01:00:00,Edmonton Oil Kings,Portland Winterhawks,1.381,,3.02,pinnacle
+Canada - Western Hockey League,2025-10-16 01:00:00,Edmonton Oil Kings,Portland Winterhawks,1.34,,3.22,pinnacle
 Canada - Western Hockey League,2025-10-16 01:00:00,Moose Jaw Warriors,Kamloops Blazers,1.653,,2.25,pinnacle
-NHL,2025-10-16 01:35:00,St. Louis Blues,Chicago Blackhawks,1.45,,2.92,pinnacle
-Canada - Western Hockey League,2025-10-16 02:05:00,Kelowna Rockets,Victoria Royals,2.68,,1.471,pinnacle
-Russia - Junior Hockey League (MHL),2025-10-15 15:30:00,Chaika Nizhny Novgorod,Tyumenskiy Legion,1.064,,8.15,pinnacle
-Russia - Vysshaya hokkeinaya Liga,2025-10-15 16:00:00,HC Akm Tula,HK Ryazan,1.769,,2.07,pinnacle
-Russia - Kontinental Hockey League,2025-10-16 12:30:00,Sibir Novosibirsk,AK Bars Kazan,2.7,,1.467,pinnacle
+Canada - Western Hockey League,2025-10-16 01:00:00,Lethbridge Hurricanes,Spokane Chiefs,2.84,,1.423,pinnacle
+NHL,2025-10-16 01:35:00,St. Louis Blues,Chicago Blackhawks,1.418,,3.1,pinnacle
+NHL,2025-10-16 01:35:00,Utah Mammoth,Calgary Flames,1.454,,2.95,pinnacle
+Canada - Western Hockey League,2025-10-16 02:05:00,Kelowna Rockets,Victoria Royals,2.66,,1.478,pinnacle
+Russia - Kontinental Hockey League,2025-10-16 12:30:00,Sibir Novosibirsk,AK Bars Kazan,2.6,,1.497,pinnacle
 Belarus - Extraleague,2025-10-17 16:00:00,Baranavichy,HK Brest,3.23,,1.337,pinnacle
-Russia - Kontinental Hockey League,2025-10-16 14:00:00,Metallurg Magnitogorsk,Salavat Yulaev Ufa,1.24,,3.92,pinnacle
-Russia - Kontinental Hockey League,2025-10-16 14:30:00,HC Barys,HK Avangard Omsk,3.48,,1.296,pinnacle
+Russia - Kontinental Hockey League,2025-10-16 14:00:00,Metallurg Magnitogorsk,Salavat Yulaev Ufa,1.242,,3.9,pinnacle
+Russia - Kontinental Hockey League,2025-10-16 14:30:00,HC Barys,HK Avangard Omsk,3.83,,1.25,pinnacle
+Russia - Kontinental Hockey League,2025-10-16 16:30:00,Shanghai Dragons,HC Dynamo Moscow,2.04,,1.787,pinnacle
 Czech Republic - Extraliga U20,2025-10-17 15:30:00,Litvinov,HC Kometa Brno,2.11,,1.675,pinnacle
-Norway - Eliteserien,2025-10-16 16:00:00,Stavanger Oilers,Lorenskog IK,1.13,,4.76,pinnacle
-Norway - Eliteserien,2025-10-16 16:30:00,Storhamar Hockey,Frisk Asker,1.446,,2.59,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-20 14:00:00,Krasnaya Armiya,Avto Yekaterinburg,1.228,,4.04,pinnacle
+Belarus - Extraleague,2025-10-20 16:00:00,Yunost Minsk,HC Shakhtyor Soligorsk,1.328,,3.28,pinnacle
+Norway - Eliteserien,2025-10-16 16:00:00,Stavanger Oilers,Lorenskog IK,1.103,,5.28,pinnacle
+Norway - Eliteserien,2025-10-16 16:30:00,Storhamar Hockey,Frisk Asker,1.492,,2.47,pinnacle
 Norway - Eliteserien,2025-10-16 16:30:00,Lillehammer IK,IHK Sparta Sarpsborg,1.806,,1.934,pinnacle
-Norway - Eliteserien,2025-10-16 16:30:00,Valeranga,Nidaros Hockey,1.046,,7.43,pinnacle
-Europe - Alps Hockey League,2025-10-14 17:30:00,EK Zeller Eisbaren,SG Cortina,1.404,,2.72,pinnacle
-Europe - Alps Hockey League,2025-10-14 17:15:00,Salzburg 2,EC Die Adler Kitzbuhel,1.952,,1.787,pinnacle
-Norway - Eliteserien,2025-10-16 17:00:00,Stjernen Hockey Fredrikstad,Narvik Ishockeyklubb,1.684,,2.1,pinnacle
-Germany - DEL,2025-10-16 17:30:00,Dresdner Eislowen,Kolner Haie,2.77,,1.446,pinnacle
-Switzerland - Nationalliga A,2025-10-16 18:00:00,HC Lugano,HC Davos,2.59,,1.502,pinnacle
-Canada - Ontario Hockey League,2025-10-16 23:05:00,Peterborough Petes,Oshawa Generals,2.0,,1.826,pinnacle
-Canada - Quebec Major Junior Hockey League,2025-10-16 23:00:00,Baie-Comeau Drakkar,Cape Breton Eagles,1.84,,1.98,pinnacle
+Norway - Eliteserien,2025-10-16 16:30:00,Valeranga,Nidaros Hockey,1.04,,7.86,pinnacle
+Norway - Eliteserien,2025-10-16 17:00:00,Stjernen Hockey Fredrikstad,Narvik Ishockeyklubb,1.574,,2.28,pinnacle
+Germany - DEL,2025-10-16 17:30:00,Dresdner Eislowen,Kolner Haie,2.79,,1.438,pinnacle
+Switzerland - Nationalliga A,2025-10-16 18:00:00,HC Lugano,HC Davos,2.43,,1.564,pinnacle
+Russia - Junior Hockey League (MHL),2025-10-17 15:30:00,Irbis Kazan,Tyumenskiy Legion,1.082,,7.15,pinnacle
+NHL,2025-10-16 23:05:00,Columbus Blue Jackets,Colorado Avalanche,2.41,,1.625,pinnacle
+NHL,2025-10-16 23:05:00,Philadelphia Flyers,Winnipeg Jets,2.17,,1.757,pinnacle
+NHL,2025-10-16 23:05:00,Montreal Canadiens,Nashville Predators,1.641,,2.38,pinnacle
+NHL,2025-10-16 23:05:00,Toronto Maple Leafs,New York Rangers,1.662,,2.33,pinnacle
+Canada - Ontario Hockey League,2025-10-16 23:05:00,Peterborough Petes,Oshawa Generals,1.68,,2.21,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-16 23:00:00,Baie-Comeau Drakkar,Cape Breton Eagles,1.854,,1.97,pinnacle
+NHL,2025-10-16 23:35:00,New York Islanders,Edmonton Oilers,2.49,,1.588,pinnacle
+NHL,2025-10-17 00:05:00,Dallas Stars,Vancouver Canucks,1.526,,2.66,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-16 15:30:00,Neftyanik Almetyevsk,Izhstal Izhevsk,1.298,,3.46,pinnacle
+NHL,2025-10-17 02:05:00,Anaheim Ducks,Carolina Hurricanes,2.53,,1.574,pinnacle
+NHL,2025-10-17 02:05:00,Los Angeles Kings,Pittsburgh Penguins,1.48,,2.81,pinnacle
+NHL,2025-10-17 02:05:00,Vegas Golden Knights,Boston Bruins,1.448,,2.93,pinnacle
+Russia - Kontinental Hockey League,2025-10-17 09:15:00,Amur Khabarovsk,HC Lada Togliatti,1.531,,2.51,pinnacle
+Russia - Kontinental Hockey League,2025-10-17 09:30:00,Admiral Vladivostok,HC Spartak Moscow,2.13,,1.729,pinnacle
+Russia - Kontinental Hockey League,2025-10-17 16:30:00,HC Sochi,Avtomobilist Yekaterinburg,2.94,,1.4,pinnacle
+Russia - Kontinental Hockey League,2025-10-17 16:10:00,HC Dinamo Minsk,Neftekhimik Nizhnekamsk,1.346,,3.18,pinnacle
+Russia - Kontinental Hockey League,2025-10-17 16:00:00,Torpedo N. Novgorod,CSKA Moscow,2.25,,1.657,pinnacle
 Czech Republic - Extraliga U20,2025-10-17 15:30:00,Mountfield HK,Slavia Prague,2.16,,1.645,pinnacle
-Europe - Alps Hockey League,2025-10-16 17:30:00,KHL Sisak,EK Zeller Eisbaren,1.8,,1.943,pinnacle
+Europe - Alps Hockey League,2025-10-16 17:30:00,KHL Sisak,EK Zeller Eisbaren,1.729,,2.03,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 11:30:00,Kuznetskie Medvedi,Sibirskie Snaipery,2.22,,1.671,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 14:00:00,Mamonty Yugry K. M.,Snezhnye Barsy Astana,1.07,,7.78,pinnacle
+USA - American Hockey League,2025-10-17 23:00:00,Bridgeport Islanders,Providence Bruins,2.7,,1.465,pinnacle
 Switzerland - Nationalliga A,2025-10-17 17:45:00,ZSC Lions,EV Zug,1.51,,2.57,pinnacle
 Switzerland - Nationalliga A,2025-10-17 17:45:00,HC Ambri-Piotta,SCL Tigers,1.719,,2.14,pinnacle
-Switzerland - Nationalliga A,2025-10-17 17:45:00,EHC Biel,Rapperswil-Jona Lakers,1.746,,2.11,pinnacle
-Switzerland - Nationalliga A,2025-10-17 17:45:00,SC Bern,HC Lausanne,1.813,,2.02,pinnacle
+Switzerland - Nationalliga A,2025-10-17 17:45:00,EHC Biel,Rapperswil-Jona Lakers,1.869,,1.952,pinnacle
+Switzerland - Nationalliga A,2025-10-17 17:45:00,SC Bern,HC Lausanne,2.0,,1.819,pinnacle
 Russia - Junior Hockey League (MHL),2025-10-17 16:00:00,Akademiya SKA-Junior Krasnogorsk,Khors-Kareliya Kondopoga,1.148,,5.15,pinnacle
-France - Ligue Magnus,2025-10-17 18:00:00,Nice Aigles,Bordeaux GHC,1.574,,2.29,pinnacle
-Finland - SM Liiga,2025-10-17 16:30:00,HIFK,Kalpa,2.78,,1.418,pinnacle
+France - Ligue Magnus,2025-10-17 18:00:00,Nice Aigles,Bordeaux GHC,2.07,,1.699,pinnacle
+Finland - SM Liiga,2025-10-17 16:30:00,HIFK,Kalpa,3.06,,1.35,pinnacle
 Finland - SM Liiga,2025-10-17 15:30:00,Kiekko-Espoo,Tappara,2.23,,1.636,pinnacle
 Finland - SM Liiga,2025-10-17 15:30:00,SaiPa,Jyp,1.662,,2.19,pinnacle
+France - Ligue Magnus,2025-10-17 18:30:00,Anglet Hormadi Elite,Rouen Dragons,3.23,,1.289,pinnacle
 France - Ligue Magnus,2025-10-17 18:00:00,HC Briancon,Grenoble,4.68,,1.135,pinnacle
 France - Ligue Magnus,2025-10-17 18:00:00,GAP,HC Amiens Somme,2.06,,1.709,pinnacle
 Czech Republic - Extraliga,2025-10-17 15:00:00,Ocelari Trinec,Sparta Prague,1.793,,2.04,pinnacle
@@ -161,4 +179,50 @@ France - Ligue Magnus,2025-10-17 16:00:00,Cergy-Pontoise,Angers,2.93,,1.35,pinna
 Slovakia - Extraliga,2025-10-17 16:00:00,HK Nitra,VLCI Zilina,1.52,,2.4,pinnacle
 Slovakia - Extraliga,2025-10-17 16:00:00,HKM Zvolen,HC 05 Banska Bystrica,1.671,,2.11,pinnacle
 Slovakia - Extraliga,2025-10-17 16:00:00,HK Poprad,HC 21 Presov,1.25,,3.47,pinnacle
-NHL,2025-10-14 23:04:00,Home Goals (8 Games),Away Goals (8 Games),1.806,,2.03,pinnacle
+Denmark - Metal Ligaen,2025-10-17 17:00:00,SoenderjyskE Ishockey,Aalborg Pirates,2.09,,1.684,pinnacle
+Denmark - Metal Ligaen,2025-10-17 17:00:00,Odense Bulldogs,Rungsted Hockey,1.318,,3.08,pinnacle
+Denmark - Metal Ligaen,2025-10-17 17:00:00,Roedovre Mighty Bulls,Herlev Eagles,3.3,,1.277,pinnacle
+Poland - Polska Hokey Liga,2025-10-17 17:00:00,Zaglebie Sosnowiec,Comarch Cracovia,1.182,,4.59,pinnacle
+Sweden - HockeyEttan,2025-10-17 17:00:00,Boras HC,Halmstad HF,1.689,,2.08,pinnacle
+Sweden - HockeyEttan,2025-10-17 17:00:00,IF Vallentuna,Kiruna IF,1.561,,2.31,pinnacle
+Denmark - Metal Ligaen,2025-10-17 17:30:00,Herning Blue Fox,Frederikshavn White Hawks,1.136,,4.66,pinnacle
+Germany - DEL,2025-10-17 17:30:00,Adler Mannheim,SERC Wild Wings,1.395,,2.96,pinnacle
+Germany - DEL,2025-10-17 17:30:00,ERC Ingolstadt,Nurnberg Ice Tigers,1.452,,2.74,pinnacle
+Germany - DEL,2025-10-17 17:30:00,Fischtown Pinguins,Augsburger Panther,1.438,,2.79,pinnacle
+Germany - DEL,2025-10-17 17:30:00,Lowen Frankfurt,EHC Munchen,2.7,,1.465,pinnacle
+Germany - DEL,2025-10-17 17:30:00,Straubing Tigers,Iserlohn Roosters,1.222,,4.1,pinnacle
+Germany - DEL,2025-10-17 17:30:00,Eisbaren Berlin,Grizzlys Wolfsburg,1.518,,2.55,pinnacle
+Germany - DEL 2,2025-10-17 17:30:00,EC Bad Nauheim,Dusseldorfer EG,1.925,,1.813,pinnacle
+Germany - DEL 2,2025-10-17 17:30:00,Wolfe Freiburg,Starbulls Rosenheim,1.97,,1.775,pinnacle
+Germany - DEL 2,2025-10-17 17:30:00,Kassel Huskies,Krefeld Pinguine,1.552,,2.33,pinnacle
+Germany - DEL 2,2025-10-17 17:30:00,Landshut Cannibals,Eispiraten Crimmitschau,1.289,,3.22,pinnacle
+Switzerland - Swiss League,2025-10-17 17:45:00,EHC Visp,HC Sierre,1.628,,2.18,pinnacle
+Switzerland - Swiss League,2025-10-17 17:45:00,Basel,La Chaux Fonds,1.806,,1.934,pinnacle
+Germany - DEL 2,2025-10-17 18:00:00,Ravensburg Towerstars,Lausitzer Fuchse,1.431,,2.64,pinnacle
+Germany - DEL 2,2025-10-17 18:00:00,Regensburg,ESV Kaufbeuren,1.666,,2.12,pinnacle
+Switzerland - Swiss League,2025-10-17 18:00:00,GCK Lions Kusnacht,Chur,1.255,,3.44,pinnacle
+Switzerland - Swiss League,2025-10-17 18:00:00,EHC Winterthur,EHC Olten,2.55,,1.46,pinnacle
+Switzerland - Swiss League,2025-10-17 18:15:00,GDT Bellinzona,Hockey Thurgau,6.26,,1.07,pinnacle
+Canada - Ontario Hockey League,2025-10-17 23:00:00,Kitchener Rangers,London Knights,1.84,,1.98,pinnacle
+Canada - Ontario Hockey League,2025-10-17 23:00:00,Erie Otters,Niagara Icedogs,1.925,,1.892,pinnacle
+Canada - Ontario Hockey League,2025-10-17 23:05:00,Sarnia Sting,Windsor Spitfires,3.33,,1.32,pinnacle
+Canada - Ontario Hockey League,2025-10-17 23:05:00,Kingston Frontenacs,Ottawa 67s,1.471,,2.68,pinnacle
+Canada - Ontario Hockey League,2025-10-17 23:00:00,Brampton Steelheads,Brantford Bulldogs,2.44,,1.561,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-17 23:00:00,Gatineau Olympiques,Shawinigan Cataractes,3.18,,1.347,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-17 23:00:00,Chicoutimi Sagueneens,Quebec Remparts,1.323,,3.31,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-17 23:00:00,Blainville-Boisbriand Armada,Drummondville Voltigeurs,1.598,,2.36,pinnacle
+Canada - Quebec Major Junior Hockey League,2025-10-17 23:00:00,Rimouski Oceanic,Sherbrooke Phoenix,1.74,,2.11,pinnacle
+Canada - Western Hockey League,2025-10-18 01:00:00,Prince Albert Raiders,Regina Pats,1.187,,4.51,pinnacle
+Canada - Western Hockey League,2025-10-18 02:00:00,Vancouver Giants,Wenatchee Wild,1.641,,2.28,pinnacle
+Canada - Western Hockey League,2025-10-18 02:05:00,Seattle Thunderbirds,Prince George Cougars,2.8,,1.434,pinnacle
+Europe - Alps Hockey League,2025-10-17 17:15:00,Salzburg 2,EHC Bregenzerwald,1.454,,2.57,pinnacle
+Europe - Alps Hockey League,2025-10-16 17:30:00,EC Die Adler Kitzbuhel,HC Merano,1.312,,3.11,pinnacle
+Europe - Alps Hockey League,2025-10-16 17:30:00,Jesenice,SG Cortina,1.806,,1.943,pinnacle
+Norway - Eliteserien Women,2025-10-15 18:00:00,Furuset,Lillehammer IK,2.62,,1.436,pinnacle
+Russia - Vysshaya hokkeinaya Liga,2025-10-17 14:00:00,HC Yugra,Zauralye Kurgan,1.362,,3.1,pinnacle
+Belarus - Extraleague,2025-10-17 16:00:00,HK Lida,HK Neman Grodno,1.684,,2.2,pinnacle
+Belarus - Extraleague,2025-10-17 15:30:00,HK Mogilev,Khimik Novopolotsk,2.04,,1.793,pinnacle
+Czech Republic - Extraliga U20,2025-10-17 15:30:00,Mlada Boleslav,Trinec,2.28,,1.574,pinnacle
+Sweden - HockeyEttan,2025-10-18 14:00:00,Mariestad BoIS HC,Morrum Gois IK,1.303,,3.15,pinnacle
+Latvia - Latvian Hockey League,2025-10-18 14:00:00,HK Zemgale/Llu,HC Panter,1.076,,6.05,pinnacle
+NHL,2025-10-15 23:04:00,Home Goals (4 Games),Away Goals (4 Games),1.546,,2.55,pinnacle
