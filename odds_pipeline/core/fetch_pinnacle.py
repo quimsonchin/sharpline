@@ -10,7 +10,7 @@ RAPIDAPI_HOST = os.getenv("RAPIDAPI_HOST", "pinnacle-odds.p.rapidapi.com")
 # Note: Pinnacle API uses sport_id for ALL leagues in that sport
 # "EPL" returns ALL soccer matches (not just English Premier League)
 # Sport IDs from /kit/v1/sports endpoint:
-# Soccer=1, Tennis=2, Basketball=3, Hockey=4, Volleyball=5
+# Soccer=1, Tennis=2, Basketball=3, Hockey=4, Volleyball=5, American Football=7
 LEAGUE_MAP = {
     "EPL": {"sport_id": 1, "sport": "soccer"},  # Returns ALL soccer leagues
     "SOCCER": {"sport_id": 1, "sport": "soccer"},  # Alias for EPL
@@ -18,6 +18,8 @@ LEAGUE_MAP = {
     "HOCKEY": {"sport_id": 4, "sport": "hockey"},
     "TENNIS": {"sport_id": 2, "sport": "tennis"},
     "VOLLEYBALL": {"sport_id": 5, "sport": "volleyball"},
+    "FOOTBALL": {"sport_id": 7, "sport": "football"},  # American Football (NFL, CFL, NCAAF)
+    "NFL": {"sport_id": 7, "sport": "football"},  # Alias for American Football
 }
 
 def _headers() -> Dict[str, str]:
@@ -213,6 +215,8 @@ def load_soccer_league(league_code: str, save_raw: bool = True) -> pd.DataFrame:
         "HOCKEY": "hockey",
         "BASKETBALL": "basketball",
         "VOLLEYBALL": "volleyball",
+        "FOOTBALL": "football",
+        "NFL": "football",
     }
     sport_dir = sport_map.get(league_code, "other")
     raw_dir = root / "sports_data" / sport_dir
@@ -260,6 +264,8 @@ def load_spreads(league_code: str, save_raw: bool = True) -> pd.DataFrame:
         "HOCKEY": "hockey",
         "BASKETBALL": "basketball",
         "VOLLEYBALL": "volleyball",
+        "FOOTBALL": "football",
+        "NFL": "football",
     }
     sport_dir = sport_map.get(league_code, "other")
     raw_dir = root / "sports_data" / sport_dir

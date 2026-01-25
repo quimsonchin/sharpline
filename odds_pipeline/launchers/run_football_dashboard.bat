@@ -9,7 +9,7 @@ cd /d "%~dp0.."
 
 echo Starting Football dashboard...
 echo.
-streamlit run dashboards/dashboard_football.py
+python -m streamlit run dashboards/dashboard_football.py
 
 pause
 

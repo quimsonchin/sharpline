@@ -97,7 +97,7 @@ df_all, df_filtered = load_data()
 # Header
 col_title, col_refresh = st.columns([4, 1])
 with col_title:
-    st.title("⚽ MoJ vs Pinnacle | Football Odds Comparison Dashboard")
+    st.title("MoJ vs Pinnacle | Football Odds Comparison Dashboard")
     st.markdown("**Identify positive Expected Value (EV) betting opportunities**")
 with col_refresh:
     st.markdown("") # Spacer
@@ -151,13 +151,6 @@ def get_moj_favored_bets(row, delta_threshold, max_moj_odds, max_pin_odds, min_q
         row['moj_home_odds'] - row['pin_home_odds'] >= delta_threshold):
         delta = row['moj_home_odds'] - row['pin_home_odds']
         bets.append(('HOME', row['home'], row['moj_home_odds'], row['pin_home_odds'], delta))
-    
-    # Check draw (if available)
-    if (pd.notna(row['moj_draw_odds']) and pd.notna(row['pin_draw_odds']) and 
-        row['moj_draw_odds'] <= max_moj_odds and row['pin_draw_odds'] <= max_pin_odds and
-        row['moj_draw_odds'] - row['pin_draw_odds'] >= delta_threshold):
-        delta = row['moj_draw_odds'] - row['pin_draw_odds']
-        bets.append(('DRAW', 'Draw', row['moj_draw_odds'], row['pin_draw_odds'], delta))
     
     # Check away team (MoJ away vs Pin away)
     if (pd.notna(row['moj_away_odds']) and pd.notna(row['pin_away_odds']) and 
@@ -269,7 +262,7 @@ st.markdown("---")
 # TOP BETTING OPPORTUNITIES (EV BASED) - SHOWN FIRST
 # ============================================================================
 if view_mode in ["Top Opportunities (EV)", "All Views"]:
-    st.header("🎯 Top Betting Opportunities (Expected Value)")
+    st.header("Top Betting Opportunities (Expected Value)")
     st.markdown("**Filter Criteria:** Based on EV filters + EV section max odds | Positive EV opportunities")
 
     if df_filtered is not None and not df_filtered.empty:
@@ -278,7 +271,7 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
             (df_filtered['match_quality'] >= min_match_quality)
         ].copy()
         
-        # Find best EV for each match (home, draw, or away)
+        # Find best EV for each match (home or away)
         def get_best_bet(row):
             bets = []
             # Check MoJ and Pin odds against respective max odds
@@ -286,10 +279,6 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
                 row['moj_home_odds'] <= max_moj_odds_ev and 
                 pd.notna(row.get('pin_home_odds')) and row['pin_home_odds'] <= max_pin_odds_ev):
                 bets.append(('HOME', row['home'], row['moj_home_odds'], row['ev_home_per_100']))
-            if (pd.notna(row['ev_draw_per_100']) and row['ev_draw_per_100'] >= min_ev and 
-                row.get('moj_draw_odds', 999) <= max_moj_odds_ev and
-                pd.notna(row.get('pin_draw_odds')) and row['pin_draw_odds'] <= max_pin_odds_ev):
-                bets.append(('DRAW', 'Draw', row.get('moj_draw_odds'), row['ev_draw_per_100']))
             if (pd.notna(row['ev_away_per_100']) and row['ev_away_per_100'] >= min_ev and 
                 row['moj_away_odds'] <= max_moj_odds_ev and
                 pd.notna(row.get('pin_away_odds')) and row['pin_away_odds'] <= max_pin_odds_ev):
@@ -322,7 +311,6 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
                     'Match': f"{row['home']} vs {row['away']}",
                     'Best Bet': f"{bet_type}: {team}",
                     'MoJ Home': f"{row['moj_home_odds']:.2f}" if pd.notna(row['moj_home_odds']) else "N/A",
-                    'MoJ Draw': f"{row['moj_draw_odds']:.2f}" if pd.notna(row['moj_draw_odds']) else "N/A",
                     'MoJ Away': f"{row['moj_away_odds']:.2f}" if pd.notna(row['moj_away_odds']) else "N/A",
                     'Best EV %': f"{ev:.2f}%",
                     'Match Quality': f"{row['match_quality']:.0f}%"
@@ -367,7 +355,7 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
 # MOJ FAVORED MATCHES SECTION
 # ============================================================================
 if view_mode in ["MoJ Favored Matches", "All Views"]:
-    st.header("💪 MoJ Favored Matches")
+    st.header("MoJ Favored Matches")
     st.markdown("**Criteria:** MoJ odds HIGHER than Pinnacle (better value) | MoJ odds - Pin odds ≥ threshold | MoJ odds ≤ max (MoJ Favored) | Pin odds ≤ max (MoJ Favored) | Match Quality ≥ threshold")
 
     moj_favored_bets = []
@@ -387,7 +375,7 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
         else:
             formatted_datetime = "TBD"
         
-        # Check each bet type (home, draw, away) for MoJ advantage and create separate rows
+        # Check each bet type (home, away) for MoJ advantage and create separate rows
         # MoJ favored means MoJ odds are HIGHER than Pinnacle odds (better value at MoJ)
         if (pd.notna(row['moj_home_odds']) and pd.notna(row['pin_home_odds']) and 
             row['moj_home_odds'] <= max_moj_odds_moj_favored and row['pin_home_odds'] <= max_pin_odds_moj_favored and 
@@ -402,22 +390,6 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
                 'MoJ Odds': f"{row['moj_home_odds']:.2f}",
                 'Pin Odds': f"{row['pin_home_odds']:.2f}",
                 'Delta': f"{home_delta:.2f}",
-                'Match Quality': f"{row['match_quality']:.0f}%"
-            })
-        
-        if (pd.notna(row['moj_draw_odds']) and pd.notna(row['pin_draw_odds']) and 
-            row['moj_draw_odds'] <= max_moj_odds_moj_favored and row['pin_draw_odds'] <= max_pin_odds_moj_favored and 
-            row['moj_draw_odds'] - row['pin_draw_odds'] >= moj_delta_threshold):
-            draw_delta = row['moj_draw_odds'] - row['pin_draw_odds']
-            moj_favored_bets.append({
-                'Date & Time': formatted_datetime,
-                'Pin League': row['league'],
-                'MoJ League': row.get('moj_league', 'N/A'),
-                'Match': f"{row['home']} vs {row['away']}",
-                'Bet Type': 'Draw',
-                'MoJ Odds': f"{row['moj_draw_odds']:.2f}",
-                'Pin Odds': f"{row['pin_draw_odds']:.2f}",
-                'Delta': f"{draw_delta:.2f}",
                 'Match Quality': f"{row['match_quality']:.0f}%"
             })
         
@@ -471,16 +443,16 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
 # COMPLETE COMPARISON TABLE
 # ============================================================================
 if view_mode in ["Complete Comparison", "All Views"]:
-    st.header("📊 Complete Comparison Table")
+    st.header("Complete Comparison Table")
     if ev_categories:
         st.markdown(f"**Showing matches with EV in:** {', '.join(ev_categories)}")
 
     # Prepare display dataframe with datetime formatting
     display_cols = [
         'match_datetime_utc', 'league', 'home', 'away', 
-        'pin_home_odds', 'pin_draw_odds', 'pin_away_odds',
-        'moj_home_odds', 'moj_draw_odds', 'moj_away_odds',
-        'ev_home_per_100', 'ev_draw_per_100', 'ev_away_per_100',
+        'pin_home_odds', 'pin_away_odds',
+        'moj_home_odds', 'moj_away_odds',
+        'ev_home_per_100', 'ev_away_per_100',
         'match_quality'
     ]
 
@@ -503,10 +475,9 @@ if view_mode in ["Complete Comparison", "All Views"]:
     mask = (
         (df_display['match_quality'] >= min_match_quality) &
         (
-            # At least one bet type should meet the max odds criteria (either home, draw, or away)
+            # At least one bet type should meet the max odds criteria (either home or away)
             (
                 ((df_display['moj_home_odds'] <= max_moj_odds_complete) & (df_display['pin_home_odds'] <= max_pin_odds_complete)) |
-                ((df_display['moj_draw_odds'] <= max_moj_odds_complete) & (df_display['pin_draw_odds'] <= max_pin_odds_complete)) |
                 ((df_display['moj_away_odds'] <= max_moj_odds_complete) & (df_display['pin_away_odds'] <= max_pin_odds_complete))
             )
         )
@@ -518,16 +489,16 @@ if view_mode in ["Complete Comparison", "All Views"]:
     
     df_display.columns = [
         'Date & Time', 'League', 'Home', 'Away',
-        'Pin Home', 'Pin Draw', 'Pin Away',
-        'MoJ Home', 'MoJ Draw', 'MoJ Away',
-        'EV Home %', 'EV Draw %', 'EV Away %'
+        'Pin Home', 'Pin Away',
+        'MoJ Home', 'MoJ Away',
+        'EV Home %', 'EV Away %'
     ]
     
     # Apply EV category filter
     if ev_categories:
         def matches_ev_category(row):
             """Check if any EV value in the row matches selected categories"""
-            ev_values = [row['EV Home %'], row['EV Draw %'], row['EV Away %']]
+            ev_values = [row['EV Home %'], row['EV Away %']]
             
             for ev in ev_values:
                 if pd.isna(ev):
@@ -570,16 +541,13 @@ if view_mode in ["Complete Comparison", "All Views"]:
     # Apply styling
     styled_df = df_display.style.applymap(
         color_ev,
-        subset=['EV Home %', 'EV Draw %', 'EV Away %']
+        subset=['EV Home %', 'EV Away %']
     ).format({
         'Pin Home': '{:.2f}',
-        'Pin Draw': '{:.2f}',
         'Pin Away': '{:.2f}',
         'MoJ Home': '{:.2f}',
-        'MoJ Draw': '{:.2f}',
         'MoJ Away': '{:.2f}',
         'EV Home %': '{:.2f}',
-        'EV Draw %': '{:.2f}',
         'EV Away %': '{:.2f}'
     })
 

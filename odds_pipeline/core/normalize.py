@@ -38,6 +38,18 @@ TEAM_ALIASES = {
     "jaqueline cristian": "jaqueline adina cristian",
     "gilles arnaud bailly": "gilles-arnaud bailly",
     
+    # Football - NCAA college teams (abbreviations)
+    "san jose st": "san jose state",
+    "san jose st.": "san jose state",
+    "utah st": "utah state",
+    "utah st.": "utah state",
+    "jacksonville st": "jacksonville state",
+    "jacksonville st.": "jacksonville state",
+    "sam houston st": "sam houston state",
+    "sam houston st.": "sam houston state",
+    "minnesota-u": "minnesota",
+    "miami florida": "miami",
+    
     # Add more aliases as needed for other sports/leagues
 }
 
@@ -67,10 +79,27 @@ def normalize_team_name(team_name: str) -> str:
 def clean_team(s:str)->str:
     """
     Basic team name cleaning - removes accents, common prefixes, extra spaces.
+    Also handles college football abbreviations.
     """
+    # Remove accents
     s = unicodedata.normalize("NFKD", s).encode("ascii","ignore").decode()
+    
+    # Expand "St." and "St" to "State" (for college football)
+    # Match "St." or "St" followed by word boundary, replace with "State"
+    s = re.sub(r'\bSt\.?\s', 'State ', s, flags=re.I)
+    
+    # Remove "-U" suffix (for college teams like "Minnesota-U")
+    s = re.sub(r'-U\b', '', s, flags=re.I)
+    
+    # Remove common soccer/football club prefixes
     s = re.sub(r'\b(FC|CF|AC|SC|U\d{2}|II)\b','', s, flags=re.I)
+    
+    # Remove any remaining periods
+    s = s.replace('.', '')
+    
+    # Clean up multiple spaces
     s = re.sub(r'\s+',' ', s).strip().lower()
+    
     return s
 
 def to_utc(dt_series, tz_local="America/Toronto"):

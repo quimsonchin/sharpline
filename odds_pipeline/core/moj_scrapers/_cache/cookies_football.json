@@ -1,32 +1,59 @@
 [
   {
     "domain": ".lotoquebec.com",
-    "expiry": 1795127302,
+    "expiry": 1795134836,
     "httpOnly": false,
     "name": "_ga_1E52QWYHPK",
     "path": "/",
     "sameSite": "Lax",
     "secure": false,
-    "value": "GS2.1.s1760566516$o3$g1$t1760567302$j53$l0$h0"
+    "value": "GS2.1.s1760573182$o5$g1$t1760574836$j20$l0$h0"
   },
   {
-    "domain": ".lotoquebec.com",
-    "httpOnly": false,
-    "name": "incap_ses_1709_2155501",
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": true,
+    "name": "JSESSIONID",
     "path": "/",
     "sameSite": "Lax",
-    "secure": false,
-    "value": "abFIFj/c7nbJuw/I4Za3F/8f8GgAAAAAeo7ti0APQHC5GNamSo4OaA=="
+    "secure": true,
+    "value": "\"EaQz6-+wmxudxwj6kLitj868.hc-j01-trx02-2b:jvm-j01-trx02-2b\""
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "descActivites",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "football/collegial-americain/matchs"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "idAct",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "27"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "derniereVisite",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "27$null"
   },
   {
     "domain": ".lotoquebec.com",
-    "expiry": 1795127296,
+    "expiry": 1795134836,
     "httpOnly": false,
     "name": "_ga_E0K49XXEDV",
     "path": "/",
     "sameSite": "Lax",
     "secure": false,
-    "value": "GS2.1.s1760566516$o3$g1$t1760567295$j60$l0$h0"
+    "value": "GS2.1.s1760573182$o5$g1$t1760574836$j20$l0$h0"
   },
   {
     "domain": "miseojeu.lotoquebec.com",
@@ -36,62 +63,6 @@
     "sameSite": "Lax",
     "secure": true,
     "value": "parTypesParis"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "httpOnly": false,
-    "name": "dtCookie",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "v_4_srv_1_sn_8CLTPU8TBFJ57L5UV00OLPNVBOSG93NM_app-3A06e5b9324104ecb3_0_ol_0_perc_100000_mul_1"
-  },
-  {
-    "domain": ".miseojeu.lotoquebec.com",
-    "httpOnly": false,
-    "name": "descActivites",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "football/collegial-americain/matchs"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "httpOnly": false,
-    "name": "rxvt",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "1760558932574|1760557132570"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "expiry": 1792179532,
-    "httpOnly": false,
-    "name": "didomi_token",
-    "path": "/",
-    "sameSite": "None",
-    "secure": true,
-    "value": "eyJ1c2VyX2lkIjoiMTk5ZTk2MWUtN2Y3MC02Y2JiLTg5MGYtMzhkMGEwMWUzZDkzIiwiY3JlYXRlZCI6IjIwMjUtMTAtMTVUMTk6Mzg6NTEuNzY3WiIsInVwZGF0ZWQiOiIyMDI1LTEwLTE1VDE5OjM4OjUyLjQxOVoiLCJ2ZW5kb3JzIjp7ImVuYWJsZWQiOlsiYzpzYWxlc2ZvcmNlLWhNVW1FaDJHIiwiYzp0d2l0Y2gtblA0TDhENFIiLCJjOmluc3RhZ3JhbS1XNHh6RWttSyIsImM6ZmFjZWJvb2stcWpVSmJiSmkiLCJjOmZpcmViYXNlcC0yTkRSMmFQYyIsImM6Z29vZ2xlYW5hLTdOZ2Nwa3dmIiwiYzpmaXJlYmFzZS1kQmRVZFlHViIsImM6cXVhbnRjYXN0LUNCWmhwZExGIiwiYzpzdGFja2FkYXAteTZhUmVQTVAiLCJjOnlvdXR1YmUteGhCVktma3EiLCJjOmZpcmViYXNlYS1rYUNKeXg5YyIsImM6YXVkaWVuY2VpLTlrRTk5bjNtIiwiYzp0b29ybmFtZW50LWhFUTZhS0RaIiwiYzpnb29nbGVhZHYtYnBMRkQ4UGsiLCJjOmJpbmdhZHMtTVBETERXZ2giLCJjOnh0cmVtZXB1c2gtQ0ZWSmtlVkEiLCJjOmNlaW50ZXJwcmUtWUY2Q3RpZ0ciLCJjOmNvdmVvYXRlLUNiMk5VRHdoIiwiYzpnb29nbGVtYXAtY0JheGRGTkwiLCJjOm1hbmRhdG9yeS1ZZjJZRnJlWCIsImM6c3ByZWFrZXItQmJaN1dyTGUiLCJjOmR5bmF0cmFjZS1EcmtlQTR0ViJdfSwicHVycG9zZXMiOnsiZW5hYmxlZCI6WyIyTFFQZXJzb25hbGl6YXRpb24iLCI0TFFBZHZlcnRpc2luZyIsIjNMUVN0YXRzQW5hbHl0aWMiXX0sInZlcnNpb24iOjJ9"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "expiry": 1795127296,
-    "httpOnly": false,
-    "name": "_ga",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": false,
-    "value": "GA1.1.1673720688.1760557133"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "httpOnly": false,
-    "name": "rxVisitor",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "1760557132569R11C6LIK6EJT50DG0CBCIGQEA1NP8NVQ"
   },
   {
     "domain": ".lotoquebec.com",
@@ -105,13 +76,58 @@
   },
   {
     "domain": ".lotoquebec.com",
-    "expiry": 1795127296,
+    "httpOnly": true,
+    "name": "nlbi_2155501",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "pxTAICM3fGeFjwY3VhneCwAAAAAM9wiuiZeSMzI6S+HNI8Kv"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "rxVisitor",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1760557132569R11C6LIK6EJT50DG0CBCIGQEA1NP8NVQ"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "dtPC",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "-23474$157132568_108h-vMALOUCPHKAUBBBQTKITLILQTCFCLKCSH-0e0"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "reseau",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "2"
+  },
+  {
+    "domain": "miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "Themes",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "football"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1795134836,
     "httpOnly": false,
     "name": "_ga_ZG1RK2F0D6",
     "path": "/",
     "sameSite": "Lax",
     "secure": false,
-    "value": "GS2.1.s1760566516$o3$g1$t1760567295$j60$l0$h0"
+    "value": "GS2.1.s1760573182$o5$g1$t1760574836$j20$l0$h0"
   },
   {
     "domain": ".lotoquebec.com",
@@ -122,15 +138,6 @@
     "sameSite": "Lax",
     "secure": true,
     "value": "JgBfpUd+SxWdgUQNkueGmkv472gAAAAAQUIPAAAAAABFZMwzlgaoeTNSeVwykWO7"
-  },
-  {
-    "domain": ".miseojeu.lotoquebec.com",
-    "httpOnly": true,
-    "name": "JSESSIONID",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "\"+aN0+CfpOOGfVc0PstzeYA+w.hc-j01-trx02-1b:jvm-j01-trx02-1b\""
   },
   {
     "domain": ".lotoquebec.com",
@@ -152,13 +159,68 @@
     "value": "2"
   },
   {
-    "domain": ".miseojeu.lotoquebec.com",
+    "domain": ".lotoquebec.com",
     "httpOnly": false,
-    "name": "idAct",
+    "name": "incap_ses_1709_2155501",
     "path": "/",
     "sameSite": "Lax",
     "secure": true,
-    "value": "27"
+    "value": "3P1Qb2YMoSYCMRnI4Za3F8kr8GgAAAAAy26JOyWXvKurxgyAzQeM2g=="
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": true,
+    "name": "JSESSIONID",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "\"N6wFB-82m4p10XV7MAw5874U.hc-j01-trx02-1b:jvm-j01-trx02-1b\""
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "Themes",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "football"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "expiry": 1792179532,
+    "httpOnly": false,
+    "name": "didomi_token",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "eyJ1c2VyX2lkIjoiMTk5ZTk2MWUtN2Y3MC02Y2JiLTg5MGYtMzhkMGEwMWUzZDkzIiwiY3JlYXRlZCI6IjIwMjUtMTAtMTVUMTk6Mzg6NTEuNzY3WiIsInVwZGF0ZWQiOiIyMDI1LTEwLTE1VDE5OjM4OjUyLjQxOVoiLCJ2ZW5kb3JzIjp7ImVuYWJsZWQiOlsiYzpzYWxlc2ZvcmNlLWhNVW1FaDJHIiwiYzp0d2l0Y2gtblA0TDhENFIiLCJjOmluc3RhZ3JhbS1XNHh6RWttSyIsImM6ZmFjZWJvb2stcWpVSmJiSmkiLCJjOmZpcmViYXNlcC0yTkRSMmFQYyIsImM6Z29vZ2xlYW5hLTdOZ2Nwa3dmIiwiYzpmaXJlYmFzZS1kQmRVZFlHViIsImM6cXVhbnRjYXN0LUNCWmhwZExGIiwiYzpzdGFja2FkYXAteTZhUmVQTVAiLCJjOnlvdXR1YmUteGhCVktma3EiLCJjOmZpcmViYXNlYS1rYUNKeXg5YyIsImM6YXVkaWVuY2VpLTlrRTk5bjNtIiwiYzp0b29ybmFtZW50LWhFUTZhS0RaIiwiYzpnb29nbGVhZHYtYnBMRkQ4UGsiLCJjOmJpbmdhZHMtTVBETERXZ2giLCJjOnh0cmVtZXB1c2gtQ0ZWSmtlVkEiLCJjOmNlaW50ZXJwcmUtWUY2Q3RpZ0ciLCJjOmNvdmVvYXRlLUNiMk5VRHdoIiwiYzpnb29nbGVtYXAtY0JheGRGTkwiLCJjOm1hbmRhdG9yeS1ZZjJZRnJlWCIsImM6c3ByZWFrZXItQmJaN1dyTGUiLCJjOmR5bmF0cmFjZS1EcmtlQTR0ViJdfSwicHVycG9zZXMiOnsiZW5hYmxlZCI6WyIyTFFQZXJzb25hbGl6YXRpb24iLCI0TFFBZHZlcnRpc2luZyIsIjNMUVN0YXRzQW5hbHl0aWMiXX0sInZlcnNpb24iOjJ9"
+  },
+  {
+    "domain": ".miseojeu.lotoquebec.com",
+    "httpOnly": false,
+    "name": "descActivites",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "football/collegial-americain/matchs"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "rxvt",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "1760558932574|1760557132570"
+  },
+  {
+    "domain": ".lotoquebec.com",
+    "httpOnly": false,
+    "name": "dtCookie",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": true,
+    "value": "v_4_srv_1_sn_8CLTPU8TBFJ57L5UV00OLPNVBOSG93NM_app-3A06e5b9324104ecb3_0_ol_0_perc_100000_mul_1"
   },
   {
     "domain": ".lotoquebec.com",
@@ -172,20 +234,11 @@
   {
     "domain": ".miseojeu.lotoquebec.com",
     "httpOnly": false,
-    "name": "Themes",
+    "name": "idAct",
     "path": "/",
     "sameSite": "Lax",
     "secure": true,
-    "value": "football"
-  },
-  {
-    "domain": ".lotoquebec.com",
-    "httpOnly": false,
-    "name": "dtPC",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "-23474$157132568_108h-vMALOUCPHKAUBBBQTKITLILQTCFCLKCSH-0e0"
+    "value": "27"
   },
   {
     "domain": ".miseojeu.lotoquebec.com",
@@ -197,22 +250,14 @@
     "value": "27$null"
   },
   {
-    "domain": ".miseojeu.lotoquebec.com",
+    "domain": ".lotoquebec.com",
+    "expiry": 1795134833,
     "httpOnly": false,
-    "name": "reseau",
+    "name": "_ga",
     "path": "/",
     "sameSite": "Lax",
-    "secure": true,
-    "value": "2"
-  },
-  {
-    "domain": "miseojeu.lotoquebec.com",
-    "httpOnly": true,
-    "name": "JSESSIONID",
-    "path": "/",
-    "sameSite": "Lax",
-    "secure": true,
-    "value": "\"Y-LBVLlsFJT7TRsztOQLpjr5.hc-j01-trx02-2b:jvm-j01-trx02-2b\""
+    "secure": false,
+    "value": "GA1.1.1673720688.1760557133"
   },
   {
     "domain": ".miseojeu.lotoquebec.com",

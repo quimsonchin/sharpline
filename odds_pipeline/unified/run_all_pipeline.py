@@ -2,6 +2,7 @@
 """
 Master Pipeline Runner
 Runs all MoJ scrapers, Pinnacle API calls, and comparisons for all sports
+Includes: Soccer, Basketball, Hockey, Tennis, and Football
 """
 import sys
 import subprocess
@@ -37,13 +38,13 @@ def run_command(description, command, cwd=None):
         process.wait()
         
         if process.returncode == 0:
-            print(f"\n✓ SUCCESS: {description}", flush=True)
+            print(f"\n[SUCCESS] {description}", flush=True)
             return True
         else:
-            print(f"\n✗ FAILED: {description} (exit code: {process.returncode})", flush=True)
+            print(f"\n[FAILED] {description} (exit code: {process.returncode})", flush=True)
             return False
     except Exception as e:
-        print(f"\n✗ ERROR: {description} - {e}", flush=True)
+        print(f"\n[ERROR] {description} - {e}", flush=True)
         return False
 
 def main():
@@ -72,6 +73,7 @@ def main():
         ("Basketball scraper (spreads)", f"python fetch_moj_basketball.py --spreads"),
         ("Hockey scraper", f"python fetch_moj_hockey.py"),
         ("Tennis scraper", f"python fetch_moj_tennis.py"),
+        ("Football scraper", f"python fetch_moj_football.py --all"),
     ]
     
     for description, command in moj_scrapers:
@@ -89,6 +91,7 @@ def main():
         ("Basketball comparison", "python compare_driver_basketball.py"),
         ("Hockey comparison", "python compare_driver_hockey.py"),
         ("Tennis comparison", "python compare_driver_tennis.py"),
+        ("Football comparison", "python compare_driver_football.py"),
     ]
     
     for description, command in comparisons:
@@ -104,11 +107,11 @@ def main():
     print(f"{'#'*70}\n")
     
     if success_count == total_count:
-        print("✓ All tasks completed successfully!", flush=True)
+        print("[SUCCESS] All tasks completed successfully!", flush=True)
         print("\nData is ready! Dashboard will launch automatically...", flush=True)
         return 0
     else:
-        print(f"⚠ Warning: {total_count - success_count} task(s) failed", flush=True)
+        print(f"[WARNING] {total_count - success_count} task(s) failed", flush=True)
         print("Check the output above for details", flush=True)
         return 1
 

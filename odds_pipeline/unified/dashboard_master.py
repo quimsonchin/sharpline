@@ -1,6 +1,6 @@
 """
 Master Dashboard - All Sports in One View
-Shows betting opportunities across Soccer, Basketball, Hockey, and Tennis
+Shows betting opportunities across Soccer, Basketball, Hockey, Tennis, and Football
 Navigate between sports using the sidebar dropdown
 """
 import streamlit as st
@@ -8,6 +8,9 @@ import pandas as pd
 from pathlib import Path
 import subprocess
 import sys
+import time
+import threading
+from datetime import datetime, timedelta
 
 # Page config
 st.set_page_config(
@@ -15,6 +18,85 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+
+# Auto-refresh functionality
+@st.cache_data(ttl=300)  # Cache for 5 minutes
+def run_pipeline_background():
+    """Run the pipeline in the background"""
+    try:
+        script_dir = Path(__file__).parent
+        pipeline_script = script_dir / "run_all_pipeline.py"
+        
+        # Run pipeline silently
+        result = subprocess.run(
+            [sys.executable, str(pipeline_script)],
+            cwd=script_dir,
+            capture_output=True,
+            text=True,
+            timeout=600  # 10 minute timeout
+        )
+        
+        if result.returncode == 0:
+            st.success("Pipeline completed successfully!")
+            return True
+        else:
+            st.error(f"Pipeline failed: {result.stderr}")
+            return False
+    except Exception as e:
+        st.error(f"Pipeline error: {e}")
+        return False
+
+def get_last_pipeline_time():
+    """Get the last time pipeline was run"""
+    if 'last_pipeline_time' not in st.session_state:
+        st.session_state.last_pipeline_time = datetime.now()
+    return st.session_state.last_pipeline_time
+
+def should_run_pipeline():
+    """Check if pipeline should run based on 5-minute interval"""
+    last_time = get_last_pipeline_time()
+    now = datetime.now()
+    
+    # Run if 5 minutes have passed
+    if (now - last_time).total_seconds() >= 300:  # 300 seconds = 5 minutes
+        return True
+    return False
+
+def run_pipeline_if_needed():
+    """Run pipeline if 5 minutes have passed"""
+    if should_run_pipeline():
+        st.info("Running pipeline automatically...")
+        
+        # Run pipeline in background thread to avoid blocking
+        def run_pipeline():
+            try:
+                script_dir = Path(__file__).parent
+                pipeline_script = script_dir / "run_all_pipeline.py"
+                
+                result = subprocess.run(
+                    [sys.executable, str(pipeline_script)],
+                    cwd=script_dir,
+                    capture_output=True,
+                    text=True,
+                    timeout=600  # 10 minute timeout
+                )
+                
+                if result.returncode == 0:
+                    st.session_state.pipeline_status = "completed"
+                    st.session_state.last_pipeline_time = datetime.now()
+                    st.rerun()  # Refresh the page
+                else:
+                    st.session_state.pipeline_status = "failed"
+                    
+            except Exception as e:
+                st.session_state.pipeline_status = f"error: {e}"
+        
+        # Start pipeline in background
+        thread = threading.Thread(target=run_pipeline, daemon=True)
+        thread.start()
+        
+        # Update status
+        st.session_state.pipeline_status = "running"
 
 # Custom CSS for professional styling
 st.markdown("""
@@ -96,6 +178,13 @@ def load_all_sports_data():
     except:
         data['tennis'] = pd.DataFrame()
     
+    # Football
+    try:
+        football_path = sports_data_dir / "football" / "comparison_football_moneyline.csv"
+        data['football'] = pd.read_csv(football_path) if football_path.exists() else pd.DataFrame()
+    except:
+        data['football'] = pd.DataFrame()
+    
     return data
 
 @st.cache_data
@@ -123,6 +212,42 @@ with col_refresh:
     if st.button("Refresh Data", use_container_width=True):
         st.cache_data.clear()
         st.rerun()
+
+# Auto-refresh status and control
+st.markdown("---")
+
+# Check if pipeline should run automatically
+run_pipeline_if_needed()
+
+# Display auto-refresh status
+col_status, col_control, col_info = st.columns([2, 1, 1])
+
+with col_status:
+    last_time = get_last_pipeline_time()
+    time_since = datetime.now() - last_time
+    minutes_since = int(time_since.total_seconds() / 60)
+    
+    if minutes_since < 5:
+        remaining = 5 - minutes_since
+        st.info(f"Auto-refresh in {remaining} minutes")
+    else:
+        st.success("Ready for auto-refresh")
+
+with col_control:
+    if st.button("Run Pipeline Now", use_container_width=True):
+        st.session_state.last_pipeline_time = datetime.now() - timedelta(minutes=6)  # Force run
+        st.rerun()
+
+with col_info:
+    if 'pipeline_status' in st.session_state:
+        if st.session_state.pipeline_status == "running":
+            st.warning("Pipeline running...")
+        elif st.session_state.pipeline_status == "completed":
+            st.success("Pipeline completed!")
+        elif st.session_state.pipeline_status == "failed":
+            st.error("Pipeline failed")
+        elif st.session_state.pipeline_status.startswith("error"):
+            st.error("Pipeline error")
 
 st.markdown("---")
 
@@ -164,9 +289,14 @@ if total_matches == 0:
 st.sidebar.header("Sport Selection")
 sport_choice = st.sidebar.selectbox(
     "Choose Sport",
-    ["Soccer", "Basketball", "Hockey", "Tennis"],
+    ["Soccer", "Basketball", "Hockey", "Tennis", "Football"],
     index=0
 )
+
+# Auto-refresh control
+st.sidebar.header("Auto-Refresh")
+auto_refresh = st.sidebar.checkbox("Enable Auto-Refresh", value=True, help="Automatically run pipeline every 5 minutes")
+st.session_state.auto_refresh = auto_refresh
 
 # Get current sport data
 current_data = all_data[sport_choice.lower()]
@@ -373,13 +503,20 @@ with col4:
                 ev_values.append(row['ev_player1_per_100'])
             if pd.notna(row.get('ev_player2_per_100')):
                 ev_values.append(row['ev_player2_per_100'])
-        else:
+        elif sport_choice.lower() == 'soccer':
+            # Soccer has home, draw, away
             if pd.notna(row.get('ev_home_per_100')):
                 ev_values.append(row['ev_home_per_100'])
             if pd.notna(row.get('ev_away_per_100')):
                 ev_values.append(row['ev_away_per_100'])
-            if sport_choice.lower() == 'soccer' and pd.notna(row.get('ev_draw_per_100')):
+            if pd.notna(row.get('ev_draw_per_100')):
                 ev_values.append(row['ev_draw_per_100'])
+        else:
+            # Other sports (hockey, basketball, football) only have home and away
+            if pd.notna(row.get('ev_home_per_100')):
+                ev_values.append(row['ev_home_per_100'])
+            if pd.notna(row.get('ev_away_per_100')):
+                ev_values.append(row['ev_away_per_100'])
     
     avg_ev = sum(ev_values) / len(ev_values) if ev_values else 0
     st.metric("Average EV", f"{avg_ev:.1f}%")
@@ -404,10 +541,19 @@ if view_mode in ["Top Opportunities (EV)", "All Views"]:
     for idx, row in current_data.iterrows():
         bet = get_best_bet(row, min_ev, max_moj_odds_ev, max_pin_odds_ev, min_match_quality, sport_choice.lower())
         if bet:
+            # Format match display based on sport type
+            if sport_choice.lower() == 'tennis':
+                match_display = f"{row['player_1']} vs {row['player_2']}"
+                # Use moj_tournament for cleaner league display, fallback to tournament
+                league_display = row.get('moj_tournament', row.get('league', 'N/A'))
+            else:
+                match_display = f"{row['home']} vs {row['away']}"
+                league_display = row['league']
+            
             opportunities.append({
                 'Date & Time': row.get('match_datetime_utc', 'N/A'),
-                'League': row['league'],
-                'Match': f"{row['home']} vs {row['away']}",
+                'League': league_display,
+                'Match': match_display,
                 'Best Bet': f"{bet[0]}: {bet[1]}",
                 'MoJ Odds': f"{bet[2]:.2f}",
                 'EV %': f"{bet[3]:.2f}%"
@@ -432,11 +578,19 @@ if view_mode in ["MoJ Favored Matches", "All Views"]:
     for idx, row in current_data.iterrows():
         bet = get_moj_favored_bets(row, moj_delta_threshold, max_moj_odds_moj_favored, max_pin_odds_moj_favored, moj_min_quality, sport_choice.lower())
         if bet:
+            # Format match display based on sport type
+            if sport_choice.lower() == 'tennis':
+                match_display = f"{row['player_1']} vs {row['player_2']}"
+                # Use moj_tournament for cleaner league display, fallback to tournament
+                league_display = row.get('moj_tournament', row.get('league', 'N/A'))
+            else:
+                match_display = f"{row['home']} vs {row['away']}"
+                league_display = row['league']
+            
             moj_favored_bets.append({
                 'Date & Time': row.get('match_datetime_utc', 'N/A'),
-                'Pin League': row['league'],
-                'MoJ League': row['league'],
-                'Match': f"{row['home']} vs {row['away']}",
+                'League': league_display,
+                'Match': match_display,
                 'Bet Type': bet[1],
                 'MoJ Odds': f"{bet[2]:.2f}",
                 'Pin Odds': f"{bet[3]:.2f}",
@@ -545,16 +699,25 @@ if view_mode in ["Complete Comparison", "All Views"]:
     for idx, row in df_filtered.iterrows():
         # Check if any bet type matches the selected EV categories
         if sport_choice.lower() == 'tennis':
-            p1_ev = row.get('ev_player1_per_100', -100)
-            p2_ev = row.get('ev_player2_per_100', -100)
+            p1_ev = row.get('ev_player1_per_100')
+            p2_ev = row.get('ev_player2_per_100')
             ev_values = [p1_ev, p2_ev]
-        else:
-            home_ev = row.get('ev_home_per_100', -100)
-            away_ev = row.get('ev_away_per_100', -100)
-            draw_ev = row.get('ev_draw_per_100', -100) if sport_choice.lower() == 'soccer' else -100
+        elif sport_choice.lower() == 'soccer':
+            # Soccer has home, draw, away
+            home_ev = row.get('ev_home_per_100')
+            away_ev = row.get('ev_away_per_100')
+            draw_ev = row.get('ev_draw_per_100')
             ev_values = [home_ev, away_ev, draw_ev]
+        else:
+            # Other sports (hockey, basketball, football) only have home and away
+            home_ev = row.get('ev_home_per_100')
+            away_ev = row.get('ev_away_per_100')
+            ev_values = [home_ev, away_ev]
         
         for ev_val in ev_values:
+            # Skip None/NaN values
+            if pd.isna(ev_val):
+                continue
             if ev_val > 5 and "Excellent (>5%)" in ev_categories:
                 ev_mask[idx] = True
                 break
@@ -573,9 +736,8 @@ if view_mode in ["Complete Comparison", "All Views"]:
     
     df_display = df_filtered[ev_mask].copy()
     
-    # If filtering results in empty DataFrame, show all filtered data
-    if df_display.empty and not df_filtered.empty:
-        df_display = df_filtered.copy()
+    # Only show data if EV categories are selected
+    # If no EV categories selected, show empty DataFrame (respect user's filter choice)
     
     if not df_display.empty:
         
@@ -647,10 +809,13 @@ if view_mode in ["Complete Comparison", "All Views"]:
                 available_cols.append('match_datetime_utc')
                 col_mapping['match_datetime_utc'] = 'Date & Time'
             
-            # Tennis uses tournament, player_1, player_2
-            if 'tournament' in df_display.columns:
+            # Tennis uses moj_tournament for cleaner league display, fallback to tournament
+            if 'moj_tournament' in df_display.columns:
+                available_cols.append('moj_tournament')
+                col_mapping['moj_tournament'] = 'League'
+            elif 'tournament' in df_display.columns:
                 available_cols.append('tournament')
-                col_mapping['tournament'] = 'Tournament'
+                col_mapping['tournament'] = 'League'
             if 'player_1' in df_display.columns:
                 available_cols.append('player_1')
                 col_mapping['player_1'] = 'Player 1'
@@ -756,8 +921,22 @@ if view_mode in ["Complete Comparison", "All Views"]:
         st.dataframe(styled_df, width='stretch', hide_index=True)
         st.caption(f"Displaying {len(df_display)} of {len(current_data)} total matches")
     else:
-        st.info("No matches match the selected EV categories and odds filters.")
+        if not ev_categories:
+            st.info("Please select at least one EV category to display matches.")
+        else:
+            st.info("No matches match the selected EV categories and odds filters.")
 
 # Footer
 st.markdown("---")
-st.caption("💡 Use individual sport dashboards in ../dashboards/ for debugging and additional features")
+st.caption("Use individual sport dashboards in ../dashboards/ for debugging and additional features")
+
+# Auto-refresh mechanism
+if st.session_state.get('auto_refresh', True):
+    if should_run_pipeline():
+        # If it's time to run pipeline, refresh immediately
+        st.rerun()
+    
+    # Add auto-refresh every 30 seconds to check for updates
+    placeholder = st.empty()
+    time.sleep(30)
+    st.rerun()

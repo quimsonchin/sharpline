@@ -84,7 +84,8 @@ const findMatchWinnerContainers = () => {
         if (!title.includes('match winner')) {
             return;
         }
-        if (!title.includes('3 way')) {
+        // Accept both 2-way and 3-way markets
+        if (!title.includes('2 way') && !title.includes('3 way')) {
             return;
         }
         if (DISALLOWED.some((term) => title.includes(term))) {
@@ -103,7 +104,14 @@ const findMatchWinnerContainers = () => {
     return containers;
 };
 
-const sections = findMatchWinnerContainers();
+let sections = findMatchWinnerContainers();
+
+// Fallback: if no "Match winner - 3 way" sections found, look for simple tables
+// This handles 2-way markets like NFL
+if (sections.length === 0) {
+    const tables = document.querySelectorAll('table');
+    sections = Array.from(tables);
+}
 
 const readCell = (cell) => {
     if (!cell) return { name: '', odds: '' };
@@ -475,31 +483,35 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
     except:
         pass  # No cookie popup or already accepted
     
-    # Ensure "Match winner - 3 way" section is expanded
+    # Ensure "Match winner" section is expanded (handles both 2-way and 3-way)
     try:
-        print("[INFO] Ensuring 'Match winner - 3 way' section is expanded...")
+        print("[INFO] Ensuring 'Match winner' section is expanded...")
         
         # Try multiple methods to find and expand the Match Winner section
         expanded = False
         
-        # Method 1: Look for expand/collapse button with specific name
-        expand_buttons = driver.find_elements(By.CSS_SELECTOR, "img[name='Match winner - 3 way']")
-        if expand_buttons:
-            for btn in expand_buttons:
-                try:
-                    # Check if it's currently closed (arrow pointing right)
-                    if "ferme" in btn.get_attribute("src") or "closed" in btn.get_attribute("src"):
-                        btn.click()
-                        print("[INFO] Expanded 'Match winner - 3 way' section via button")
-                        time.sleep(1)
-                        expanded = True
-                        break
-                    else:
-                        print("[INFO] 'Match winner - 3 way' section already expanded")
-                        expanded = True
-                        break
-                except Exception as e:
-                    print(f"[WARNING] Could not click expand button: {e}")
+        # Method 1: Look for expand/collapse button with specific names
+        for button_name in ['Match winner - 2 way', 'Match winner - 3 way', 'Match winner']:
+            expand_buttons = driver.find_elements(By.CSS_SELECTOR, f"img[name='{button_name}']")
+            if expand_buttons:
+                for btn in expand_buttons:
+                    try:
+                        # Check if it's currently closed (arrow pointing right)
+                        src = btn.get_attribute("src") or ""
+                        if "ferme" in src or "closed" in src:
+                            btn.click()
+                            print(f"[INFO] Expanded '{button_name}' section via button")
+                            time.sleep(1)
+                            expanded = True
+                            break
+                        else:
+                            print(f"[INFO] '{button_name}' section already expanded")
+                            expanded = True
+                            break
+                    except Exception as e:
+                        print(f"[WARNING] Could not click expand button: {e}")
+                if expanded:
+                    break
         
         # Method 2: Look for any expandable section and try to expand it
         if not expanded:
@@ -519,27 +531,37 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
                         # Look for expand button within this section
                         expand_btn = section.find_element(By.CSS_SELECTOR, "img")
                         if expand_btn:
-                            expand_btn.click()
-                            print(f"[INFO] Expanded section with expandableid/expandid='{expandable_id}'")
-                            time.sleep(1)
-                            expanded = True
-                            break
+                            src = expand_btn.get_attribute("src") or ""
+                            if "ferme" in src or "closed" in src:
+                                expand_btn.click()
+                                print(f"[INFO] Expanded section with expandableid/expandid='{expandable_id}'")
+                                time.sleep(1)
+                                expanded = True
+                                break
                 except:
                     continue
         
         if not expanded:
             print("[INFO] No expandable sections found or already expanded")
     except Exception as e:
-        print(f"[WARNING] Error handling 'Match winner - 3 way' section: {e}")
+        print(f"[WARNING] Error handling Match winner section: {e}")
     
     # Optimized scrolling: single scroll to trigger lazy loading
     try:
         # Scroll to bottom to trigger lazy loading
         driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
-        # Wait for content to be present (smart wait instead of fixed sleep)
-        WebDriverWait(driver, 8).until(
-            EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable"))
-        )
+        time.sleep(2)  # Give page time to load after scroll
+        
+        # Wait for content to be present (try both 3-way and 2-way market selectors)
+        try:
+            WebDriverWait(driver, 8).until(
+                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable"))
+            )
+        except TimeoutException:
+            # Try 2-way market selector (e.g., NFL)
+            WebDriverWait(driver, 8).until(
+                EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable"))
+            )
     except TimeoutException:
         print(f"[WARNING] Timeout waiting for match elements after scroll")
     except Exception as e:
@@ -556,8 +578,14 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
                 EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit4colonne1.selectable span.souligne"))
             )
         except TimeoutException:
-            print("[WARNING] Timeout waiting for match elements")
-            return matches
+            # Try 2-way market selector (e.g., NFL)
+            try:
+                WebDriverWait(driver, 15).until(
+                    EC.presence_of_element_located((By.CSS_SELECTOR, "td.gabarit1colonne1.selectable span.souligne"))
+                )
+            except TimeoutException:
+                print("[WARNING] Timeout waiting for match elements")
+                return matches
         
         # Try fast path: extract all rows in one browser-side pass
         raw_rows = []
@@ -640,8 +668,14 @@ def scrape_moj_odds(driver: webdriver.Chrome, league_url: str, league_name: str)
                 print("[WARNING] Could not find Match Winner section, trying fallback method")
                 raise Exception("No Match Winner section found")
         except:
-            # Fallback: look for all selectable first-column cells
-            home_cells = driver.find_elements(By.CSS_SELECTOR, "td.selectable[class*='colonne1']")
+            # Fallback: look for all selectable first-column cells (both 3-way and 2-way markets)
+            # Try gabarit4colonne1 first (3-way soccer), then gabarit1colonne1 (2-way NFL)
+            home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit4colonne1.selectable")
+            if not home_cells:
+                home_cells = driver.find_elements(By.CSS_SELECTOR, "td.gabarit1colonne1.selectable")
+            if not home_cells:
+                # Last resort: any selectable cell with colonne1 in the class
+                home_cells = driver.find_elements(By.CSS_SELECTOR, "td.selectable[class*='colonne1']")
             print(f"[INFO] Found {len(home_cells)} potential Match Winner bets (fallback method)")
         
         if not home_cells:

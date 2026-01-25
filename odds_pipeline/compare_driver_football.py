@@ -22,11 +22,11 @@ def write_csv_atomic(df: pd.DataFrame, path: pathlib.Path):
 
 def compare_all_football(tz_local="America/Toronto"):
     """
-    Compare ALL Pinnacle soccer/football odds against ALL MoJ football odds.
-    Note: Pinnacle uses "soccer" for football matches.
+    Compare ALL Pinnacle American Football odds against ALL MoJ football odds.
+    Includes NFL, CFL, and college football.
     """
-    # Load ALL soccer from Pinnacle (Pinnacle calls it soccer)
-    pin = pin_load("SOCCER")  # Gets all soccer/football matches
+    # Load ALL American football from Pinnacle
+    pin = pin_load("FOOTBALL")  # Gets all American football matches (NFL, CFL, NCAAF)
     
     # Load ALL leagues from MoJ Football (read from the saved CSV file)
     script_dir = pathlib.Path(__file__).parent.resolve()
@@ -37,9 +37,11 @@ def compare_all_football(tz_local="America/Toronto"):
     
     moj = pd.read_csv(moj_csv)
     print(f"[compare] Loaded {len(pin)} Pinnacle matches and {len(moj)} MoJ matches")
+    print("[compare] Note: CFL matches won't appear (Pinnacle doesn't offer CFL)")
+    print("[compare] Note: College football matching may be limited due to team name differences")
 
-    # match rows (lower min_score since team names might differ)
-    pairs = pair_rows(pin, moj, min_score=80, time_tol_hours=72)
+    # match rows (lower min_score since team names might differ, especially for college)
+    pairs = pair_rows(pin, moj, min_score=70, time_tol_hours=72)
     rows = []
 
     def safe_float(val):
@@ -214,7 +216,8 @@ if __name__ == "__main__":
     
     print("MoJ vs Pinnacle Football Odds Comparison")
     print("="*60)
-    print("\nThis will compare ALL MoJ football leagues against ALL Pinnacle soccer/football odds.")
+    print("\nThis will compare ALL MoJ football leagues against ALL Pinnacle American Football odds.")
+    print("Includes: NFL, CFL, and College Football")
     print("Make sure you've run fetch_moj_football.py first to generate moj_all_leagues.csv\n")
     
     compare_all_football()

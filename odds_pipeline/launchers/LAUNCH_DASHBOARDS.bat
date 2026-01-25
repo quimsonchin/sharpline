@@ -10,13 +10,14 @@ echo [1] Soccer      - Moneyline (1X2) comparison
 echo [2] Tennis      - Moneyline (2-way) comparison
 echo [3] Hockey      - Moneyline (2-way) comparison
 echo [4] Basketball  - Moneyline + Point Spreads
+echo [5] Football    - Moneyline (2-way) comparison (NFL, CFL, College)
 echo.
 echo [0] Exit
 echo.
 echo ========================================================
 echo.
 
-set /p choice="Enter your choice (0-4): "
+set /p choice="Enter your choice (0-5): "
 
 if "%choice%"=="1" (
     echo.
@@ -46,6 +47,13 @@ if "%choice%"=="4" (
     goto end
 )
 
+if "%choice%"=="5" (
+    echo.
+    echo Launching Football Dashboard...
+    start "" "%~dp0run_football_dashboard.bat"
+    goto end
+)
+
 if "%choice%"=="0" (
     echo.
     echo Exiting...
@@ -53,7 +61,7 @@ if "%choice%"=="0" (
 )
 
 echo.
-echo Invalid choice! Please enter a number between 0 and 4.
+echo Invalid choice! Please enter a number between 0 and 5.
 pause
 goto end
 

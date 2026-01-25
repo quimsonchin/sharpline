@@ -1,17 +1,7 @@
 league,match_datetime_utc,home,away,home_odds,draw_odds,away_odds
-NBA,,"Memphis +4,5 pt(s)","Charlotte -4,5 pt(s)",1.75,,1.75
-NBA,,"Toronto +4,5 pt(s)","Boston -4,5 pt(s)",1.7,,1.8
-NBA,,"Los Angeles-C -3,5 pt(s)","Sacramento +3,5 pt(s)",1.75,,1.75
-NBA,,"Dallas -6,5 pt(s)","Los Angeles-L +6,5 pt(s)",1.75,,1.75
-NBA,,Memphis,Charlotte,2.2,,1.45
-NBA,,Toronto,Boston,2.2,,1.45
+NBA,,Dallas,Los Angeles-L,1.26,,2.85
 NBA,,Los Angeles-C,Sacramento,1.5,,2.1
-NBA,,Dallas,Los Angeles-L,1.3,,2.65
-EuroLeague,,"Barcelona +1,5 pt(s)","Dubai Basketball -1,5 pt(s)",1.7,,1.8
-EuroLeague,,"Emporio Armani Milan +5,5 pt(s)","Zalgiris Kaunas -5,5 pt(s)",1.7,,1.8
-EuroLeague,,"Bayern Munich +7,5 pt(s)","Fenerbahce -7,5 pt(s)",1.75,,1.75
-EuroLeague,,"Olympiakos Piraeus -6,5 pt(s)","Maccabi Tel Aviv +6,5 pt(s)",1.8,,1.7
-EuroLeague,,Barcelona,Dubai Basketball,1.75,,1.75
-EuroLeague,,Emporio Armani Milan,Zalgiris Kaunas,2.5,,1.35
 EuroLeague,,Bayern Munich,Fenerbahce,3.1,,1.22
 EuroLeague,,Olympiakos Piraeus,Maccabi Tel Aviv,1.3,,2.65
+EuroLeague,,Barcelona,Dubai Basketball,1.75,,1.75
+EuroLeague,,Emporio Armani Milan,Zalgiris Kaunas,2.5,,1.35

@@ -35,10 +35,17 @@ def pair_rows(pin_df, moj_df, min_score=80, time_tol_hours=72, is_tennis=False):
                     # Basic league matching - check if any part of the league names overlap
                     moj_league = str(mr['league']).lower()
                     pin_league = str(pr['league']).lower()
+                    
                     # Skip league check for generic tennis categories (Men/Women/Mixed)
                     if moj_league not in ['men', 'women', 'mixed']:
-                        # Allow partial matches (e.g., "Brazil Serie B" matches "Brazil - Serie B")
-                        league_match = any(word in pin_league for word in moj_league.split() if len(word) > 2)
+                        # Special case: college football leagues
+                        if ('american college' in moj_league or 'college' in moj_league) and 'ncaa' in pin_league:
+                            league_match = True
+                        elif 'ncaa' in moj_league and ('american college' in pin_league or 'college' in pin_league):
+                            league_match = True
+                        else:
+                            # Allow partial matches (e.g., "Brazil Serie B" matches "Brazil - Serie B")
+                            league_match = any(word in pin_league for word in moj_league.split() if len(word) > 2)
             
             if not league_match:
                 continue
