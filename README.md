@@ -21,11 +21,11 @@ Uses implied probability, no-vig (fair) probability and expected value per $100 
 ## Quick start
 
 ```powershell
-pip install -r odds_pipeline/requirements.txt
+pip install -r requirements.txt
 setx RAPIDAPI_KEY "your-key"
-cd odds_pipeline
-python unified/run_all_pipeline.py
-python -m streamlit run unified/dashboard_master.py
+python run.py                     # scrape + compare every sport
+python run.py --sports hockey     # just one sport
+python run.py --dashboard         # open the dashboard
 ```
 
 Built with Python, pandas, Selenium, RapidFuzz and Streamlit. For research only; it doesn't place bets.

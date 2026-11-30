@@ -24,7 +24,7 @@ wheels/
 *.egg
 
 # Raw API data (can be regenerated)
-odds_pipeline/data/raw/
+data/
 
 # IDE
 .vscode/
@@ -48,5 +48,5 @@ Thumbs.db
 *.log
 
 
-# cookie/league cache from the MoJ scrapers (gets rebuilt automatically)
-odds_pipeline/core/moj_scrapers/_cache/
+# pipeline output + scraper cache (all rebuilt when you run it)
+data/

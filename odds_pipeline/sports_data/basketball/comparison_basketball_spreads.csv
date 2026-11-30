@@ -1,7 +1,0 @@
-league,moj_league,home,away,pin_handicap,moj_handicap,pin_home_spread_odds,pin_away_spread_odds,pin_home_prob_nv,pin_away_prob_nv,moj_home_spread_odds,moj_away_spread_odds,ev_home,ev_away,ev_home_per_100,ev_away_per_100,match_quality,notes,delta_home,delta_away
-Europe - Euroleague,EuroLeague,Bayern Munich,Fenerbahce,-7.5,7.5,1.934,1.917,0.498,0.502,1.75,1.75,-0.129,-0.121,-12.886,-12.114,100,Point spread comparison,-0.184,-0.167
-Europe - Euroleague,EuroLeague,Emporio Armani Milan,Zalgiris Kaunas,-5.5,5.5,1.943,1.909,0.496,0.504,1.7,1.8,-0.158,-0.092,-15.75,-9.206,100,Point spread comparison,-0.243,-0.109
-Europe - Euroleague,EuroLeague,Barcelona,Dubai Basketball,-1.0,1.5,1.909,1.943,0.504,0.496,1.7,1.8,-0.142,-0.108,-14.25,-10.794,88,Point spread comparison,-0.209,-0.143
-Europe - Euroleague,EuroLeague,Olympiakos Piraeus,Maccabi Tel Aviv,6.0,6.5,1.909,1.943,0.504,0.496,1.8,1.7,-0.092,-0.158,-9.206,-15.75,80,Point spread comparison,-0.109,-0.243
-NBA Preseason,NBA,Los Angeles-C,Sacramento,4.5,3.5,1.98,1.877,0.487,0.513,1.75,1.75,-0.148,-0.102,-14.837,-10.163,86,Point spread comparison,-0.23,-0.127
-NBA Preseason,NBA,Dallas,Los Angeles-L,8.0,8.5,1.9,1.952,0.507,0.493,1.8,1.7,-0.088,-0.161,-8.785,-16.147,88,Point spread comparison,-0.1,-0.252
