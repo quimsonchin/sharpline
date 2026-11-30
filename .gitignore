@@ -47,3 +47,6 @@ Thumbs.db
 # Logs
 *.log
 
+
+# cookie/league cache from the MoJ scrapers (gets rebuilt automatically)
+odds_pipeline/core/moj_scrapers/_cache/

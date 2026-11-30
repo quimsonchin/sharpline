@@ -3,7 +3,7 @@ from pathlib import Path
 from typing import Dict, Any, List
 import os, requests, pandas as pd
 
-RAPIDAPI_KEY = "b66793e559mshe150d72f5dd0bb9p1f416fjsn61e73f10d6a6"
+RAPIDAPI_KEY = os.getenv("RAPIDAPI_KEY", "")  # set this in your terminal, dont commit it
 RAPIDAPI_HOST = os.getenv("RAPIDAPI_HOST", "pinnacle-odds.p.rapidapi.com")
 
 # Map league codes to Pinnacle's sport IDs
