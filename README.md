@@ -1,18 +1,26 @@
 # sharpline
 
-**Finds positive expected value sports bets by pricing Mise-o-jeu odds against Pinnacle's no-vig fair line.**
+**Finds positive expected value sports bets by pricing a sportsbook's odds against the sharp market's fair line.**
 
-Pinnacle is the sharpest sportsbook, so its odds are the best estimate of the true price. sharpline removes Pinnacle's margin to get fair win probabilities, then flags Mise-o-jeu bets that pay more than they should.
+Sharp books run thin margins and move with professional money, so their odds are the best estimate of the true price. sharpline removes the sharp book's margin to get fair win probabilities, then flags bets at a regular sportsbook that pay more than they should.
 
 <!-- add a dashboard screenshot here: docs/dashboard.png -->
 
 ```mermaid
 flowchart LR
-    A[Pinnacle API] --> C[Match games] --> D[Calculate EV] --> E[Streamlit dashboard]
-    B[Mise-o-jeu scrapers] --> C
+    A[Sharp book odds API] --> C[Match games] --> D[Calculate EV] --> E[Streamlit dashboard]
+    B[Sportsbook scrapers] --> C
 ```
 
-**Example:** Pinnacle prices a game at 1.90 / 2.00, which is 51.3% / 48.7% once the margin is removed. If Mise-o-jeu pays 2.10 on the underdog, that bet is worth **+$2.31 per $100**.
+## The math
+
+```
+implied prob  = 1 / sharp_odds
+fair prob     = implied prob / sum of all implied probs   # removes the vig
+EV per $100   = fair prob × 100 × (book_odds − 1) − (1 − fair prob) × 100
+```
+
+**Example:** the sharp line is 1.90 / 2.00, which is 51.3% / 48.7% once the margin is removed. If the sportsbook pays 2.10 on the underdog, that bet is worth **+$2.31 per $100**.
 
 **Covers** soccer, basketball (incl. spreads), hockey, tennis and football.
 
