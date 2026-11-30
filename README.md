@@ -14,13 +14,7 @@ flowchart LR
 
 ## The math
 
-```
-implied prob  = 1 / sharp_odds
-fair prob     = implied prob / sum of all implied probs   # removes the vig
-EV per $100   = fair prob × 100 × (book_odds − 1) − (1 − fair prob) × 100
-```
-
-**Example:** the sharp line is 1.90 / 2.00, which is 51.3% / 48.7% once the margin is removed. If the sportsbook pays 2.10 on the underdog, that bet is worth **+$2.31 per $100**.
+Uses implied probability, no-vig (fair) probability and expected value per $100 staked to rank every bet.
 
 **Covers** soccer, basketball (incl. spreads), hockey, tennis and football.
 
