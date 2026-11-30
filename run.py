@@ -65,7 +65,11 @@ def main():
     args = parser.parse_args()
 
     if args.dashboard:
-        subprocess.run([sys.executable, "-m", "streamlit", "run", str(ROOT / "sharpline" / "dashboard" / "app.py")], cwd=ROOT)
+        # Ctrl+C stops streamlit, no need for a big traceback
+        try:
+            subprocess.run([sys.executable, "-m", "streamlit", "run", str(ROOT / "sharpline" / "dashboard" / "app.py")], cwd=ROOT)
+        except KeyboardInterrupt:
+            print("\ndashboard stopped")
         return
 
     sports = [s.strip().lower() for s in args.sports.split(",") if s.strip()]
